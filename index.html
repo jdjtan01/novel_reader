@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="plum">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Novels</title>
+<meta name="description" content="Read the novels in this library.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1b0c33">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="reader/icon-192.png">
+<link rel="apple-touch-icon" href="reader/icon-192.png">
+<link rel="preload" href="reader/fonts/literata-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="reader/style.css">
+</head>
+<body>
+<div id="app"><p class="empty">Opening the library…</p></div>
+<div id="layers"></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="dim" aria-hidden="true"></div>
+<div id="warm" aria-hidden="true"></div>
+<noscript><p class="empty">The reader needs JavaScript. You can still read the chapters from the README files.</p></noscript>
+<script src="reader/marked.js"></script>
+<script src="reader/app.js"></script>
+</body>
+</html>

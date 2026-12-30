@@ -1,0 +1,2 @@
+{"name":"Novels","short_name":"Novels","start_url":"./","scope":"./","display":"standalone","background_color":"#1b0c33","theme_color":"#1b0c33",
+"icons":[{"src":"reader/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"},{"src":"reader/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]}
