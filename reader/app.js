@@ -26,7 +26,7 @@ function toast(m) { const t = $('#toast'); t.textContent = m; t.classList.add('s
 
 /* ---------- saved state (this browser only) ---------- */
 const KEY = 'novels-reader';
-const SET0 = { theme: 'plum', font: 'literata', size: 20, lead: 1.65, width: 36, weight: 400, para: 'gap', justify: false, paged: false, bionic: false, dim: 0, warm: 0, wpm: 230, auto: 230, rate: 1, voice: '', goal: 20, hide: false, awake: true, sound: 'off', vol: 40, rsvp: 300 };
+const SET0 = { theme: 'plum', font: 'literata', size: 20, lead: 1.65, width: 36, weight: 400, para: 'gap', justify: false, paged: false, bionic: false, dim: 0, warm: 0, wpm: 230, auto: 230, rate: 1, voice: '', goal: 20, hide: false, awake: true, sound: 'off', vol: 40, rsvp: 300, fx: 'full', amb: true, art: true, flip: 'flip' };
 const blank = () => ({ v: 1, set: { ...SET0 }, pos: {}, read: {}, seen: {}, marks: [], notes: [], days: {}, last: '' });
 const isObj = o => o && typeof o === 'object' && !Array.isArray(o);
 function shape(o) {
@@ -46,6 +46,24 @@ let saveT, warned;
 function saveNow() { clearTimeout(saveT); saveT = 0; try { localStorage.setItem(KEY, JSON.stringify(S)); } catch { if (!warned) { warned = 1; toast('This browser is not letting the reader save your place.'); } } }
 const save = () => { if (!saveT) saveT = setTimeout(saveNow, 400); };
 addEventListener('pagehide', saveNow);
+
+let cur = {}; // the novel the current page belongs to
+
+/* ---------- motion ---------- */
+const calm = matchMedia('(prefers-reduced-motion:reduce)');
+const motion = () => S.set.fx === 'full' && !calm.matches;
+let px = innerWidth / 2, py = innerHeight / 2;
+addEventListener('pointerdown', e => { px = e.clientX; py = e.clientY; }, { capture: true, passive: true });
+addEventListener('pointermove', e => { const b = e.pointerType === 'mouse' && e.target.closest?.('.tilt'); if (!b || !motion()) return; const q = b.getBoundingClientRect(); b.style.setProperty('--ry', ((e.clientX - q.left) / q.width - .5) * 24 + 'deg'); b.style.setProperty('--rx', (.5 - (e.clientY - q.top) / q.height) * 18 + 'deg'); }, { passive: true });
+document.addEventListener('pointerout', e => { const b = e.target.closest?.('.tilt'); if (b && !b.contains(e.relatedTarget)) { b.style.removeProperty('--ry'); b.style.removeProperty('--rx'); } });
+/** Run a change to the page, blending from the old view to the new one where the browser can. */
+function vt(change, kind = 'page') {
+  if (!motion() || !document.startViewTransition || document.hidden) return Promise.resolve(change());
+  const d = document.documentElement; d.dataset.vt = kind; d.style.setProperty('--px', px + 'px'); d.style.setProperty('--py', py + 'px');
+  const t = document.startViewTransition(change), me = vt.now = {}; t.ready.catch(() => {}); t.finished.catch(() => {}).finally(() => { if (vt.now === me) delete d.dataset.vt; }); return t.updateCallbackDone;
+}
+/** What drifts behind the page: set by where you are, and by the background sound. */
+function drift() { const n = R?.n || cur.n; if (!motion()) return Scenes.drift('', ''); Scenes.drift(R ? (S.set.amb ? n.slug : '') : n ? n.slug : 'stars', R && S.set.sound !== 'off' && S.set.amb ? S.set.sound : ''); }
 addEventListener('storage', e => { if (e.key === KEY && e.newValue) { try { S = shape(JSON.parse(e.newValue)); } catch {} } });
 
 /* ---------- library ---------- */
@@ -100,30 +118,38 @@ async function pool(list, job, size = 8) {
   let i = 0; await Promise.all(Array.from({ length: size }, async () => { while (i < list.length) { const k = i++; if (await job(list[k], k) === false) i = list.length; } }));
 }
 
-/* ---------- covers ---------- */
-const ART = {
-  'thief-of-the-drowned-sun': () => { let s = '<rect width="200" height="300" fill="#1d1046"/><circle cx="100" cy="205" r="52" fill="#f0b9dc"/>'; for (let i = 0; i < 9; i++) { const y = 178 + i * 15, o = 7 + i; s += `<path d="M-10 ${y}q27.5 -${o} 55 0t55 0t55 0t55 0V${y + 16}H-10z" fill="${['#3d2391', '#351e82', '#2e1a73', '#281665', '#221257', '#1c0f4a', '#170c3e', '#130a34', '#0f082b'][i]}" opacity=".93"/>`; } return s; },
-  'false-witness': () => { let s = '<rect width="200" height="300" fill="#3a1358"/>'; for (let r = 0; r < 5; r++) { const k = 14 + r * 8; for (let i = 0; i < k; i++) { const a = i / k * 6.283 - 1.57 + r * .13, x = 100 + Math.cos(a) * (24 + r * 15), y = 200 + Math.sin(a) * (24 + r * 15), me = r === 2 && i === 21; s += me ? `<circle cx="${x}" cy="${y}" r="3.6" fill="none" stroke="#ffb9e2" stroke-width="1.6"/>` : `<circle cx="${x}" cy="${y}" r="${3.4 - r * .25}" fill="#d9b8ff" opacity="${.95 - r * .13}"/>`; } } return s; },
-  'the-dead-mans-ledger': () => { let s = '<rect width="200" height="300" fill="#201338"/><path d="M150 128V300" stroke="#b05c9c" stroke-width="1.5"/>'; for (let i = 0; i < 10; i++) { const y = 140 + i * 16, w = 60 + (i * 37) % 58; s += `<path d="M0 ${y}H200" stroke="#4a3273"/>`; if (i !== 5) s += `<path d="M18 ${y - 5}h${w}M160 ${y - 5}h${12 + (i * 11) % 16}" stroke="#a98ade" stroke-width="4" stroke-linecap="round"/>`; else s += `<path d="M18 ${y - 5}h96" stroke="#f3e8ff" stroke-width="4" stroke-linecap="round"/><path d="M10 ${y - 1}l116 -9" stroke="#ff8fc9" stroke-width="2.5" stroke-linecap="round"/>`; } return s; },
-  'the-raven-did-not-return': () => { let s = '<rect width="200" height="300" fill="#4a3b8f"/><path d="M118 112Q70 205 92 300H128Q104 205 118 112z" fill="#0c0518"/>'; for (let i = 0; i < 8; i++) { const y = 140 + i * 20, x = 101 - Math.sin((y - 112) / 188 * 3.14) * 14 + (y - 112) * .02; s += `<path d="M${x - 16} ${y - 4}L${x + 18} ${y + 4}" stroke="#efe2ff" stroke-width="2.4" stroke-linecap="round"/>`; } return s; }
+/* ---------- covers and shelves ---------- */
+const cover = (n, tag = 'a') => `<${tag} class="cover tilt" style="view-transition-name:cv-${n.slug}" ${tag === 'a' ? `href="#/n/${n.slug}" tabindex="-1" aria-hidden="true"` : 'aria-hidden="true"'}><canvas data-scene="${n.slug}"></canvas><b>${esc(n.title)}</b></${tag}>`;
+const DYE = {
+  'the-raven-did-not-return': ['#5b43c4', '#c0508f', '#1f1547', '#d9b7ff', '#7d2a55', '#2f6fb0', '#e58a6b', '#3f2b86'],
+  'thief-of-the-drowned-sun': ['#e4759f', '#2a4fb8', '#16868d', '#f0a860', '#5b34ad', '#17336f', '#b83f74', '#3fb6a4', '#ffd3a1', '#7a55d6'],
+  'false-witness': ['#b03a3a', '#e0ad4f', '#6b2f9c', '#f0e0c4', '#2d2470', '#c9682f', '#8f2c62', '#4a6fb5', '#5f7a3c'],
+  'the-dead-mans-ledger': ['#2f6b4d', '#8e2b3b', '#c9973a', '#2a4c82', '#6a3aa8', '#a8532d', '#1f6463', '#d8c39a', '#4a2a6b', '#b5476b']
 };
-function art(slug) {
-  if (ART[slug]) return ART[slug]();
-  let h = 7; for (const c of slug) h = (h * 31 + c.charCodeAt(0)) >>> 0;
-  let s = `<rect width="200" height="300" fill="hsl(${255 + h % 50} 50% 22%)"/>`; for (let i = 0; i < 6; i++) s += `<path d="M${(h >> i) % 200} 300L${(h >> (i + 3)) % 200} ${130 + i * 18}" stroke="hsl(${260 + (h >> i) % 60} 75% 72%)" stroke-width="${3 + i * 2}" opacity=".55"/>`; return s;
-}
-const cover = (n, tag = 'a') => `<${tag} class="cover" ${tag === 'a' ? `href="#/n/${n.slug}" tabindex="-1" aria-hidden="true"` : 'aria-hidden="true"'}><svg viewBox="0 0 200 300" preserveAspectRatio="xMidYMid slice">${art(n.slug)}</svg><b>${esc(n.title)}</b></${tag}>`;
-function shelf(n, cur = -1) {
-  const r = readSet(n), big = Math.max(...n.books.map(b => b.chapters.length));
+const ANY = ['#7a4fd6', '#c2487f', '#2c6fae', '#d99a3f', '#2d7f6a', '#94345a', '#e3cfa6', '#4a3391'];
+const ink = h => { const [a, b, c] = [1, 3, 5].map(i => parseInt(h.substr(i, 2), 16)); return a * .3 + b * .59 + c * .11 > 140 ? '#24123d' : '#fff6e2'; };
+const dye = (n, i) => { const d = DYE[n.slug] || ANY; return d[i % d.length]; };
+const PROP = {
+  candle: '<svg viewBox="0 0 60 120"><ellipse cx="30" cy="112" rx="24" ry="6" fill="#8a5a2c"/><rect x="19" y="52" width="22" height="58" rx="3" fill="#f3e6d0"/><path d="M19 58q4 12 7 2t6 8 9-6v-8H19z" fill="#fff8ea"/><g class="flame"><path d="M30 14q13 17 0 34-13-17 0-34z" fill="#ffb347"/><path d="M30 28q6 9 0 18-6-9 0-18z" fill="#fff3c4"/></g></svg>',
+  raven: '<svg viewBox="0 0 110 120"><path d="M8 112h94" stroke="#6b4aa0" stroke-width="7" stroke-linecap="round"/><g class="nod"><path d="M96 38 78 32C72 16 48 18 46 38 34 56 24 78 10 100l24-10c18 4 38-6 42-28l3-20z" fill="#0d0618" stroke="#7d5fc0" stroke-width="1.5"/><path d="M50 52c-6 16-14 26-26 38 18-2 34-12 38-32z" fill="#2a1a4d"/><circle cx="67" cy="32" r="3" fill="#ffd27a"/></g><path d="M44 92v18M54 90v20" stroke="#6b4aa0" stroke-width="3"/></svg>',
+  jar: '<svg viewBox="0 0 80 120"><rect x="24" y="14" width="32" height="13" rx="3" fill="#b98a4a"/><path d="M22 28h36q12 10 12 24v48q0 12-12 12H22q-12 0-12-12V52q0-14 12-24z" fill="#2c49b8" fill-opacity=".55" stroke="#a9bcff" stroke-width="2"/><circle class="pulse" cx="40" cy="74" r="17" fill="#ff9fb4"/><path d="M11 78q15-7 29 0t29 0v22q0 11-11 11H22q-11 0-11-11z" fill="#1c2f96" fill-opacity=".75"/></svg>',
+  globe: '<svg viewBox="0 0 90 120"><path d="M20 94h50l8 18H12z" fill="#7a3a24"/><circle cx="45" cy="56" r="40" fill="#51206c" stroke="#ffe0b0" stroke-width="2"/><g class="spin" style="transform-origin:45px 50px"><circle cx="45" cy="50" r="22" fill="none" stroke="#ffd894" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/></g><path d="M14 80q31-18 62 0-31 26-62 0z" fill="#f4e3d2"/><path d="M45 56l6 20H39z" fill="#1b0828"/><circle cx="45" cy="53" r="4" fill="#1b0828"/></svg>',
+  quill: '<svg viewBox="0 0 90 120"><g class="nod" style="transform-origin:44px 90px"><path d="M44 92C46 50 58 18 84 6 82 40 66 66 48 84z" fill="#efe3ff"/><path d="M44 92C52 60 62 34 84 6" stroke="#9a7ccf" stroke-width="2" fill="none"/></g><path d="M24 82h40l8 14v10q0 7-7 7H23q-7 0-7-7V96z" fill="#1d3f6e" stroke="#7fa7de" stroke-width="2"/><rect x="28" y="74" width="32" height="9" rx="2" fill="#c9973a"/></svg>',
+  glass: '<svg viewBox="0 0 70 120"><path d="M10 10h50M10 112h50" stroke="#c9973a" stroke-width="8" stroke-linecap="round"/><path d="M16 14h38q0 30-15 47 15 17 15 47H16q0-30 15-47Q16 44 16 14z" fill="#bfa6ff" fill-opacity=".25" stroke="#d8c8ff" stroke-width="2"/><path d="M22 34h26q-4 14-13 25-9-11-13-25zM20 108q3-20 15-24 12 4 15 24z" fill="#ffc97a"/><path class="sand" d="M35 58v32" stroke="#ffc97a" stroke-width="2" stroke-dasharray="3 4"/></svg>'
+};
+const PROPS = { 'the-raven-did-not-return': ['raven', 'candle', 'glass'], 'thief-of-the-drowned-sun': ['jar'], 'false-witness': ['globe', 'candle'], 'the-dead-mans-ledger': ['quill'] };
+function shelf(n, at = -1) {
+  const r = readSet(n), big = Math.max(...n.books.map(b => b.chapters.length)), here = place(n) && n.byN.get(place(n).n).book;
   return `<nav class="shelf" aria-label="Books in ${esc(n.title)}">${n.books.map((b, i) => {
-    const done = b.chapters.filter(c => r.has(c.n)).length, f = done / b.chapters.length;
-    return `<a class="spine ${f > .5 ? 'lit' : ''}" href="#/n/${n.slug}/b/${i + 1}" ${i === cur ? 'aria-current="true"' : ''} style="height:${(8.6 + (i * 7 % 5) * .32 + b.chapters.length / big * 1.6).toFixed(2)}rem;flex-grow:${(1 + b.chapters.length / big).toFixed(2)}" title="${esc((b.label ? b.label + ': ' : '') + b.title)}, ${done} of ${b.chapters.length} read"><i style="height:${f * 100}%"></i><span>${esc(b.title)}</span></a>`;
-  }).join('')}</nav>`;
+    const done = b.chapters.filter(c => r.has(c.n)).length, f = done / b.chapters.length, c = dye(n, i);
+    return `<a class="spine d${(i * 5 + n.slug.length) % 6} ${f === 1 ? 'full' : f ? 'part' : ''}" href="#/n/${n.slug}/b/${i + 1}" ${i === at ? 'aria-current="true"' : ''} style="--c:${c};--ink:${ink(c)};--i:${i};height:${(9.4 + (i * 7 % 5) * .62 + b.chapters.length / big * 1.8).toFixed(2)}rem;flex-grow:${(1 + b.chapters.length / big).toFixed(2)}" title="${esc((b.label ? b.label + ': ' : '') + b.title)}, ${done} of ${b.chapters.length} read">${b === here ? '<em></em>' : ''}<span>${esc(b.title)}</span><i style="width:${f * 100}%"></i></a>`;
+  }).join('')}${(PROPS[n.slug] || ['candle', 'glass']).map((k, i) => `<div class="prop" style="--i:${n.books.length + i}" aria-hidden="true">${PROP[k]}</div>`).join('')}</nav>`;
 }
+const ring = (p, big, small) => `<svg class="ring" viewBox="0 0 120 120" role="img" aria-label="${esc(big + ' ' + small)}"><circle cx="60" cy="60" r="51"/><circle class="v" cx="60" cy="60" r="51" pathLength="100" style="--p:${clamp(p * 100, 0, 100)}" transform="rotate(-90 60 60)"/><text x="60" y="63">${esc(big)}</text><text class="s" x="60" y="81">${esc(small)}</text></svg>`;
 
 /* ---------- pages ---------- */
 const app = $('#app');
-const topbar = home => `<header class="top">${home ? '<h1>Novels</h1>' : '<a class="home" href="#/">Novels</a>'}
+const topbar = home => `<header class="top ${home ? 'onart' : ''}">${home ? '<h1>Novels</h1>' : '<a class="home" href="#/">Novels</a>'}
   <button class="nav" data-act="find-all" aria-label="Search">${icon('find')}<span>Search</span></button>
   <a class="nav" href="#/notebook" aria-label="Notebook">${icon('note')}<span>Notebook</span></a>
   <a class="nav" href="#/stats" aria-label="Reading stats">${icon('stats')}<span>Stats</span></a>
@@ -137,11 +163,10 @@ function progressLine(n) {
 function libraryPage() {
   document.title = 'Novels';
   const cur = novel(S.last), p = cur && place(cur), c = p && cur.byN.get(p.n), today = (S.days[dayKey()]?.m || 0);
-  app.innerHTML = `<div class="wrap">${topbar(true)}<main>
-    ${c ? `<section class="now">${cover(cur)}<div><p>${esc(cur.title)}, chapter ${c.n}</p><h2>${esc(c.title)}</h2>${p.t ? `<blockquote>${esc(p.t)}</blockquote>` : ''}<a class="btn main" href="${url(cur, c)}">Continue reading</a></div></section>
-    <p class="goal"><progress max="${S.set.goal}" value="${Math.min(today, S.set.goal)}" aria-label="Today's reading goal"></progress>${today >= S.set.goal ? `Goal met: ${mins(today)} today` : `${Math.floor(today)} of ${S.set.goal} minutes today`}${streak() > 1 ? `, ${streak()} days in a row` : ''}</p>` : ''}
-    ${LIB.map(n => `<section class="novel">${cover(n)}<div><h2><a href="#/n/${n.slug}">${esc(n.title)}</a></h2><p class="blurb">${esc(n.blurb)}</p><p class="meta">${progressLine(n)}</p></div>${shelf(n)}</section>`).join('')}
-  </main></div>`;
+  const f = cur && c ? cur : LIB[0], fc = c || f.chapters[0];
+  app.innerHTML = `<section class="hero"><canvas data-scene="${f.slug}"></canvas><div class="wrap">${topbar(true)}<div class="herob"><div class="say"><p>${c ? `${esc(f.title)}, chapter ${c.n}` : 'Start with'}</p><h2>${esc(c ? c.title : f.title)}</h2>${c ? p.t ? `<blockquote>${esc(p.t)}</blockquote>` : '' : `<blockquote>${esc(f.blurb)}</blockquote>`}<a class="btn main" href="${url(f, fc)}">${c ? 'Continue reading' : 'Read chapter 1'}</a></div>
+    <a class="goal" href="#/stats">${ring(today / S.set.goal, Math.floor(today) + ' min', `of ${S.set.goal} today`)}${streak() > 1 ? `<span>${streak()} days in a row</span>` : ''}</a></div></div></section>
+    <main class="wrap">${LIB.map(n => `<section class="novel" style="--t:${dye(n, 0)};--t2:${dye(n, 1)}">${cover(n)}<div><h2><a href="#/n/${n.slug}">${esc(n.title)}</a></h2><p class="blurb">${esc(n.blurb)}</p><p class="meta">${progressLine(n)}</p></div>${shelf(n)}</section>`).join('')}</main>`;
 }
 function novelPage(n, bi) {
   document.title = n.title;
@@ -150,14 +175,14 @@ function novelPage(n, bi) {
   bi = clamp(bi, 0, n.books.length - 1);
   const b = n.books[bi], nw = newCount(n), left = (n.chapters.length - r.size) * avgWords() / S.set.wpm;
   S.seen[n.slug] = n.chapters.length; save();
-  app.innerHTML = `<div class="wrap">${topbar()}<main>
+  app.innerHTML = `<div class="band"><canvas data-scene="${n.slug}"></canvas></div><div class="wrap onband">${topbar(true).replace('<h1>Novels</h1>', '<a class="home" href="#/">Novels</a>')}<main>
     <section class="head">${cover(n, 'div')}<div><h1>${esc(n.title)}</h1><p class="blurb">${esc(n.blurb)}</p>
       <p class="meta">${nw ? `<span class="new">${plural(nw, 'new chapter')}. </span>` : ''}${plural(n.chapters.length, 'chapter')}${r.size ? `, ${r.size} read` : ''}. About ${Math.max(1, Math.round(left / 60)).toLocaleString()} hours left at your speed.</p></div>
       <div class="row acts" style="grid-column:1/-1"><a class="btn main" href="${url(n, here || n.chapters[0])}">${here ? `Continue chapter ${here.n}` : 'Start reading'}</a>
       <button class="btn" data-act="offline">${icon('down')}<span>Save for offline</span></button>
       <button class="btn" data-act="find-novel">${icon('find')}Search inside</button></div></section>
     ${shelf(n, bi)}
-    <div class="bookhead"><h2>${b.label ? esc(b.label) + ': ' : ''}${esc(b.title)}</h2><form id="goto"><input class="field" inputmode="numeric" placeholder="Go to chapter number" aria-label="Go to chapter number"></form></div>
+    <div class="bookhead" style="--t:${dye(n, bi)}"><h2>${b.label ? esc(b.label) + ': ' : ''}${esc(b.title)}</h2><form id="goto"><input class="field" inputmode="numeric" placeholder="Go to chapter number" aria-label="Go to chapter number"></form></div>
     <ol class="chs">${b.chapters.map(c => chapterRow(n, c, r, far, here)).join('')}</ol>
   </main></div>`;
   $('#goto').onsubmit = e => { e.preventDefault(); const c = n.byN.get(+e.target[0].value.trim()); c ? location.hash = url(n, c) : toast(`Chapters go from ${n.chapters[0].n} to ${n.chapters.at(-1).n}.`); };
@@ -184,50 +209,67 @@ async function saveOffline(n, b) {
 /* ---------- reader ---------- */
 let R = null; // the open chapter
 const FACES = { literata: ['Literata', 'Literata,Georgia,serif'], sans: ['Schibsted', 'Schibsted,system-ui,sans-serif'], hyper: ['Atkinson', 'Atkinson,sans-serif'], dys: ['OpenDyslexic', 'Dyslexic,sans-serif'], device: ['System serif', 'Georgia,"Times New Roman",serif'] };
-const THEMES = { plum: 'Plum', midnight: 'Midnight', dusk: 'Dusk', lilac: 'Lilac', paper: 'Paper' };
+const THEMES = { plum: 'Plum', midnight: 'Midnight', dusk: 'Dusk', orchid: 'Orchid', tide: 'Tide', ember: 'Ember', lilac: 'Lilac', paper: 'Paper' };
 function applySettings() {
   const s = S.set, d = document.documentElement, st = d.style;
   d.dataset.theme = THEMES[s.theme] ? s.theme : 'plum';
   st.setProperty('--face', (FACES[s.font] || FACES.literata)[1]); st.setProperty('--size', s.size + 'px'); st.setProperty('--lead', s.lead); st.setProperty('--w', s.width + 'rem'); st.setProperty('--weight', s.weight);
+  d.dataset.light = /lilac|paper/.test(s.theme) ? '1' : ''; d.dataset.fx = motion() ? 'full' : 'still'; if (Scenes.still === motion()) Scenes.setStill(!motion()); drift();
   $('#dim').style.opacity = s.dim / 100; $('#warm').style.opacity = s.warm / 100;
   $('meta[name=theme-color]').content = getComputedStyle(d).getPropertyValue('--bg').trim();
 }
 async function openChapter(n, c, at) {
-  const keepVoice = tts.on && tts.auto, keepAuto = auto.on && auto.auto; closeReader(true);
+  const keepVoice = tts.on && tts.auto, keepAuto = auto.on && auto.auto; const fresh = !R; closeReader(true);
   const me = R = { n, c, page: 0, pages: 1, active: 0, off: [] };
   const mk = S.marks.some(m => m.slug === n.slug && m.n === c.n);
-  app.innerHTML = `<div class="reader" id="rd"><header class="bar up">
+  const shell = () => { app.innerHTML = `<div class="reader" id="rd" data-n="${n.slug}"><div class="line"></div><header class="bar up">
       <a class="ib" href="#/n/${n.slug}" aria-label="Back to ${esc(n.title)}">${icon('back')}</a>
       <div class="where"><b>${esc(c.title)}</b><span>${esc(n.title)}, chapter ${c.n}</span></div>
       ${ib('contents', 'Contents', 'list')}${ib('find-novel', 'Search', 'find', 'opt')}${ib('mark', 'Bookmark this place', 'mark', mk ? 'on' : '')}${ib('listen', 'Listen', 'ear')}${ib('type', 'Text and display', 'type')}${ib('tools', 'More tools', 'more')}</header>
-    <div id="view" tabindex="0"><p class="empty">Opening chapter ${c.n}…</p></div><div class="foot"></div>
-    <footer class="bar dn"><div class="left"></div>${ib('prev', 'Previous chapter', 'back')}<input type="range" id="seek" min="0" max="1000" value="0" aria-label="Place in this chapter">${ib('next', 'Next chapter', 'next')}</footer></div>`;
+    <div id="view" tabindex="0"><div class="chart" style="view-transition-name:cv-${n.slug}" aria-hidden="true"><canvas data-scene="${n.slug}"></canvas></div><div id="slot"><p class="empty">Opening chapter ${c.n}…</p></div></div><div class="foot"></div>
+    <footer class="bar dn"><div class="left"></div>${ib('prev', 'Previous chapter', 'back')}<input type="range" id="seek" min="0" max="1000" value="0" aria-label="Place in this chapter">${ib('next', 'Next chapter', 'next')}</footer></div>`; $('#rd').classList.toggle('noart', !S.set.art); $('#rd').classList.toggle('paged', S.set.paged); Scenes.scan(); };
+  if (fresh) await vt(shell, 'open'); else shell(); if (R !== me) return; drift();
   document.title = `${c.n}. ${c.title}`;
   let t; try { t = await chapterText(c); } catch {
-    if (R === me) { $('#view').innerHTML = `<div class="empty"><p>Chapter ${c.n} did not load. Check your connection${navigator.onLine === false ? ', or save the novel for offline next time' : ''}.</p><p style="margin-top:1rem"><button class="btn" data-act="retry">Try again</button></p></div>`; } return;
+    if (R === me) { $('#slot').innerHTML = `<div class="empty"><p>Chapter ${c.n} did not load. Check your connection${navigator.onLine === false ? ', or save the novel for offline next time' : ''}.</p><p style="margin-top:1rem"><button class="btn" data-act="retry">Try again</button></p></div>`; } return;
   }
   if (R !== me) return;
   const nx = n.chapters[c.i + 1], html = md.parse(t).replace(/<h1>Chapter (\d+): ([\s\S]*?)<\/h1>/, (_, k, h) => `<h1><small>Chapter ${k}</small>${h}</h1>`);
-  $('#view').innerHTML = `<div id="clip"><article id="page" lang="en">${html}</article></div><div class="end">${nx ? `<a class="btn main" href="${url(n, nx)}">Next chapter${S.set.hide ? '' : ': ' + esc(nx.title)}</a>` : `<p class="empty" style="padding:1rem">That is the newest chapter. New ones appear here as soon as they are published.</p><a class="btn" href="#/n/${n.slug}">Back to ${esc(n.title)}</a>`}</div>`;
-  const pg = $('#page'); if (S.set.bionic) bionic(pg);
+  $('#slot').innerHTML = `<div id="clip"><article id="page" lang="en">${html}</article></div><div class="end"><div class="fin"></div>${nx ? `<a class="btn main" href="${url(n, nx)}">Next chapter${S.set.hide ? '' : ': ' + esc(nx.title)}</a>` : `<p class="empty" style="padding:1rem">That is the newest chapter. New ones appear here as soon as they are published.</p><a class="btn" href="#/n/${n.slug}">Back to ${esc(n.title)}</a>`}</div>`;
+  const pg = $('#page'), lead = [...pg.querySelectorAll('p')].find(q => q.textContent.length > 40 && !(q.children.length === 1 && q.firstElementChild.textContent === q.textContent)); if (lead && lead.parentNode === pg && /^[\p{L}“‘]/u.test(lead.textContent)) lead.classList.add('first'); if (S.set.bionic) bionic(pg);
   R.el = pg; R.blocks = [...pg.children]; R.words = words(pg.textContent); R.text = pg.textContent;
   await document.fonts?.ready; if (R !== me) return;
   layout();
   const p = S.pos[n.slug];
   if (at?.s != null) goOffset(at.s, at.e); else if (at?.b != null) goto_(at.b, at.f || 0); else if (p && p.n === c.n) goto_(p.b || 0, p.f || 0); else goto_(0, 0);
-  S.last = n.slug; paint(); wire(); update(true);
+  S.last = n.slug; paint(); wire(); update(true); fin();
   if (!matchMedia('(pointer:coarse)').matches) $('#view').focus({ preventScroll: true });
   if (nx) setTimeout(() => chapterText(nx).catch(() => {}), 1200);
   if (keepVoice) tts.start(0); if (keepAuto) auto.start();
   wake();
 }
 function closeReader(soft) {
-  if (!R) return; R.off.forEach(f => f()); tts.stop(soft); auto.stop(soft); R = null; window.CSS?.highlights?.clear(); $('#sel')?.remove();
+  if (!R) return; R.off.forEach(f => f()); tts.stop(soft); auto.stop(soft); R = null; Scenes.drift(null, ''); window.CSS?.highlights?.clear(); $('#sel')?.remove();
   if (!soft) { sound('off'); lock?.release?.(); lock = null; } saveNow();
 }
 function bionic(el) {
   const w = document.createTreeWalker(el, 4), ns = []; while (w.nextNode()) if (!w.currentNode.parentElement.closest('h1')) ns.push(w.currentNode);
   for (const t of ns) { const f = document.createDocumentFragment(); for (const p of t.data.split(/([\p{L}\p{N}’']+)/u)) { if (/^[\p{L}\p{N}]/u.test(p)) { const k = Math.ceil(p.length * .45), b = document.createElement('span'); b.className = 'bb'; b.textContent = p.slice(0, k); f.append(b, p.slice(k)); } else if (p) f.append(p); } t.replaceWith(f); }
+}
+/* turning a page: a leaf that swings over like paper, or a slide */
+function settle() { if (!R?.fx) return; R.fx.forEach(a => a.cancel()); R.fx = null; $$('.leaf').forEach(x => x.remove()); }
+function flip(from, d) {
+  if (!motion() || from === R.page || S.set.flip === 'none') return; const clip = $('#clip'), to = R.page, tx = k => `translateX(${-k * R.stride}px)`;
+  if (S.set.flip === 'slide') { R.fx = [R.el.animate([{ transform: tx(from) }, { transform: tx(to) }], { duration: 320, easing: 'cubic-bezier(.3,.7,.2,1)' })]; return; }
+  const T = 520, fx = R.fx = [], me = R, two = $('#view').clientWidth > 1050;
+  const leaf = (page, half, a, b, t0, t1, z) => {
+    const l = clip.cloneNode(true); l.classList.add('leaf'); l.inert = true; l.setAttribute('aria-hidden', 'true'); $('#page', l).style.transform = tx(page);
+    Object.assign(l.style, { left: clip.offsetLeft + 'px', top: '0', zIndex: z, transformOrigin: half ? '50% 50%' : '0 50%', clipPath: half === 'L' ? 'inset(0 50% 0 -3rem)' : half === 'R' ? 'inset(0 -3rem 0 50%)' : '' }); clip.after(l);
+    if (a !== b) fx.push(l.animate([{ transform: `rotateY(${a}deg)`, filter: `brightness(${a ? .5 : 1})` }, { transform: `rotateY(${b}deg)`, filter: `brightness(${b ? .5 : 1})` }], { duration: t1 - t0, delay: t0, easing: a ? 'ease-out' : 'ease-in', fill: 'both' }));
+  };
+  if (two) { const f = d > 0; leaf(from, f ? 'L' : 'R', 0, 0, 0, 0, 1); leaf(from, f ? 'R' : 'L', 0, f ? -90 : 90, 0, T / 2, 3); leaf(to, f ? 'L' : 'R', f ? 90 : -90, 0, T / 2, T, 4); }
+  else if (d > 0) leaf(from, '', 0, -100, 0, T * .8, 3); else { leaf(from, '', 0, 0, 0, 0, 1); leaf(to, '', -100, 0, 0, T * .8, 3); }
+  Promise.all(fx.map(a => a.finished)).then(() => { if (R === me && R.fx === fx) settle(); }).catch(() => {});
 }
 /* layout: scrolling, or turning pages with CSS columns */
 function layout() {
@@ -236,17 +278,17 @@ function layout() {
   clip.style.cssText = pg.style.cssText = '';
   if (s.paged) {
     const W = v.clientWidth, H = v.clientHeight, side = W < 640 ? 22 : 48, full = Math.min(W - side * 2, s.width * 16 * (W > 1050 ? 2 : 1) + (W > 1050 ? 72 : 0));
-    const two = W > 1050, gap = 72, cw = two ? (full - gap) / 2 : full, top = 56, bot = 44;
+    const two = W > 1050, gap = 72, cw = two ? (full - gap) / 2 : full, top = 72, bot = 44;
     clip.style.width = full + 'px'; clip.style.paddingTop = top + 'px'; clip.style.boxSizing = 'border-box';
     pg.style.height = (H - top - bot) + 'px'; pg.style.columnWidth = cw + 'px'; pg.style.columnGap = gap + 'px';
     R.stride = full + gap; R.pages = Math.max(1, Math.ceil((pg.scrollWidth + gap - 2) / R.stride));
   }
 }
-function relayout() { if (!R?.el) return; const p = here(); layout(); goto_(p.b, p.f); update(); }
-function setPage(k) { R.pin = null; R.page = clamp(k, 0, R.pages - 1); R.el.style.transform = `translateX(${-R.page * R.stride}px)`; }
+function relayout() { if (!R?.el) return; settle(); const p = here(); layout(); goto_(p.b, p.f); update(); }
+function setPage(k) { settle(); R.pin = null; R.page = clamp(k, 0, R.pages - 1); R.el.style.transform = `translateX(${-R.page * R.stride}px)`; }
 /** Where the reader is: block index, and how far through that block. */
 function here() {
-  if (!R?.el) return { b: 0, f: 0 };
+  if (!R?.el) return { b: 0, f: 0 }; settle();
   const v = $('#view').getBoundingClientRect();
   if (S.set.paged) {
     if (R.pin) return R.pin; // a page starts earlier than the exact spot: keep the spot until the page is turned
@@ -261,6 +303,7 @@ function here() {
 }
 const topPad = () => 64;
 function goto_(b, f = 0) {
+  settle();
   const el = R.blocks[clamp(b, 0, R.blocks.length - 1)]; if (!el) return;
   if (S.set.paged) {
     const rs = [...el.getClientRects()], h = rs.reduce((a, r) => a + r.height, 0), base = R.el.getBoundingClientRect().left; let y = 0, t = rs[0];
@@ -270,17 +313,18 @@ function goto_(b, f = 0) {
   } else { const v = $('#view'), r = el.getBoundingClientRect(); v.scrollTop = b === 0 && !f ? 0 : v.scrollTop + r.top - v.getBoundingClientRect().top + f * r.height - topPad(); }
 }
 function showRange(r, always) {
+  settle();
   const q = r.getClientRects()[0]; if (!q) return; const v = $('#view'), vr = v.getBoundingClientRect();
   if (S.set.paged) setPage(Math.floor((q.left - R.el.getBoundingClientRect().left + 2) / R.stride));
   else if (always || q.top < vr.top + 70 || q.bottom > vr.bottom - 150) v.scrollTo({ top: v.scrollTop + q.top - vr.top - vr.height * .3, behavior: always || matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' });
 }
 function goOffset(s, e = s + 1) { const r = rangeAt(s, e); if (!r) return; showRange(r, true); if (window.Highlight) { CSS.highlights.set('find', new Highlight(r)); setTimeout(() => CSS.highlights?.delete('find'), 2500); } }
-const progress = () => { if (!R?.el) return 0; if (S.set.paged) return R.pages < 2 ? 1 : R.page / (R.pages - 1); const v = $('#view'), end = R.el.offsetHeight - v.clientHeight * .75; return end <= 0 ? 1 : clamp(v.scrollTop / end, 0, 1); };
+const progress = () => { if (!R?.el) return 0; if (S.set.paged) return R.pages < 2 ? 1 : R.page / (R.pages - 1); const v = $('#view'), end = R.el.offsetTop + R.el.offsetHeight - v.clientHeight * .75; return end <= 0 ? 1 : clamp(v.scrollTop / end, 0, 1); };
 function update(first) {
   if (!R?.el) return;
   const p = progress(), h = here(), m = R.words * (1 - p) / S.set.wpm, { n, c } = R;
-  S.pos[n.slug] = { n: c.n, b: h.b, f: +h.f.toFixed(3), t: (R.blocks[h.b]?.textContent || '').trim().slice(0, 220), at: Date.now() };
-  $('#seek').value = Math.round(p * 1000);
+  S.pos[n.slug] = { n: c.n, b: h.b, f: +h.f.toFixed(3), t: (R.blocks[h.b || 1]?.textContent || '').trim().slice(0, 220), at: Date.now() };
+  $('#seek').value = Math.round(p * 1000); $('.line').style.transform = `scaleX(${p})`;
   const bl = c.book.chapters, bookM = m + (bl.length - 1 - bl.indexOf(c)) * avgWords() / S.set.wpm;
   $('.left').textContent = p >= 1 ? `End of chapter. ${mins(bookM)} left in ${c.book.label || 'this book'}` : `${mins(m)} left in chapter, ${mins(bookM)} in ${c.book.label || 'this book'}`;
   $('.foot').textContent = S.set.paged ? `${R.page + 1} of ${R.pages}` : '';
@@ -288,13 +332,21 @@ function update(first) {
   save();
 }
 function finish() {
-  if (R.done) return; R.done = true; const { n, c } = R, l = S.read[n.slug] ||= []; if (!l.includes(c.n)) { l.push(c.n); const d = day(); d.c++; d.w += R.words; }
+  if (R.done) return; R.done = true; const { n, c } = R, l = S.read[n.slug] ||= []; let book = false; if (!l.includes(c.n)) { l.push(c.n); const d = day(); d.c++; d.w += R.words; book = c.book.chapters.every(x => l.includes(x.n)); if (book && !tts.on && !auto.on) bookEnd(n, c.book); else Scenes.burst(innerWidth / 2, innerHeight * .75, 46); } fin();
   if (R.active > 45) { const w = R.words * (1 - (R.from || 0)) / (R.active / 60); if (w > 90 && w < 650 && !tts.on) S.set.wpm = Math.round(S.set.wpm * .7 + w * .3); }
   save();
 }
+/** The card under the last line: how far through the book you are. */
+function fin() { const e = $('.fin'); if (!e || !R) return; const { n, c } = R, r = readSet(n), b = c.book.chapters, k = b.filter(x => r.has(x.n)).length; e.innerHTML = `${ring(k / b.length, `${k} of ${b.length}`, 'chapters')}<div><h2>${r.has(c.n) ? 'Chapter finished' : 'End of chapter'}</h2><p>${c.book.label ? esc(c.book.label) + ': ' : ''}${esc(c.book.title)}</p><p>${plural(R.words, 'word')}</p></div>`; }
+function bookEnd(n, b) {
+  const i = n.books.indexOf(b), col = dye(n, i), d = document.createElement('div'), nx = n.books[i + 1], w = document.activeElement; d.className = 'bookend'; d.setAttribute('role', 'dialog'); d.setAttribute('aria-modal', 'true'); d.setAttribute('aria-label', 'Book finished');
+  d.innerHTML = `<canvas data-scene="${n.slug}"></canvas><div><div class="tome" style="--c:${col};--ink:${ink(col)}"><b>${esc(b.title)}</b></div><h2>You finished ${esc(b.label || b.title)}</h2><p>${plural(b.chapters.length, 'chapter')} of ${esc(n.title)}${nx ? `. Next is ${esc(nx.label ? nx.label + ': ' : '')}${esc(nx.title)}.` : ', and the last book so far.'}</p><button class="btn main">Keep reading</button></div>`;
+  const off = () => { d.remove(); if (w?.isConnected) w.focus({ preventScroll: true }); }; d.onclick = e => { if (e.target.closest('button')) off(); }; d.onkeydown = e => { e.stopPropagation(); if (e.key === 'Escape') off(); if (e.key === 'Tab') e.preventDefault(); };
+  $('#layers').append(d); Scenes.scan(); $('button', d).focus(); Scenes.burst(innerWidth / 2, innerHeight * .45, 160);
+}
 function turn(d) {
   if (!R?.el) return; touch();
-  if (S.set.paged) { if (d > 0 && R.page >= R.pages - 1) { finish(); return step(1); } if (d < 0 && !R.page) return step(-1, true); setPage(R.page + d); update(); }
+  if (S.set.paged) { if (d > 0 && R.page >= R.pages - 1) { finish(); return step(1); } if (d < 0 && !R.page) return step(-1, true); const from = R.page; setPage(from + d); update(); flip(from, d); }
   else { const v = $('#view'); if (d > 0 && v.scrollTop + v.clientHeight >= v.scrollHeight - 4) return step(1); v.scrollBy({ top: d * (v.clientHeight - 130), behavior: 'smooth' }); }
 }
 let jump = null;
@@ -315,7 +367,7 @@ function wire() {
     if (S.set.paged && f < .28) return turn(-1); if (S.set.paged && f > .72) return turn(1);
     $('#rd').classList.toggle('quiet');
   });
-  on($('#seek'), 'input', e => { const p = e.target.value / 1000; if (S.set.paged) { setPage(Math.round(p * (R.pages - 1))); update(); } else v.scrollTop = p * (R.el.offsetHeight - v.clientHeight * .75); });
+  on($('#seek'), 'input', e => { const p = e.target.value / 1000; if (S.set.paged) { setPage(Math.round(p * (R.pages - 1))); update(); } else v.scrollTop = p * (R.el.offsetTop + R.el.offsetHeight - v.clientHeight * .75); });
   const ro = new ResizeObserver(() => { if (R?.el && S.set.paged && R.vw && (R.vw !== v.clientWidth || R.vh !== v.clientHeight)) relayout(); R && (R.vw = v.clientWidth, R.vh = v.clientHeight); }); ro.observe(v); R.off.push(() => ro.disconnect());
   let st; on(document, 'selectionchange', () => { clearTimeout(st); st = setTimeout(selBar, 180); });
 }
@@ -425,7 +477,7 @@ function speedRead() {
 /* ---------- background sound, made in the browser ---------- */
 let ac, snd;
 function sound(kind) {
-  snd?.stop(); snd = null; S.set.sound = kind; save(); if (kind === 'off') return;
+  snd?.stop(); snd = null; S.set.sound = kind; save(); drift(); if (kind === 'off') return;
   try { ac ||= new (window.AudioContext || window.webkitAudioContext)(); } catch { return toast('This browser cannot play background sound.'); }
   ac.resume(); const len = ac.sampleRate * 8, buf = ac.createBuffer(2, len, ac.sampleRate);
   for (let ch = 0; ch < 2; ch++) { const d = buf.getChannelData(ch); let b = 0; for (let i = 0; i < len; i++) { const w = Math.random() * 2 - 1; if (kind === 'rain') { d[i] = w * .16; if (Math.random() < .0009) for (let k = 0; k < 160 && i + k < len; k++) d[i + k] += (Math.random() - .5) * .5 * Math.exp(-k / 36); } else { b = (b + .02 * w) / 1.02; d[i] = b * 2.6; if (kind === 'fire' && Math.random() < .00012) { const g = .3 + Math.random() * .6; for (let k = 0; k < 420 && i + k < len; k++) d[i + k] += (Math.random() * 2 - 1) * g * Math.exp(-k / 55); } } }
@@ -445,10 +497,15 @@ function streak() { let k = 0; const d = new Date(); if (!(S.days[dayKey(d)]?.m 
 function statsPage() {
   document.title = 'Reading stats'; const ds = Object.values(S.days), sum = k => ds.reduce((a, d) => a + (+d[k] || 0), 0); let best = 0, run = 0, prev;
   for (const k of Object.keys(S.days).filter(k => S.days[k].m >= 1).sort()) { const t = Math.round(new Date(k + 'T12:00') / 864e5); run = t === prev + 1 ? run + 1 : 1; prev = t; best = Math.max(best, run); }
+  const week = Array.from({ length: 7 }, (_, i) => { const x = new Date(); x.setDate(x.getDate() - 6 + i); return [x.toLocaleDateString(undefined, { weekday: 'short' }), S.days[dayKey(x)]?.m || 0]; }), top = Math.max(S.set.goal, ...week.map(x => x[1]));
+  const chs = Object.values(S.read).reduce((a, l) => a + l.length, 0), bks = LIB.reduce((a, n) => { const q = readSet(n); return a + n.books.filter(b => b.chapters.every(c => q.has(c.n))).length; }, 0), whole = LIB.filter(n => readSet(n).size >= n.chapters.length).length;
+  const medals = [['First page', 'Finish a chapter', chs, 1, '#7fe0e6'], ['Settling in', 'Finish 10 chapters', chs, 10, '#8fd08a'], ['Lamp oil', 'Finish 100 chapters', chs, 100, '#ffd27a'], ['No sleep', 'Finish 500 chapters', chs, 500, '#ff9a6b'], ['Shelved', 'Finish a whole book', bks, 1, '#ff8fc9'], ['Half a library', 'Finish 10 books', bks, 10, '#e58fff'], ['The end', 'Finish a whole novel', whole, 1, '#b996ff'], ['A good week', 'Read 7 days in a row', best, 7, '#9fb4ff'], ['Habit', 'Read 30 days in a row', best, 30, '#ffb3a1'], ['Margins', 'Make 10 highlights', S.notes.length, 10, '#c8e070']];
   const cells = [], d = new Date(); d.setDate(d.getDate() - 7 * 25 - d.getDay()); for (const end = new Date(); d <= end; d.setDate(d.getDate() + 1)) { const m = S.days[dayKey(d)]?.m || 0; cells.push(`<i title="${d.toLocaleDateString(undefined, { day: 'numeric', month: 'long' })}: ${m >= 1 ? mins(m) : 'no reading'}" ${m >= 1 ? `style="background:color-mix(in srgb,var(--lit) ${Math.round(35 + 65 * Math.min(1, m / S.set.goal))}%,var(--unlit))"` : ''}></i>`); }
   app.innerHTML = `<div class="wrap">${topbar()}<main><h1 class="title">Reading stats</h1>
+    <div class="today">${ring((S.days[dayKey()]?.m || 0) / S.set.goal, Math.floor(S.days[dayKey()]?.m || 0) + ' min', `of ${S.set.goal} today`)}<div class="week" role="img" aria-label="Minutes read each day this week">${week.map(([a, m], i) => `<div style="--i:${i}"><span>${m >= 1 ? Math.round(m) : ''}</span><i style="height:${Math.max(3, m / top * 100)}%"></i><small>${a}</small></div>`).join('')}</div></div>
     <dl class="nums">${[[streak(), 'days in a row'], [best, 'longest streak'], [mins(sum('m')).replace('less than a minute', '0 min'), 'spent reading'], [sum('c').toLocaleString(), 'chapters finished'], [sum('w').toLocaleString(), 'words finished'], [S.set.wpm, 'words a minute']].map(([a, b]) => `<div><dt>${b}</dt><dd>${a}</dd></div>`).join('')}</dl>
     <h2 class="sec">Last six months</h2><div class="scrollx"><div class="cal" role="img" aria-label="Minutes read on each day of the last six months">${cells.join('')}</div></div><p class="hint" style="margin-top:.7rem">The brighter the square, the closer you got to your goal that day.</p>
+    <h2 class="sec">Medals</h2><ul class="medals">${medals.map(([a, b, v, g, k], i) => `<li class="${v >= g ? 'won' : ''}" style="--k:${k};--i:${i}"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 4l11 12 16-3 4 16 15 7-6 14 6 14-15 7-4 16-16-3-11 12-11-12-16 3-4-16-15-7 6-14-6-14 15-7 4-16 16 3z"/><circle cx="50" cy="50" r="27"/><path class="st" d="M50 31l5.6 12.6 13.7 1.3-10.3 9.2 3 13.5L50 60.700l-12 6.900 3-13.500-10.300-9.200 13.700-1.300z"/></svg><b>${a}</b><small>${v >= g ? b.replace(/^Finish/, 'Finished').replace(/^Make/, 'Made') : `${b}: ${Math.min(v, g)} of ${g}`}</small></li>`).join('')}</ul>
     <h2 class="sec">Daily goal</h2><div style="max-width:26rem">${range('goal', 'Minutes a day', 5, 180, 5, v => v + ' min')}</div>
     <h2 class="sec">By novel</h2>${LIB.map(n => `<a class="item" href="#/n/${n.slug}"><span class="q">${esc(n.title)}</span><small style="margin:.3rem 0">${progressLine(n)}</small><progress max="${n.chapters.length}" value="${readSet(n).size}" style="width:100%" aria-label="Progress"></progress></a>`).join('')}</main></div>`;
   bindSet($('main'));
@@ -492,18 +549,19 @@ const range = (k, name, a, b, st, fmt = v => v) => { FMT[k] = fmt; return `<div 
 const check = (k, name, hint = '') => `<div class="set sw"><label><span>${name}${hint ? `<small>${hint}</small>` : ''}</span><input type="checkbox" data-set="${k}" ${S.set[k] ? 'checked' : ''}></label></div>`;
 const seg = (k, name, o, cls = '') => `<div class="set"><div class="lab">${name}</div><div class="seg ${cls}" role="group" aria-label="${name}">${Object.entries(o).map(([v, l]) => `<button data-set="${k}" data-v="${v}" aria-pressed="${String(S.set[k]) === v}" ${cls === 'themes' ? `data-theme="${v}"` : ''} ${k === 'font' ? `style='font-family:${FACES[v][1]}'` : ''}>${l}</button>`).join('')}</div></div>`;
 function bindSet(root) {
-  const put = (k, v) => { const p = R?.el && here(); S.set[k] = v; save(); applySettings();
+  const put = (k, v) => { const p = R?.el && here(); S.set[k] = v; save(); if (k === 'theme') vt(applySettings, 'theme'); else applySettings();
     if (k === 'sound') sound(v); if (k === 'vol' && snd) snd.g.gain.value = v / 100;
-    if (!R?.el) return; if (k === 'bionic') return go(R.n, R.c, p);
+    if (!R?.el) return; if (k === 'art') { $('#rd').classList.toggle('noart', !v); layout(); goto_(p.b, p.f); update(); return; } if (k === 'bionic') return go(R.n, R.c, p);
     if (['font', 'size', 'lead', 'width', 'weight', 'para', 'justify', 'paged'].includes(k)) { if (k === 'paged') { auto.stop(); $('#view').scrollTop = 0; } layout(); goto_(p.b, p.f); document.fonts?.load?.(`16px ${FACES[S.set.font]?.[1] || 'serif'}`).then(() => { if (R?.el) { layout(); goto_(p.b, p.f); update(); } }); } };
   root.addEventListener('input', e => { const k = e.target.dataset.set; if (!k) return; if (e.target.type === 'range') { put(k, +e.target.value); e.target.closest('.set').querySelector('output').textContent = FMT[k](S.set[k]); } else if (e.target.type === 'checkbox') put(k, e.target.checked); else put(k, e.target.value); });
   root.addEventListener('click', e => { const b = e.target.closest('button[data-set]'); if (!b) return; const v = b.dataset.v; put(b.dataset.set, v === 'true' ? true : v === 'false' ? false : v); $$('button', b.parentElement).forEach(x => x.setAttribute('aria-pressed', x === b)); });
 }
 const themeSeg = () => seg('theme', 'Colour', THEMES, 'themes');
+const lookSet = () => seg('fx', 'Pictures', { full: 'Moving', still: 'Still' }) + check('amb', 'Drifting background while reading') + check('art', 'Chapter art and large first letters') + seg('flip', 'Turning pages looks like', { flip: 'Paper', slide: 'A slide', none: 'Instant' });
 function typePanel() {
   const d = panel('Text and display', themeSeg() + seg('paged', 'Move through a chapter by', { false: 'Scrolling', true: 'Turning pages' }) + range('size', 'Text size', 14, 34, 1, v => v + ' px') + seg('font', 'Font', Object.fromEntries(Object.entries(FACES).map(([k, v]) => [k, v[0]]))) +
     range('lead', 'Line spacing', 1.2, 2.2, .05, v => (+v).toFixed(2)) + range('width', 'Column width', 24, 54, 2, v => v + ' rem') + range('weight', 'Text weight', 300, 700, 50) + seg('para', 'Paragraphs', { gap: 'Spaced', indent: 'Indented' }) +
-    check('justify', 'Justify both edges') + check('bionic', 'Bold word starts', 'Bolds the first letters of each word to guide your eye') + range('dim', 'Dim the screen', 0, 75, 5, v => v + '%') + range('warm', 'Warm light', 0, 60, 5, v => v + '%'));
+    check('justify', 'Justify both edges') + check('bionic', 'Bold word starts', 'Bolds the first letters of each word to guide your eye') + range('dim', 'Dim the screen', 0, 75, 5, v => v + '%') + range('warm', 'Warm light', 0, 60, 5, v => v + '%') + lookSet());
   bindSet(d);
 }
 function voiceHtml() { const vs = synth?.getVoices().filter(v => /^en/i.test(v.lang)) || []; return `<div class="set"><label for="vo">Voice</label><select class="field" id="vo" data-set="voice"><option value="">Choose for me</option>${vs.map(v => `<option value="${esc(v.voiceURI)}" ${v.voiceURI === S.set.voice ? 'selected' : ''}>${esc(v.name)} (${esc(v.lang)})</option>`).join('')}</select><small style="margin-top:.4rem">Voices come from your device, so phones and Edge usually have the most natural ones.</small></div>`; }
@@ -565,7 +623,7 @@ async function quoteCard(t, n, c) {
   d.addEventListener('click', e => { const k = e.target.dataset.k; if (k === 'dl') download('quote.png', blob); if (k === 'sh') navigator.share({ files: [file] }).catch(() => {}); });
 }
 function settingsPanel() {
-  const d = panel('Settings', themeSeg() + range('goal', 'Daily goal', 5, 180, 5, v => v + ' min') + check('hide', 'Hide chapter titles I have not reached', 'Shows only the number, so titles spoil nothing') + (synth ? voiceHtml() : '') + `
+  const d = panel('Settings', themeSeg() + (R ? '' : lookSet()) + range('goal', 'Daily goal', 5, 180, 5, v => v + ' min') + check('hide', 'Hide chapter titles I have not reached', 'Shows only the number, so titles spoil nothing') + (synth ? voiceHtml() : '') + `
     ${installEvt ? '<div class="set"><button class="btn" data-k="inst">Install as an app</button></div>' : ''}
     <div class="set"><div class="lab">Your data</div><p class="hint" style="margin-bottom:.8rem">Your place, notes and stats live only in this browser. To move them to another device, save a backup here and open it there.</p><div class="row"><button class="btn" data-k="out">Save backup</button><button class="btn" data-k="in">Open backup</button><button class="btn" data-k="wipe">Erase everything</button></div><input type="file" accept=".json,application/json" hidden></div>`, () => { if (!R) route(); });
   bindSet(d); const f = $('input[type=file]', d); let sure;
@@ -590,21 +648,20 @@ const ACT = {
 const NEED = new Set(['contents', 'type', 'tools', 'mark', 'listen']);
 document.addEventListener('click', e => { const b = e.target.closest('[data-act]'); if (!b || b.disabled) return; const f = ACT[b.dataset.act]; if (f && (!NEED.has(b.dataset.act) || R?.el)) f(b); });
 document.addEventListener('keydown', e => {
-  if (!R?.el || e.ctrlKey || e.metaKey || e.altKey || $('.scrim,.rsvp') || /INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) return;
+  if (!R?.el || e.ctrlKey || e.metaKey || e.altKey || $('.scrim,.rsvp,.bookend') || /INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) return;
   if ((e.key === ' ' || e.key === 'Enter') && /BUTTON|A/.test(e.target.tagName)) return;
   const size = d => { S.set.size = clamp(S.set.size + d, 14, 34); const p = here(); applySettings(); layout(); goto_(p.b, p.f); update(); };
   const K = { ArrowRight: () => turn(1), PageDown: () => turn(1), ' ': () => turn(e.shiftKey ? -1 : 1), ArrowLeft: () => turn(-1), PageUp: () => turn(-1), n: () => step(1), p: () => step(-1), b: toggleMark, l: listen, a: () => auto.on ? auto.stop() : auto.start(), c: contentsPanel, '/': () => searchPanel(R.n), '+': () => size(1), '=': () => size(1), '-': () => size(-1), '?': keysPanel,
-    t: () => { const k = Object.keys(THEMES); S.set.theme = k[(k.indexOf(S.set.theme) + 1) % k.length]; applySettings(); save(); toast(THEMES[S.set.theme]); }, f: () => document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen?.().catch(() => {}), Escape: () => $('#rd').classList.toggle('quiet') };
+    t: () => { const k = Object.keys(THEMES); S.set.theme = k[(k.indexOf(S.set.theme) + 1) % k.length]; vt(applySettings, 'theme'); save(); toast(THEMES[S.set.theme]); }, f: () => document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen?.().catch(() => {}), Escape: () => $('#rd').classList.toggle('quiet') };
   const f = K[e.key.length === 1 ? e.key.toLowerCase() : e.key]; if (f) { e.preventDefault(); f(); }
 });
 
 /* ---------- routes ---------- */
-let cur = {};
+let was; // the novel page last shown: picking another spine keeps your scroll
 async function route() {
   $('.scrim')?.remove(); const [, a, slug, k, v] = location.hash.split('/'), n = a === 'n' && novel(slug), at = jump; jump = null; cur = { n };
   if (n && k === 'c' && n.byN.has(+v)) { await openChapter(n, n.byN.get(+v), at); if (at?.q && R?.el) { const i = R.text.toLowerCase().replace(/'/g, '’').indexOf(at.q.toLowerCase().replace(/'/g, '’'), (R.blocks[0]?.textContent || '').length); if (i >= 0) goOffset(i, i + at.q.length); } return; }
-  closeReader(); if (n) novelPage(n, k === 'b' ? v - 1 : null); else if (a === 'notebook') notebookPage(); else if (a === 'stats') statsPage(); else libraryPage();
-  scrollTo(0, 0);
+  closeReader(); await vt(() => { if (n) novelPage(n, k === 'b' ? v - 1 : null); else if (a === 'notebook') notebookPage(); else if (a === 'stats') statsPage(); else libraryPage(); if (!(k === 'b' && was === slug)) scrollTo(0, 0); was = slug; Scenes.scan(); drift(); });
 }
 applySettings(); synth?.getVoices();
 (async () => {

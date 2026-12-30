@@ -1,7 +1,7 @@
 // App files and chapter lists: newest first, saved copy when offline.
 // Chapters: saved copy straight away, refreshed in the background.
-const APP = 'novels-app-v1', TEXT = 'novels-text-v1';
-const SHELL = ['./', 'reader/style.css', 'reader/app.js', 'reader/marked.js', 'manifest.webmanifest', 'README.md', 'reader/icon-192.png',
+const APP = 'novels-app-v2', TEXT = 'novels-text-v1';
+const SHELL = ['./', 'reader/style.css', 'reader/app.js', 'reader/scenes.js', 'reader/fonts/grenze-gotisch-latin-wght-normal.woff2', 'reader/marked.js', 'manifest.webmanifest', 'README.md', 'reader/icon-192.png',
   'reader/fonts/literata-latin-wght-normal.woff2', 'reader/fonts/literata-latin-wght-italic.woff2', 'reader/fonts/schibsted-grotesk-latin-wght-normal.woff2'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(APP).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('novels-') && k !== APP && k !== TEXT).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
