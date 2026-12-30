@@ -2,7 +2,7 @@
 
 The sky has been cut open. Angels are sewing it shut with people, demons are tearing out the stitches, and Damian Ravencrest has just told everyone that he got the worst power in the room. He is lying.
 
-**Book One: The Open Sky**
+**Book One: The Open Sky** (complete)
 
 1. [Second Place](book-01-the-open-sky/chapter-0001-second-place.md)
 2. [Nobody Gives You That for Nothing](book-01-the-open-sky/chapter-0002-nobody-gives-you-that-for-nothing.md)
@@ -79,3 +79,25 @@ The sky has been cut open. Angels are sewing it shut with people, demons are tea
 73. [The Lamplighter](book-01-the-open-sky/chapter-0073-the-lamplighter.md)
 74. [Page One (Jasmine Rathore)](book-01-the-open-sky/chapter-0074-page-one.md)
 75. [Everyone Has a Theory (Evie Nightingale)](book-01-the-open-sky/chapter-0075-everyone-has-a-theory.md)
+76. [The Empty Chair (Rhea Stroud)](book-01-the-open-sky/chapter-0076-the-empty-chair.md)
+77. [The Half Second (Cassius Valois)](book-01-the-open-sky/chapter-0077-the-half-second.md)
+78. [This Time](book-01-the-open-sky/chapter-0078-this-time.md)
+79. [Lucy (Luciel Everhart)](book-01-the-open-sky/chapter-0079-lucy.md)
+80. [I Come Back](book-01-the-open-sky/chapter-0080-i-come-back.md)
+
+**Book Two: Name Withheld**
+
+81. [Onions](book-02-name-withheld/chapter-0081-onions.md)
+82. [The Second Murderer (Lucan Winterbourne)](book-02-name-withheld/chapter-0082-the-second-murderer.md)
+83. [Nine Carriages](book-02-name-withheld/chapter-0083-nine-carriages.md)
+84. [Towels](book-02-name-withheld/chapter-0084-towels.md)
+85. [The Coat, the Mask and the Telephone (Theo Ravencrest)](book-02-name-withheld/chapter-0085-the-coat-the-mask-and-the-telephone.md)
+86. [One Hundred and One](book-02-name-withheld/chapter-0086-one-hundred-and-one.md)
+87. [The Stair (Toby Ashgrove)](book-02-name-withheld/chapter-0087-the-stair.md)
+88. [One Short](book-02-name-withheld/chapter-0088-one-short.md)
+89. [Next (Theo Ravencrest)](book-02-name-withheld/chapter-0089-next.md)
+90. [One Gift (Seraphine Vale)](book-02-name-withheld/chapter-0090-one-gift.md)
+91. [The Invisible Man](book-02-name-withheld/chapter-0091-the-invisible-man.md)
+92. [A Walk (Luciel Everhart)](book-02-name-withheld/chapter-0092-a-walk.md)
+93. [The Draw](book-02-name-withheld/chapter-0093-the-draw.md)
+94. [Eleven Seconds](book-02-name-withheld/chapter-0094-eleven-seconds.md)

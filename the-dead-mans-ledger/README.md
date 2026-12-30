@@ -637,7 +637,7 @@ In a world where magic is borrowed and the poor repay it, a boy who is dead on p
 589. [Before Tea](book-15-not-supposed-to-be-alive/chapter-0589-before-tea.md)
 590. [No Trouble at All](book-15-not-supposed-to-be-alive/chapter-0590-no-trouble-at-all.md)
 
-**Book Sixteen: The Tenant** (in progress)
+**Book Sixteen: The Tenant** (complete)
 
 591. [By Appointment](book-16-the-tenant/chapter-0591-by-appointment.md)
 592. [Deathwatch (Interlude: Evander)](book-16-the-tenant/chapter-0592-deathwatch.md)
@@ -649,3 +649,13 @@ In a world where magic is borrowed and the poor repay it, a boy who is dead on p
 598. [Hold](book-16-the-tenant/chapter-0598-hold.md)
 599. [Footing (Interlude: Bess)](book-16-the-tenant/chapter-0599-footing.md)
 600. [The Tenant](book-16-the-tenant/chapter-0600-the-tenant.md)
+601. [Daylight](book-16-the-tenant/chapter-0601-daylight.md)
+602. [A Window for Bess (Interlude: Tenon)](book-16-the-tenant/chapter-0602-a-window-for-bess.md)
+603. [Gloves](book-16-the-tenant/chapter-0603-gloves.md)
+604. [Condemned](book-16-the-tenant/chapter-0604-condemned.md)
+605. [A Wet Night (Interlude: Mr. Hobbs)](book-16-the-tenant/chapter-0605-a-wet-night.md)
+606. [What Are You Standing On?](book-16-the-tenant/chapter-0606-what-are-you-standing-on.md)
+607. [Through the Floor](book-16-the-tenant/chapter-0607-through-the-floor.md)
+608. [If They’ve Never Heard of You (Interlude: Quoin)](book-16-the-tenant/chapter-0608-if-they-ve-never-heard-of-you.md)
+609. [Before Noon](book-16-the-tenant/chapter-0609-before-noon.md)
+610. [In Good Order](book-16-the-tenant/chapter-0610-in-good-order.md)
