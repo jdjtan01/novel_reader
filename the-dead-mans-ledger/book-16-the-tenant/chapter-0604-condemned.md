@@ -88,7 +88,7 @@ She was holding up her sword.
 
 There was a foot and a half of it. It hadn’t been broken. There was a proper point, and it had been ground, a good while ago, by somebody who knew how. It was just that it was short.
 
-“It’s always been this long,” said Isaure. She sounded puzzled. “Hasn’t it? I’ve had it since I was fifteen. I have always had to get in so *close.*” She turned it over. She looked at her arm, and she looked at the balance of it, in her fingers, that was all wrong. She’d gone pale. “Idris,” she said. “What did he take?”
+“It’s always been this long,” said Isaure. She sounded puzzled. “Hasn’t it? I had it out of the Wardens’ rack. I sent it back twice; you would think I’d have mentioned it. I have always had to get in so *close.*” She turned it over. She looked at her arm, and she looked at the balance of it, in her fingers, that was all wrong. She’d gone pale. “Idris,” she said. “What did he take?”
 
 I’d got my arm round her. I could feel her shaking. It was rage, for the most part.
 

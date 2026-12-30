@@ -659,3 +659,16 @@ In a world where magic is borrowed and the poor repay it, a boy who is dead on p
 608. [If They’ve Never Heard of You (Interlude: Quoin)](book-16-the-tenant/chapter-0608-if-they-ve-never-heard-of-you.md)
 609. [Before Noon](book-16-the-tenant/chapter-0609-before-noon.md)
 610. [In Good Order](book-16-the-tenant/chapter-0610-in-good-order.md)
+
+**Book Seventeen: Nine Miles to Kesh** (in progress)
+
+611. [Wet Paint](book-17-nine-miles-to-kesh/chapter-0611-wet-paint.md)
+612. [What She Had On](book-17-nine-miles-to-kesh/chapter-0612-what-she-had-on.md)
+613. [Dust Sheets](book-17-nine-miles-to-kesh/chapter-0613-dust-sheets.md)
+614. [Half an Inn (Interlude: Quen)](book-17-nine-miles-to-kesh/chapter-0614-half-an-inn.md)
+615. [Three Hundred Contracts](book-17-nine-miles-to-kesh/chapter-0615-three-hundred-contracts.md)
+616. [The Silhouette (Interlude: Isaure Kesh)](book-17-nine-miles-to-kesh/chapter-0616-the-silhouette.md)
+617. [Back to the Beginning](book-17-nine-miles-to-kesh/chapter-0617-back-to-the-beginning.md)
+618. [The Last Coat (Interlude: Aurelian Kesh)](book-17-nine-miles-to-kesh/chapter-0618-the-last-coat.md)
+619. [Shutting Up the House (Interlude: Isaure, aged fourteen)](book-17-nine-miles-to-kesh/chapter-0619-shutting-up-the-house.md)
+620. [An Uninterrupted View](book-17-nine-miles-to-kesh/chapter-0620-an-uninterrupted-view.md)
