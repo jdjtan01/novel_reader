@@ -22,7 +22,7 @@ Cordelia Sinclair had on a gray dress, and white gloves. She’d brought a tray.
 
 He’d got his face ready. It was the blank, willing, slightly stupid one. “Sorry, miss,” he said. “I was looking for the linen.”
 
-“Damian Ravencrest,” said the Registrar. “You were born on the fourteenth of January, at ten past six in the morning, over a shop. You had croup. When you were seven you took the back off the wireless. You’ve had eleven jobs. You take your tea black.” She’d put the tray down, and she was pouring. “Nobody’s told me. I want you to know that your friends have all been perfectly silent. It was the rolls. You signed for the staff lunches in Aurelle. There was always one more roll taken than there’d been people.”
+“Damian Ravencrest,” said the Registrar. “You were born on the fourteenth of July, at ten past six in the morning, over a shop. You had croup. When you were seven you took the back off the wireless. You’ve had eleven jobs. You take your tea black.” She’d put the tray down, and she was pouring. “Nobody’s told me. I want you to know that your friends have all been perfectly silent. It was the rolls. You signed for the staff lunches in Aurelle. There was always one more roll taken than there’d been people.”
 
 He looked at the cup. It had a line down one side. It was hers, too. He could see it without trying. It ran from the collarbone down to the hip, on the left. It was where you’d carry a child.
 
