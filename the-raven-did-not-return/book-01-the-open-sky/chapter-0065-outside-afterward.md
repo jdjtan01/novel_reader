@@ -191,4 +191,3 @@ He’d got the two nines touching.
 They had all laughed. It was late, and he was eleven, and he’d got mustard on his nose.
 
 Levanter hadn’t. He was looking at that bit of paper as you’d look at a crack in a hull.
-
