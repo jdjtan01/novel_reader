@@ -54,7 +54,7 @@ Toby didn’t like that. He had hairs standing up that he didn’t know he had. 
 
 They’d none of them got an idea. You could see it hurt.
 
-“All right,” he said. “Never mind. We’ll just do it like we did for Priya.”
+“All right,” he said. “Never mind. We’ll just do it like we do for the girl in the wall.”
 
 He pulled out the bench. He sat himself down, right next to that low chair. He turned it, just a little bit, so that they were facing. He put his forearms on the table, and he looked at it. He did it properly. He looked at where her face would be, if she had her chin on her fists.
 

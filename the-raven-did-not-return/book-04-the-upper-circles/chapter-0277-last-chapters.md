@@ -38,7 +38,7 @@ She was crying so much that she couldn’t see. She’d wiped it with her sleeve
 
 > *He had a bad chest, that last winter. He was eighty-three. It was snowing. They’d all come. There were that many of them, they’d had to borrow chairs. He was looking at the ceiling. There was a mark on it like a goat.*
 >
-> *“There’s this feller,” he said…*
+> *“There’s my mate’s grandad,” he said…*
 
 It stopped there. Everything did.
 

@@ -24,7 +24,7 @@ She’d had them all swear. She’d got up on a tram. “*Right!*” she’d sai
 
 “*WEATHER!*” four thousand people had yelled back.
 
-There was a pause. There was a small old lady, with an accordion. “Only,” said Mrs. Pell, “could he do my bellows while he’s here?”
+There was a pause. There was a small old man, with an accordion. “Only,” said Mr. Pell, “could he do my bellows while he’s here?”
 
 ---
 

@@ -16,6 +16,18 @@ So he’d done his one. And then he’d done another, because the big fellow’s
 
 It’d taken him until noon. They’d been so *careful*. They told it with their eyes on the planks. There was one who’d broken his own lamp so that he needn’t look at what he was doing. There was one who had got a doll. He’d taken it off a child on the fourth terrace, in 1348, on an order. He’d kept it dry ever since. “I thought that she might come *back* for it,” he said.
 
+There’d been something on his arm, too, while he was waiting for the glue. They’d put it very small.
+
+> *Mr. Ravencrest. We don’t like to bring it up on a holiday. You have had all nine of your Veins open since the sea wall. You’ve unpicked one Empyrean, and you have taken the needle out of another. We can’t go on putting “Sworn” on the forms.*
+>
+> *You’re due to go up. You know what it is. It’s a night by yourself, with whatever you’ve been refusing to look at.*
+>
+> *We wondered if you’d mind leaving it for a bit.*
+
+*Why?* he’d thought.
+
+> *No reason,* they said. All six of them had written it.
+
 He missed Theo so much that it was like a stitch. *What would you do?* he thought. And he’d known. He got a bit of card.
 
 **YOU CAN JUST TELL ME, IF YOU LIKE.**
@@ -74,7 +86,7 @@ She’d put her head down on his shoulder. She’d reached over, and shut the li
 
 It was easier. It *was*. There’d been a ship going by with all of its lamps lit, and somebody was singing. He’d thought, *That’s how you do it, then. You just say so.* He’d felt that small cold place get a bit less. He would’ve sworn to it.
 
-He had shut his eyes. He slept right through, for the first time since that night. She’d stayed awake and looked at him.
+He’d reached out, and knocked on the planks. It was three times. He’d done it every night since April, wherever he was. *Good night,* he told whoever it was for. *You feel tall.* Then he had shut his eyes. He slept right through, for the first time since that night. She’d stayed awake and looked at him.
 
 ---
 

@@ -10,7 +10,7 @@ Damian looked. There was a biscuit tin, a screwdriver, and Dev’s shirt. There 
 
 “A toothbrush,” he said.
 
-Marcus’s itinerary had a map. It was the one from the *Ledge*, with additions. Everyone on nineteen thousand ledges had chipped in. It had the good pub on it. There were five sheets that you could hardly read for notes, and there was a sixth with a drawing of a wall. After that there were three more. He’d put them in for the sake of completeness. They had a number at the top, and that was all.
+Marcus’s itinerary had a map. It was the one from the *Ledge*, with additions. All nineteen thousand of the ledge shift had chipped in. It had the good pub on it. There were five sheets that you could hardly read for notes, and there was a sixth with a drawing of a wall. After that there were three more. He’d put them in for the sake of completeness. They had a number at the top, and that was all.
 
 “I left room,” said Marcus. “I thought that we could fill it in.”
 

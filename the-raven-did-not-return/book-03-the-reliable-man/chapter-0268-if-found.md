@@ -50,7 +50,7 @@ It was so *light*. It was all claws and bones. It was shaking. It had its beak o
 
 It told him.
 
-It wasn’t very good at stories. It was a bird. It was only a lot of bits. There’d been a dustbin, and it’d been small, and there had been a boy with cold hands, who’d put it inside of his jersey. There’d been bread and milk. There was a window that was always open. And the boy had got big, and he had gone out of the door one night. And it had gone after him. It’d *looked*. It had been everywhere. It’d got outside in the end, it’d found a hole. There was something out there that wanted to come in. It had thought about the boy with the cold hands, and how he’d never shut that window.
+It wasn’t very good at stories. It was a bird. It was only a lot of bits. There’d been a dustbin, and it’d been small, and there had been a boy with cold hands, who’d put it inside of his jersey. There’d been bread and milk. There was a window that was always open. And the boy had got big, and he had gone out of the door one night with a kit bag. And it had gone after him. It’d *looked*. It had been everywhere. It’d got outside in the end, it’d found a hole. There was something out there that wanted to come in. It had thought about the boy with the cold hands, and how he’d never shut that window.
 
 So it had pulled its tail.
 
@@ -127,7 +127,7 @@ There was a sort of cough. It was the one with the scars, who’d had to be thum
 
 “Please,” said the demon. “Did he get *down?*”
 
-Hana had got her tuba. She was holding on to it like you’d hold a person. You wouldn’t have thought that she could speak.
+Hana had hold of the tuba player’s hand. You wouldn’t have thought that she could speak.
 
 “His wife went next door for a ladder,” said Hana. “In her nightie.” It was a thread. It was all over the place. “It wouldn’t reach. So they’d fetched the whole street. There was about nine of them. They had a blanket. And he shouts down, ‘I can’t, Doreen, I’ve got the *goat!*’ And she says…”
 

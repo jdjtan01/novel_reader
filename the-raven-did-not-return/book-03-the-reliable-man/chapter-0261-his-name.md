@@ -20,7 +20,7 @@ She had got up out of the chair. She’d been told not to. She’d nine ribs gon
 
 They had. She looked at his hands. There wasn’t anywhere that you could have said, that’s iron, and that’s him.
 
-They had come up behind her. They were all of them there, the whole of the line. She could hear them breathing. There was the lad, the thin one, sliding down off his string. He’d gone the color of tallow. He could hardly stand. There was the tall one with the pot, and the one with the good sword. There were nineteen thousand of the Third, and sixty pirates. They’d fetched whatever they had. They had made a ring around him, four thousand deep. They weren’t cheering.
+They had come up behind her. They were all of them there, the whole of the line. She could hear them breathing. There was the lad, the thin one, sliding down off his string. He’d gone the color of tallow. He could hardly stand. There was the tall one with the pot, and the one with the good sword. There were nineteen thousand from the ledges, and sixty pirates. They’d fetched whatever they had. They had made a ring around him, four thousand deep. They weren’t cheering.
 
 “Let us take it,” said the lad. “Marshal. There’s a lot of us. You only need five minutes. You *said*.”
 

@@ -11,6 +11,8 @@
 
 **DAY 3.** He came and stood by my bed at midnight. He thought that I was asleep. He had a glass of water. He put it down on the right side, and then he looked at it, and he moved it about half an inch. He stood there for AGES. Then he sat down on the floor with his back against the bed.
 
+Dame asked me to do the wall, while he’s away. So I do it on the headboard. Three knocks. *Good night. You feel tall.* Callum does it as well now. He doesn’t know who it’s for either.
+
 I put my hand out and patted him on the head. He nearly went through the ceiling.
 
 *(1) You can go to BED,* I signed. *(2) I’m twelve. (3) You’ve got the next room, and there’s a string.*
@@ -80,6 +82,10 @@ Callum looked at the biscuit for a long time.
 I hadn’t ever thought. I listened again. It’d come up quite close. It wasn’t sad. It was more like when you’ve been put down for a nap and you’ve woken up, and there’s nobody in the kitchen.
 
 *(1) It wants to know when he’s coming back,* I told him. *(2) I said, “Same.”*
+
+A crate came, on the train. It was four hundred pairs of boots, for the pilgrims. They were all the right sizes. It was from **Magnus Vale**. There was a card. *I understand that you have had some weather,* it said. *Do give my regards to your brother’s friend in the coat.*
+
+I showed Nana. She put it in her handbag. She didn’t make a joke.
 
 **DAY 9.** He’s done it. He came in with it on a plate. He was holding it in both hands. It was toast. It was BROWN. It was brown ALL OVER.
 

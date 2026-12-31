@@ -14,7 +14,7 @@ Damian shut his mouth. He’d been about to say something to Callum. Whatever it
 
 *What’s it doing?* Damian signed.
 
-Theo had to think about how to put it. He pressed the processor against his skull. Up there, it had always been a sort of pacing. To and fro. He’d heard it when he was ten, on the roof in Averill, and he’d thought it was the wind. He’d heard it in January. It’d sounded like Nana when somebody was late.
+Theo had to think about how to put it. He pressed the processor against his skull. Up there, it had always been a sort of pacing. To and fro. He’d heard it when he was eleven, on the roof in Averill, and he’d thought it was the wind. He’d heard it in January. It’d sounded like Nana when somebody was late.
 
 It wasn’t pacing now. It had got down on its hands and knees, if it had hands and knees. It was right on the other side. It was holding its breath.
 
@@ -28,7 +28,7 @@ Callum had gone gray. He put his hand up, slowly, and cupped it behind his ear.
 
 ---
 
-It was four o’clock. There were a quarter of a million people on that plain, and a hundred and thirty thousand angels and demons, and at ten past seven they were all going to have a battle.
+It was four o’clock. There were a quarter of a million people on that plain, and a hundred thousand angels and demons, and at ten past seven they were all going to have a battle.
 
 They’d have to have it in a whisper.
 
@@ -50,7 +50,7 @@ They did it in the street. They did it in rows, like a dance class, sixty at a t
 
 He only gave them nine. That was all you needed. *Hold. Let go. Pull. Shift up. Hurt. Help. Yes. No.* And the last one, which was two fingers to the chest, and turn your hand over. He hadn’t been going to put that in. It was private. Then he’d looked at all those white faces, with their hands held up in front of them like mittens, and thought, *Well. They might want it.*
 
-The bakers had it in ten minutes. The pirates had it in two, and then he found out that they’d been using something like it for years, for robbing people. The kings were awful. Wren Halloway’s Posy was six, and she was the best in the city, and she went along the line of kings and smacked their fingers.
+The bakers had it in ten minutes. The pirates had it in two, and then he found out that they’d been using something like it for years, for robbing people. The kings were awful. Wren Halloway’s Posy was seven, since the party, and she was the best in the city, and she went along the line of kings and smacked their fingers.
 
 Mrs. Greaves was seventy-one, and her hands didn’t open all the way. She did *hold* with her fists. It looked better. He changed it.
 
@@ -68,7 +68,7 @@ Only the pit was left. There were sixty thousand demons down there, and a drum.
 
 *THEY aren’t,* Theo signed.
 
-He’d met Marshal Rend. He’d only been behind a chair at the time, with a cap on, pretending to be a waiter. He’d had his ear in. He knew what that low, tired, beautiful voice sounded like underneath, and he’d never told Dame, because Dame had looked so sad already.
+He’d met Marshal Rend. He wasn’t supposed to have. He’d been holding the flag, at the back, with a cap on, and nobody had counted him. He’d had his ear in. He knew what that low, tired, beautiful voice sounded like underneath, and he’d never told Dame, because Dame had looked so sad already.
 
 It sounded like somebody banging on a door with both fists. *Let me out. Let me out. Is anybody there?*
 

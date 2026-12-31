@@ -14,7 +14,7 @@ He had a pint. He’d had a letter that morning. It’d come by gull. *It kicked
 
 It was in his top pocket. He’d read it nineteen times.
 
-“There’s this feller,” said Big Colin. “He’s married, right? He’s married to a woman called Doreen.”
+“So, there’s my mate’s grandad,” said Big Colin. “He’s got this goat, right? And he’s married to a woman called Doreen.”
 
 There was somebody giggling already. That’d be Hana.
 
@@ -26,7 +26,7 @@ He did the ladder. He did the vicar. He did Doreen coming out on the step. They 
 
 They’d be all right, thought Colin. All of them would. He’d tell Jas.
 
-“So he’s up there,” said Colin. “On the roof. And it’s two in the morning. And he’s got hold of this goat.”
+“So he’s up there,” said Colin. “On the shed. And it’s *pouring*. And he’s got no trousers on. And he shouts down to her, ‘Doreen! Fetch the *ladder!*’ And she looks up at him. And she looks at the goat. And she says…”
 
 He’d stopped. He took a drink. He let it go quiet.
 

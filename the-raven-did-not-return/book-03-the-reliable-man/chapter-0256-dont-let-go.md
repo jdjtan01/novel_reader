@@ -8,7 +8,7 @@ It was going like a rabbit’s. It was knocking on his own ribs. He could smell 
 
 “There’s three. They’re all Theo. It’s from before. It’s his *voice*. He asked for a drink.” There was a pause. He could feel him swallow. “I heard them. I had it in my hand. You asked me to make it go, and I said that it was dead. I said it to your face. I had a mask on.
 
-“I told myself that it was to spare you. It wasn’t. I wanted it. I couldn’t stand for it to be yours. I’ve let you wear it around your neck for eight days, and I watched you say good night to it. I kept on saying *after*.”
+“I told myself that it was to spare you. It wasn’t. I wanted it. I couldn’t stand for it to be yours. I’ve let you wear it around your neck for twenty-five days, and I watched you say good night to it. I kept on saying *after*.”
 
 *Thump,* it went. *Thump, thump.*
 

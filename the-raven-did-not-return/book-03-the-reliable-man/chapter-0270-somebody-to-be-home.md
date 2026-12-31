@@ -6,7 +6,7 @@ She had the feather on her knee. It was the one that had come down on the boat, 
 
 It was the twentieth of September. It was raining. They’d buried him on the Friday, on the hill over the harbor, where you could see the rowing. There had been a hundred thousand people. There was a demon who’d carved the stone. *COLIN,* it said. *HE GOT DOWN.*
 
-“Nat had him out of a bin,” she said. “He was nine. He had a voice on him like a rusty bucket, and he’d have your rings off. I told him, no birds. I *told* him. He slept on that child’s head for eleven years.” She was stroking it, along the good side. “He went off out of the window the same night that your father did. I’d thought that a cat had got him.”
+“Nat had him out of a bin,” she said. “He was nine. He had a voice on him like a rusty bucket, and he’d have your rings off. I told him, no birds. I *told* him. He slept on that child’s head for eleven years. And then Nat went off to the rigs. He was twenty.” She was stroking it, along the good side. “The bird went out of the window after him, that same night. Nat came home for Christmas. *He* never did. I’d thought that a cat had got him.”
 
 “There was a splint,” said Damian. “On his wing. It’s really old. It was done up with somebody’s hair.”
 

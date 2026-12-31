@@ -44,7 +44,7 @@ People had closed up. That was what got him. They hadn’t any weapons, and they
 
 He said it like a man reading off a card.
 
-He had the hilt of that blue sword in his fingers, the slim one. There were four inches left on it. He opened his hand, and let it drop.
+He had the hilt of Stormwake in his fingers, the slim blue one. There were four inches left on it. He opened his hand, and let it drop.
 
 *He’s done,* thought Marcus. *Oh, mate. You’re done in.* He’d carried it as far as anybody could. He was the best that they had. He was the best in the world. And he could cut a mountain in half, could Damian, but he couldn’t do *this*. There wasn’t anybody who could.
 

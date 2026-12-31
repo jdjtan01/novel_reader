@@ -66,7 +66,7 @@ Underneath the table there was a knee against his. It pressed.
 
 He looked at Lucy. She was listening to the soup story with her chin on her hand. She hadn’t turned her head. She’d seen it too.
 
-*I’ll ask,* he thought. *I’ll do it properly. I won’t trick them. They’ll say it when they can.* He knew about that, as well. He’d kept somebody waiting on a wall for eight days.
+*I’ll ask,* he thought. *I’ll do it properly. I won’t trick them. They’ll say it when they can.* He knew about that, as well. He’d kept somebody waiting on a wall for twenty-five days.
 
 He was reaching for his cup when he saw the other end of the table. They’d cleared the papers off everywhere, for the visitors. There was just the one place that they had left alone. It looked as if nobody had even thought of it. It looked as though their eyes went around it.
 

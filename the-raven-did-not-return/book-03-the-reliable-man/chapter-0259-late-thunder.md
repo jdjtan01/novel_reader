@@ -10,7 +10,7 @@ He’d been waiting for this *all evening*. He’d been made to walk! He had gon
 
 “*Oh, là,*” he’d said, and kicked off his shoes.
 
-You must picture it. There are ninety thousand angels, and they’re coming down like snow in a street lamp. There’s an army of demons coming over the lip. In between is a city full of bakers. They’re brave, and they are exhausted, and they’ve got mops. It’s going to be a massacre. And up on the roof of the bell there are two boys, back to back. One of them’s got his eyes shut.
+You must picture it. There are thirty thousand angels, and they’re coming down like snow in a street lamp. There’s an army of demons coming over the lip. In between is a city full of bakers. They’re brave, and they are exhausted, and they’ve got mops. It’s going to be a massacre. And up on the roof of the bell there are two boys, back to back. One of them’s got his eyes shut.
 
 “West gate,” says the one with his eyes shut. “A girl. She’s got a tin hat.”
 
@@ -28,7 +28,9 @@ It isn’t a flash. A flash is a thing that you see. It’s only that he was on 
 
 He never saw such a thing in his life. He was running beside him! He’d got himself up to four hundred meters in a second, his scarf was on fire. He’d see that blue thread go by him, and it’d go through the needle’s eye of a street, under a cart, between two people who were kissing. There’d be a touch. It was one touch, and a demon as big as a barn would sit down. The spear would fall out of his hand. *Click.* “The school!” *Click.* “Sorry, back again, it’s the *same* cat!” *Click!* He was crossing the city from one end to the other in the time that it takes to say so. He’d pass Cassius going out, and he would pass him coming back, and he’d *wink*.
 
-He was so happy. You could taste it. It was like oranges.
+And it wasn’t only the two of them. Cassius saw all sorts of things that night, going by. There was Sabine Blackthorn, on the roof of the bank, in her good coat. She was plucking the spears out of people’s hands with a wire, one at a time, like a woman deadheading roses. She *yawned*. There was that gray dog. She’d let herself get big. She was as high as the tram shed, and she had four demons pinned under one paw, and she was telling them about toast. There was a very small old lady in a purple hat, with her handbag held out. An ax as long as a barge pole had just gone into it. It hadn’t come out again. “*Next,*” she was saying.
+
+He was so happy, that boy. You could taste it. It was like oranges.
 
 And there wasn’t any thunder. That was what made the hair rise on your neck. All of that light, and it hadn’t got a sound. There was only that voice. It was very steady, and a bit hoarse. “Steps of the bank. Two. There’s one behind her. Fountain. Garrick’s got three on him. *North wall*, they’ve lost the rope. Now the school. *Now*, Dame.”
 

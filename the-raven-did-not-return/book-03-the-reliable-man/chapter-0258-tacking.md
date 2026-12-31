@@ -12,7 +12,7 @@ He could *hear*.
 
 It was all around him. It’d come bounding across the field, and it had knocked him over and licked his face. The tower was telling him about 1959. The rope was. There was a nail in the trapdoor that had been put in crooked by a man called Stan, who’d just heard that he was a father. *Hello,* he thought. He was laughing, with his nose running. *Hello, hello. Oh, I missed you. How did you break?*
 
-*You great lemon,* said his arm. It was all lit up. *I’ve been standing here for a* week*.*
+*You great lemon,* said his arm. It was all lit up. *I’ve been standing here for* weeks*.*
 
 And there was the edge. It was in his hand, wet, and cold, and in the most awful pain. It’d been listened to by nobody at all. He shut his eyes, and he asked it.
 
@@ -56,7 +56,7 @@ Then he heard them cheer. He was right up in the clouds, sitting in a loop of so
 
 ***WHO,*** said the Director, ***HAS BEEN*** **TOUCHING** ***THIS?***
 
-It wasn’t whispering any more. It had got to its feet. It’d stood up the whole way, for the first time. The top of it was among the stars. All around it, white on white on white, there were ninety thousand that hadn’t sat down, with their needles in their hands. They’d turned their faces to that little lit-up tower, and to him.
+It wasn’t whispering any more. It had got to its feet. It’d stood up the whole way, for the first time. The top of it was among the stars. All around it, white on white on white, there were thirty thousand that hadn’t sat down, with their needles in their hands. They’d turned their faces to that little lit-up tower, and to him.
 
 There was a rumble from the other side. “***UP!***” somebody was bellowing. “***UP, the Seventh! For the MARSHAL!***”
 
