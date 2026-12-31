@@ -22,7 +22,7 @@ He’d got it, now. It’d taken him five hundred goes. It was all in how long y
 
 *Dev,* he thought, *you ought to see this. I’ve got an* angel *in.*
 
-He did the ladder. He did the vicar. He did Doreen coming out on the step. They were *crying*. There was a great scarred beggar with one tusk who’d got to be thumped on the back. He saw Damian. He’d come down off the bandstand, and he was in the front row. He had custard on his collar. He had that lass tucked under his arm, and his kid brother asleep across both their laps, and that Callum on the other side with a bag of ice on his knuckles. He’d never seen him look like that. He’d always had a bit of a look, had Damian, like somebody waiting for a bus. He looked like he’d got *in*.
+He did the rain. He did the vicar. He did Doreen coming out on the step. They were *crying*. There was a great scarred beggar with one tusk who’d got to be thumped on the back. He saw Damian. He’d come down off the bandstand, and he was in the front row. He had custard on his collar. He had that lass tucked under his arm, and his kid brother asleep across both their laps, and that Callum on the other side with a bag of ice on his knuckles. He’d never seen him look like that. He’d always had a bit of a look, had Damian, like somebody waiting for a bus. He looked like he’d got *in*.
 
 They’d be all right, thought Colin. All of them would. He’d tell Jas.
 
