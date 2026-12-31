@@ -18,7 +18,7 @@ It was the second of March. It was dark. He’d heard the stair. He’d come out
 
 She’d looked up. She’d seen him.
 
-She couldn’t have been much more than thirty. She’d put her finger to her lips. She was crying. She’d done it, with her hand. It was two fingers. She’d turned it over.
+She couldn’t have been forty. She’d put her finger to her lips. She was crying. She’d done it, with her hand. It was two fingers. She’d turned it over.
 
 And he had been so *cross*. He’d thought, *It’s a school night.*
 
