@@ -142,9 +142,46 @@ function shelf(n, at = -1) {
   const r = readSet(n), big = Math.max(...n.books.map(b => b.chapters.length)), here = place(n) && n.byN.get(place(n).n).book;
   return `<nav class="shelf" aria-label="Books in ${esc(n.title)}">${n.books.map((b, i) => {
     const done = b.chapters.filter(c => r.has(c.n)).length, f = done / b.chapters.length, c = dye(n, i);
-    return `<a class="spine d${(i * 5 + n.slug.length) % 6} ${f === 1 ? 'full' : f ? 'part' : ''}" href="#/n/${n.slug}/b/${i + 1}" ${i === at ? 'aria-current="true"' : ''} style="--c:${c};--ink:${ink(c)};--i:${i};height:${(9.4 + (i * 7 % 5) * .62 + b.chapters.length / big * 1.8).toFixed(2)}rem;flex-grow:${(1 + b.chapters.length / big).toFixed(2)}" title="${esc((b.label ? b.label + ': ' : '') + b.title)}, ${done} of ${b.chapters.length} read">${b === here ? '<em></em>' : ''}<span>${esc(b.title)}</span><i style="width:${f * 100}%"></i></a>`;
+    return `<a class="spine d${(i * 5 + n.slug.length) % 6} ${f === 1 ? 'full' : f ? 'part' : ''}" href="#/n/${n.slug}/b/${i + 1}" ${i === at ? 'aria-current="true"' : ''} style="--c:${c};--ink:${ink(c)};--i:${i};height:${(9.4 + (i * 7 % 5) * .62 + b.chapters.length / big * 1.8).toFixed(2)}rem;flex-grow:${(1 + b.chapters.length / big).toFixed(2)}" data-peek="${n.slug}/${i}" aria-label="${esc((b.label ? b.label + ': ' : '') + b.title)}, ${done} of ${b.chapters.length} read">${b === here ? '<em></em>' : ''}<span>${esc(b.title)}</span><i style="width:${f * 100}%"></i></a>`;
   }).join('')}${(PROPS[n.slug] || ['candle', 'glass']).map((k, i) => `<div class="prop" style="--i:${n.books.length + i}" aria-hidden="true">${PROP[k]}</div>`).join('')}</nav>`;
 }
+/* ---------- the card that opens over a book ---------- */
+/** The first lines of a book, as they stand in its first chapter. */
+function opening(md) {
+  let out = '';
+  for (const para of md.replace(/^#.*$/gm, '').split(/\n\s*\n/)) {
+    const p = para.trim(); if (!p || /^(-{3,}|\*{3}|\|)/.test(p) || (!out && /^(\*{1,2}|_)[^*]+\1[.,]?$/.test(p) && p.length < 140)) continue;
+    out += (out ? ' ' : '') + plain(p).replace(/\s+/g, ' '); if (out.length > 130) break;
+  }
+  if (out.length > 250) { const cut = out.slice(0, 250), k = Math.max(...['. ', '? ', '! ', '.” ', '?” ', '!” '].map(x => cut.lastIndexOf(x) + x.trimEnd().length * (cut.includes(x) ? 1 : 0))); out = k > 90 ? cut.slice(0, k) : cut.replace(/\s+\S*$/, '') + '…'; }
+  return out;
+}
+let peekEl, peekFor, peekT, peekHold; // held shut after a click, until the mouse moves away
+function unpeek(now) { clearTimeout(peekT); if (!peekEl) return; const el = peekEl; peekFor?.classList.remove('peeked'); peekEl = peekFor = null; if (now || !motion()) return el.remove(); el.classList.add('bye'); setTimeout(() => el.remove(), 170); }
+function peek(a, touch) {
+  if (peekFor === a) return; const slide = !!peekEl; unpeek(true); const [slug, k] = a.dataset.peek.split('/'), n = novel(slug), i = +k, b = n?.books[i]; if (!b) return;
+  const r = readSet(n), done = b.chapters.filter(c => r.has(c.n)).length, col = dye(n, i), first = b.chapters[0], last = b.chapters.at(-1), secret = S.set.hide && first.i > reached(n);
+  const d = peekEl = document.createElement('div'); peekFor = a; a.classList.add('peeked'); d.className = 'peek' + (touch ? ' touch' : '') + (slide ? ' slide' : ''); d.dataset.n = slug; d.setAttribute('role', touch ? 'dialog' : 'tooltip'); d.setAttribute('aria-label', b.title);
+  d.style.cssText = `--c:${col};--ink:${ink(col)}`;
+  d.innerHTML = `<div class="art"><canvas data-scene="${slug}" style="transform:scale(${1.15 + i * 7 % 5 * .22});transform-origin:${i * 37 % 100}% ${35 + i * 23 % 60}%"></canvas><span class="tomb"><i></i></span></div>
+    <div class="txt"><p class="of">${b.label ? `${esc(b.label)} of ` : ''}${esc(n.title)}</p><h3>${esc(b.title)}</h3><blockquote>${secret ? 'You have not reached this book yet.' : '<s></s><s></s><s></s>'}</blockquote><hr>
+    <p class="nums"><span>${first === last ? `Chapter ${first.n}` : `Chapters ${first.n} to ${last.n}`}</span><span>${done === b.chapters.length ? 'Finished' : done ? `${done} of ${b.chapters.length} read` : `About ${mins(b.chapters.length * avgWords() / S.set.wpm).replace(/ \d+ min$/, '')}`}</span></p><progress max="${b.chapters.length}" value="${done}" aria-hidden="true"></progress>
+    ${touch ? `<div class="row"><a class="btn main" href="${a.getAttribute('href')}">Open this book</a><button class="btn" data-peek-close>Close</button></div>` : ''}</div>`;
+  $('#layers').append(d); Scenes.scan();
+  const put = () => { if (touch || !d.isConnected) return; const q = a.getBoundingClientRect(), w = d.offsetWidth, h = d.offsetHeight, x = clamp(q.left + q.width / 2 - w / 2, 12, innerWidth - w - 12), up = q.top - h - 22 > 8, y = up ? q.top - h - 22 : Math.min(q.bottom + 16, innerHeight - h - 8); d.classList.toggle('under', !up); d.style.left = x + 'px'; d.style.top = Math.max(8, y) + 'px'; d.style.setProperty('--ax', clamp(q.left + q.width / 2 - x, 24, w - 24) + 'px'); };
+  put(); if (secret) return;
+  chapterText(first).then(t => { if (peekEl !== d) return; $('blockquote', d).textContent = opening(t); put(); }).catch(() => { if (peekEl === d) { $('blockquote', d).textContent = 'The opening lines did not load.'; put(); } });
+}
+document.addEventListener('pointerover', e => { if (e.pointerType !== 'mouse') return; const a = e.target.closest?.('[data-peek]'); if (peekHold) { if (a && Math.hypot(e.clientX - px, e.clientY - py) < 30) return; peekHold = false; } if (a === peekFor && a) { clearTimeout(peekT); return; } clearTimeout(peekT); if (a) peekT = setTimeout(() => peek(a), peekEl ? 40 : 170); else if (peekEl && !peekEl.classList.contains('touch')) peekT = setTimeout(unpeek, 90); });
+document.addEventListener('focusin', e => { const a = e.target.closest?.('[data-peek]'); if (a?.matches(':focus-visible')) peek(a); else if (peekEl && !peekEl.contains(e.target)) unpeek(); });
+document.addEventListener('scroll', e => { if (peekEl && !peekEl.classList.contains('touch')) unpeek(true); }, { capture: true, passive: true });
+addEventListener('keydown', e => { if (e.key === 'Escape') unpeek(); });
+document.addEventListener('click', e => {
+  const a = e.target.closest('[data-peek]'), t = peekEl?.classList.contains('touch');
+  // on a touch screen the first tap on the home page opens the card, the next one opens the book
+  if (a && e.pointerType === 'touch' && $('.hero') && peekFor !== a) { e.preventDefault(); return peek(a, true); }
+  if (e.target.closest('[data-peek-close]') || (t && !peekEl.contains(e.target))) unpeek();
+}, true);
 const ring = (p, big, small) => `<svg class="ring" viewBox="0 0 120 120" role="img" aria-label="${esc(big + ' ' + small)}"><circle cx="60" cy="60" r="51"/><circle class="v" cx="60" cy="60" r="51" pathLength="100" style="--p:${clamp(p * 100, 0, 100)}" transform="rotate(-90 60 60)"/><text x="60" y="63">${esc(big)}</text><text class="s" x="60" y="81">${esc(small)}</text></svg>`;
 
 /* ---------- pages ---------- */
@@ -659,6 +696,7 @@ document.addEventListener('keydown', e => {
 /* ---------- routes ---------- */
 let was; // the novel page last shown: picking another spine keeps your scroll
 async function route() {
+  unpeek(true); peekHold = true;
   $('.scrim')?.remove(); const [, a, slug, k, v] = location.hash.split('/'), n = a === 'n' && novel(slug), at = jump; jump = null; cur = { n };
   if (n && k === 'c' && n.byN.has(+v)) { await openChapter(n, n.byN.get(+v), at); if (at?.q && R?.el) { const i = R.text.toLowerCase().replace(/'/g, '’').indexOf(at.q.toLowerCase().replace(/'/g, '’'), (R.blocks[0]?.textContent || '').length); if (i >= 0) goOffset(i, i + at.q.length); } return; }
   closeReader(); await vt(() => { if (n) novelPage(n, k === 'b' ? v - 1 : null); else if (a === 'notebook') notebookPage(); else if (a === 'stats') statsPage(); else libraryPage(); if (!(k === 'b' && was === slug)) scrollTo(0, 0); was = slug; Scenes.scan(); drift(); });
