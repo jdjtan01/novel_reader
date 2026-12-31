@@ -362,3 +362,10 @@ html[data-vt=theme]::view-transition-new(root){animation:reveal .6s ease-out;mix
 .ring .v[style*="--p:0"]:not([style*="--p:0."]){visibility:hidden}
 .reader:not(.noart,.paged) #page h1 small{color:var(--text);text-shadow:0 0 .8em var(--bg),0 0 .3em var(--bg)}
 [data-light="1"] .reader:not(.noart,.paged) #page{margin-top:0}
+
+/* library: one framed panel per novel, with its own books standing along the bottom of it */
+main>.novel{padding:2rem 2.2rem 0;margin-bottom:3.5rem;overflow:hidden;border-radius:1.1rem;isolation:isolate;background:color-mix(in srgb,var(--t) 15%,var(--raise));border:2px solid color-mix(in srgb,var(--t) 65%,var(--line))}
+main>.novel::before{inset:0}
+main>.novel h3{grid-column:1/-1;margin:.2rem 0 -1.5rem;padding-top:1.1rem;border-top:2px solid color-mix(in srgb,var(--t) 50%,var(--line));font:600 1rem/1.3 Schibsted,sans-serif}
+main>.novel .shelf{margin:0 -2.2rem;padding-inline:2.2rem}
+@media(max-width:40rem){main>.novel{padding:1.2rem 1.1rem 0;margin-bottom:2.2rem}main>.novel h3{margin-bottom:-.9rem}main>.novel .shelf{margin:0 -1.1rem;padding-inline:1.1rem}}

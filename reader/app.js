@@ -166,7 +166,7 @@ function libraryPage() {
   const f = cur && c ? cur : LIB[0], fc = c || f.chapters[0];
   app.innerHTML = `<section class="hero"><canvas data-scene="${f.slug}"></canvas><div class="wrap">${topbar(true)}<div class="herob"><div class="say"><p>${c ? `${esc(f.title)}, chapter ${c.n}` : 'Start with'}</p><h2>${esc(c ? c.title : f.title)}</h2>${c ? p.t ? `<blockquote>${esc(p.t)}</blockquote>` : '' : `<blockquote>${esc(f.blurb)}</blockquote>`}<a class="btn main" href="${url(f, fc)}">${c ? 'Continue reading' : 'Read chapter 1'}</a></div>
     <a class="goal" href="#/stats">${ring(today / S.set.goal, Math.floor(today) + ' min', `of ${S.set.goal} today`)}${streak() > 1 ? `<span>${streak()} days in a row</span>` : ''}</a></div></div></section>
-    <main class="wrap">${LIB.map(n => `<section class="novel" style="--t:${dye(n, 0)};--t2:${dye(n, 1)}">${cover(n)}<div><h2><a href="#/n/${n.slug}">${esc(n.title)}</a></h2><p class="blurb">${esc(n.blurb)}</p><p class="meta">${progressLine(n)}</p></div>${shelf(n)}</section>`).join('')}</main>`;
+    <main class="wrap">${LIB.map(n => `<section class="novel" style="--t:${dye(n, 0)};--t2:${dye(n, 1)}">${cover(n)}<div><h2><a href="#/n/${n.slug}">${esc(n.title)}</a></h2><p class="blurb">${esc(n.blurb)}</p><p class="meta">${progressLine(n)}</p></div><h3>${plural(n.books.length, 'book')} in ${esc(n.title)}</h3>${shelf(n)}</section>`).join('')}</main>`;
 }
 function novelPage(n, bi) {
   document.title = n.title;
