@@ -64,9 +64,9 @@ The one on the right just had the one head.
 
 She was thinner. She was so thin that it hurt to look at her, all ribs and hips and long gray legs, like something made out of coat hangers. She wasn’t moving at all. She was sitting with her paws together. She was staring down at Averill with a pair of enormous, pale, patient eyes. The heather had turned white for fifty yards around her.
 
-> **RAVIN.** *Warden of the Third Circle.* **Rank:** Sworn. **Veins:** seven.
+> **RAVIN.** *Warden of the Third.* **Rank:** Sworn. **Veins:** seven.
 >
-> **DEARTH.** *Warden of the Third Circle.* **Rank:** Sworn. **Veins:** nine, of nine.
+> **DEARTH.** *Warden of the Third.* **Rank:** Sworn. **Veins:** nine, of nine.
 >
 > *They are of one litter, Mr. Ravencrest. There were three.*
 

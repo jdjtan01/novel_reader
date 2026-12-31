@@ -92,6 +92,26 @@ There was a one-minute silence before the start for Spindle and his mate. It wen
 
 ---
 
+**WHERE ARE YOU FROM?** *A Guide for the Newcomer, by Our Staff*
+
+You asked! We asked them! It turns out that there are **NINE** of it, going down. Here’s all that anybody knows.
+
+**The First.** Libraries. Nobody shouts. *“You never get your book back.”*  
+**The Second.** Wind, ships, and heartbreak. *“Lovely nightlife.”*  
+**The Third.** Rain. Most of the Ledge is from here. *“Bring a hat.”*  
+**The Fourth.** Shopping. *“Don’t.”*  
+**The Fifth.** A river. *“It’s all right if you’ve had a good cry first.”*  
+**The Sixth.** There’s a city, with a wall around it. We found **one** demon who’d seen the gate. She was delivering a piano. It was signed for by a hand.  
+**The Seventh.** Everybody we asked remembered that they’d left something on the stove.  
+**The Eighth.** Our reporter was told all about the Eighth, for an hour, by a charming man on Ledge 31. There’s no such person on Ledge 31.  
+**The Ninth.** *They put their cups down.*
+
+Upstairs is also nine, says Miss Vale. We’ve had visitors from the lower ones. As for the top, we asked an angel who’d fallen down the stairs and hurt its ankle. It said, *“They go up past the Sixth, and they never come back down to say. We always thought it was because it was* nice.*”*
+
+*(If you’ve been any deeper than this, the Editor would LOVE to hear from you. You can write in. You needn’t give your name.)*
+
+---
+
 **THE WEATHER**
 
 *Dark.*

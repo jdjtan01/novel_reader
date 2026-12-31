@@ -10,6 +10,10 @@ Damian looked. There was a biscuit tin, a screwdriver, and Dev’s shirt. There 
 
 “A toothbrush,” he said.
 
+Marcus’s itinerary had a map. It was the one from the *Ledge*, with additions. Everyone on nineteen thousand ledges had chipped in. It had the good pub on it. There were five sheets that you could hardly read for notes, and there was a sixth with a drawing of a wall. After that there were three more. He’d put them in for the sake of completeness. They had a number at the top, and that was all.
+
+“I left room,” said Marcus. “I thought that we could fill it in.”
+
 They had been going down for nine hours. The stair ran along the inside of the pit, and it was as wide as a road. It was a lot like walking down the side of a harbor at night. A million chains hung in the middle, moving, and there were lamps on them, and little lit huts. There was washing out. Somewhere a brass band was practicing the same eight bars. Demons kept coming up the other way with their coats on and their lunch in a cloth, going to work. They’d stand to one side for Harrow, and salute. Then they would see who was behind her. Their eyes went down to his boots, and to his hands, and off somewhere else.
 
 “*That’s him,*” he heard. “*That’s the relief.*”

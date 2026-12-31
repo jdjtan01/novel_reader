@@ -34,7 +34,7 @@ It was very quiet for some time.
 
 “There’s a shop on Marlowe Road that’s a month old and a hundred years old. There’s a line down the middle.”
 
-“There’s a captain of the Third Circle who’s frightened of the sky.” He rubbed his eyes. “And there’s the Writ. It’ll talk about anything. It told me on Monday what Aristotle has for breakfast. I ask it about this, and it says, *My, is that the time?*”
+“There’s a captain of the Third who’s frightened of the sky. And there’s *that*. There’s a Third, and there’s a Second. I’ve asked it what they’re a second and a third *of*, and it told me about soup.” He rubbed his eyes. “And there’s the Writ. It’ll talk about anything. It told me on Monday what Aristotle has for breakfast. I ask it about this, and it says, *My, is that the time?*”
 
 They both looked at his wrist. There was a small wet dot on it. It dried up while they watched.
 

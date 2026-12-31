@@ -72,7 +72,7 @@ It *sang*. It ran along the gutters of the Engineering building and leaped to th
 
 It went through again. And again. Every time it went by, it was bigger.
 
-On the wall, people had thrown down their weapons to cover their eyes. Hana’s hair was standing straight out from under her hat. In the main road, four hundred soldiers of the Third Circle stopped and looked up. They were ringed with light, wherever they turned. There was a noise in the air like an enormous finger going around the rim of a glass.
+On the wall, people had thrown down their weapons to cover their eyes. Hana’s hair was standing straight out from under her hat. In the main road, four hundred soldiers of Hell stopped and looked up. They were ringed with light, wherever they turned. There was a noise in the air like an enormous finger going around the rim of a glass.
 
 “Oh, *well* done,” said Captain Harrow softly.
 

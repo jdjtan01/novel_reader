@@ -26,7 +26,11 @@ It was very quiet.
 
 “I think that the cake’s burning,” said the kind one.
 
-“There isn’t a cake,” said Damian.
+“There isn’t a cake,” said Damian. “Have any of you *been* there? To the Ninth?”
+
+They’d looked at the man by the window. They all did it together, and then they had all stopped.
+
+“Once,” said the sorry one. “I don’t… I wouldn’t know how to put it. It isn’t like the rest. The other eight are places.”
 
 He’d said it gently. He’d put his arms on the table. He looked along that bench. He looked at their inky fingers, and at the darned gown. They were the cleverest people that there had ever been. And they were the worst liars that he’d met in his *life*. They had their shoulders up around their ears.
 

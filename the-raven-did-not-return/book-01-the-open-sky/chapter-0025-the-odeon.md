@@ -12,9 +12,11 @@ Damian looked at the front of the building. His right arm was strapped across hi
 
 *All right,* he thought. *What have you got that still works?*
 
-> **THIS IS A SEEP,** said his arm. *It is a place where one of the circles has soaked through. This one is the Second. There will be something at the heart of it. If you remove the something, it dries out.*
+> **THIS IS A SEEP,** said his arm. *It is a place where the other side has soaked through. This one is from the Second. There will be something at the heart of it. If you remove the something, it dries out.*
 >
 > *The wind in there will carry you toward what you want most. Try not to want anything.*
+
+*The hound was a Third,* he thought. *This is a Second. Are they* regiments*?* He asked. It told him to mind the carpet.
 
 “Kenji,” said Damian. “Seraphine. How many Veins?”
 
@@ -44,7 +46,7 @@ Then something crossed in front of the screen. For a moment, its shadow was fort
 
 It was a woman, or the top half was. She was long and gray and beautiful, with her hair streaming out like smoke. From the hips down she was rigging. There were ropes, and masts, and yards and yards of patched black sail, and it all snapped and filled and swung as she came about. She had a cutlass in each hand as long as an oar. Her chain wasn’t on her wrist. She’d wound it around her waist like a sash.
 
-> **MISTRAL.** *Boatswain of the Gale, Second Circle.*  
+> **MISTRAL.** *Boatswain of the Gale, of the Second.*  
 > **Rank:** Tempered (the Second). **Veins:** nine, of nine.
 
 “*Two lovers more for the evening tide!*” she sang out. It was a voice for shouting up masts. “*Come aboard, come aboard! There’s always room!*”

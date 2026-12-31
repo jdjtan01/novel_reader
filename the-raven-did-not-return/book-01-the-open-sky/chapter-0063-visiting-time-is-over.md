@@ -1,6 +1,6 @@
 # Chapter 63: Visiting Time Is Over
 
-> **THE MATRON.** *A Binder, of the First Sphere.*  
+> **THE MATRON.** *A Binder, of the First.*  
 > **Rank:** Crowned (the Fourth). **Veins:** nine, of nine.
 >
 > *Mr. Ravencrest, that is two ranks. She has all of her veins, and you have* two. *She’ll be extremely gentle. That is what we’re afraid of.*

@@ -104,11 +104,27 @@ But he’d sat on a bench for four months, and he had said it over every day. He
 
 He sat up. He put his feet on the floor. He had nothing in him whatever but a sort of a pleasant hum. He was smiling. Up and down the rows there wasn’t anybody else who had moved.
 
-There was a stair at the end of the ward. There was a sign, with an arrow. **LETTERS,** it said.
+There was a stair at the end of the ward, and a board beside it, like the one in a department store.
+
+> **1. ADMISSIONS** *(You are here!)*  
+> **2. LETTERS** ↑  
+> **3. THE GARDEN** ↑  
+> **4. LECTURES** ↑  
+> **5. THE COLORS** ↑  
+> **6.** ↑  
+> **7.** ↑  
+> **8.** *Staff only* ↑  
+> **9.** ↓
+
+He’d looked at the last one for some time. It must have been a mistake. Somebody had put the arrow on the wrong way up.
+
+It wasn’t a worry. It was only a fact. He thought that somebody ought to make a note of it.
 
 He put the cap on straight. He took a pencil from behind the ear of the little one, who’d fallen asleep on its clipboard, and he turned back his nice clean sleeve, and wrote it down in capitals on the inside of his arm.
 
 **YOU’RE WORRIED ABOUT MAISIE.**
+
+He’d added a line, underneath, rather smaller. **9 GOES DOWN?**
 
 He read it over. It’d got to be true. It was in his own handwriting.
 

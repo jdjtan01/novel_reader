@@ -92,7 +92,7 @@ She’d felt him go hot. He knew she had. He heard her heart give that little ju
 
 They sat there. It snowed. The bulb buzzed. Neither of them could think of one single thing that needed to be done. Somewhere up on the third floor, a small boy was telling his mother that he was hot, and he was thirsty, and that he wanted the *other* pillow.
 
-“What do you suppose they did with it all?” she said after a while. She sounded half asleep. “Before. When they’d just take it out of people and put it in a basket. There must be such a lot of it up there. There’s nine floors.”
+“What do you suppose they did with it all?” she said after a while. She sounded half asleep. “Before. When they’d just take it out of people and put it in a basket. There must be such a lot of it up there. She said that there were nine floors.”
 
 He hadn’t thought about that. He did it now. He saw it, white, and silent, and endless, with all of those tall windows. There was a cupboard on every landing. They’d never thrown anything away.
 
@@ -101,3 +101,94 @@ He hadn’t thought about that. He did it now. He saw it, white, and silent, and
 The kitchen door banged. It was a nurse, a big one, with her sleeves rolled up. She’d come out with a bucket. She stopped. She looked at the two of them on their crate, holding hands, covered in snow, with one unlit cigarette in between them.
 
 “Is that one of *mine*?” she said.
+
+---
+
+It had been bothering him since the steps. He found Captain Levanter in the hospital kitchen, up to his elbows in the sink. There were about thirty people in there, and a party going on. The bulb was swinging.
+
+“Did you know that there were nine floors?” said Damian. He’d picked up a tea towel. “Up there? I thought that it was just… Heaven. I thought that you went in, and there you were.”
+
+“Well, of course there’s nine,” said Levanter. He handed him a plate. “There’s nine of *ours*.”
+
+It had gone a bit quiet around the table.
+
+“Nine of your *what?*” said Evie.
+
+The pirate looked at her. He looked around at all of the others. They’d stopped with their cups halfway up. It was dawning on him, by degrees, and he was plainly doing his best to be tactful about it.
+
+“Where did you lot think that I was *from?*” said Captain Levanter.
+
+“*Hell,*” said about eleven people.
+
+“Aye, but which one?”
+
+Nobody could think of anything to say.
+
+“Oh, bless you,” said Levanter. “That’s like me telling a fellow that I come from *Abroad*.”
+
+---
+
+He did it on the tablecloth, with the mustard. He’d dried his hands first.
+
+“It goes down,” he said, “and it goes around. It’s like a stair in a tower. We say *circles*.” He drew a ring as wide as the table, and put the bread on it. “That’s the First. It’s the outside. It’s all books and nice manners. You’d be bored stiff. Then there’s mine, that’s the Second, that’s where you get the wind.” He gave that one a saltcellar with a paper sail. “The Third’s where *she’s* from.”
+
+“***It rains,***” said Dearth from the doorstep, not opening her eyes. “***You are always hungry. The singing is good.***”
+
+“The Fourth’s a sort of a market. You’ve met Barter. You want to count your fingers. And the Fifth is a river, and I’ll not sail on it, it knows who you’re cross with.” There were five rings, by now, each inside of the last. He’d filled them all in. He had gravy for the river, and there were peas for the villages. He was enjoying himself. The other pirates were leaning in over his shoulders, and arguing about where to put the good pub. “Any fool could tell you about those. I’ve cousins in the Fourth. You can get a *postcard*.”
+
+“And then?” said Seraphine. She’d got her pencil out. She looked like a child who’s been told that there are more numbers.
+
+“Then there’s a city,” said Levanter. “The Sixth. You can see the lights, of a clear night, off the bottom of the wind. Red, they are. It’s got a wall.”
+
+“What’s it like inside?”
+
+He’d got the mustard spoon in the air. “D’you know,” he said slowly, “I’ve never met a man who’d been let in, and come back out again to say.”
+
+He drew the ring. He left it empty. He drew one inside of that.
+
+“That’s the Seventh. There’s a glow. The Eighth…” He’d lowered his voice. “They do say that there’s somebody down there who looks like you. That’s all I ever heard. He’ll look like whoever’s asking.”
+
+There was only a small bit of cloth left in the middle. It was about as big as a saucer. It was very white.
+
+“What about that one?” said Dev.
+
+Nobody had told them to. But every pirate in that kitchen had put down his cup.
+
+“We don’t say,” said Levanter.
+
+“Is it bad?”
+
+“I couldn’t tell you. There’s nobody that I know who’d so much as been to the Eighth.” He was turning the shackle on his wrist. “It’s *cold*, though. I’ll tell you that for nothing. You’d not think so. It doesn’t matter how far up you are. You put your cheek against the chain, on a quiet night, and there’s a cold coming up it. It’s from whatever’s got hold of the other end.”
+
+---
+
+So that was nine down, and it was nine up.
+
+He’d made two columns in his notebook. He numbered them. On the one side he could fill in five, and that was mostly rumor. On the other he’d got only the *First*. He’d put, *Ward Six. Takes your worries. They mean it kindly.* He looked at that for a while. It had picked up a hospital like a teacup. It’d had him lying there with his hair combed, smiling, while a child went blue.
+
+That was the *outside*. That was where they put the ones who’d only just started.
+
+“I thought that I’d just go up and ask somebody,” said Adrian. He was white. He was looking at all of the blanks. “I’d thought that there would be a *door*.”
+
+“What about the thing in October?” said Kenji. “With the wheels?”
+
+No one answered him. They were all thinking the same. It hadn’t been a First. It must have come from a good long way in.
+
+Damian had put his thumb on his wrist. *You might have* mentioned *it,* he thought.
+
+> *You never asked,* said the Writ. It was rather defensive. *You said “Hell.” We assumed that you were being* rude*.*
+>
+> *We can do the First for you in some detail. We live there. We’re quite sound as far as the Fifth. After that it is hearsay. One of us did go to the bottom, once. He won’t discuss it.*
+
+There was a tug at the page. Theo had been asleep, under the table, on a heap of coats. He’d woken up for the mustard. He took the notebook, and he studied the two columns, with his mouth tucked in at the corner. One went up. One went down.
+
+He turned to a clean sheet. He drew the whole thing over again, in one go, with us as a dot in the middle, and the numbers running off to either edge. He’d frowned at that. Then he bent the paper around, until it made a tube. He held it up for everyone to see.
+
+He’d got the two nines touching.
+
+*(1),* signed Theo. *What if it’s the same PLACE?*
+
+They had all laughed. It was late, and he was eleven, and he’d got mustard on his nose.
+
+Levanter hadn’t. He was looking at that bit of paper as you’d look at a crack in a hull.
+

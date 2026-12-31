@@ -28,7 +28,7 @@ The corner of her mouth went in.
 
 “Why?” said Marcus. He wasn’t arguing. He only wanted to know. “She killed all those lads at the farm. Mr. Abbott’s *dead*. Why don’t we just let you find the weak bit, and then hit *her*?”
 
-Nobody spoke. It was a fair question. They’d all been thinking it. Damian opened his mouth. He’d got a reason. It was a good one, about the Third Circle and what would come looking for her.
+Nobody spoke. It was a fair question. They’d all been thinking it. Damian opened his mouth. He’d got a reason. It was a good one, about the Third, whatever that was, and what would come looking for her.
 
 “Because she asked if she could come in,” he said instead.
 

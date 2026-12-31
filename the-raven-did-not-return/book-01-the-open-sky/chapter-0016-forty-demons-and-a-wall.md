@@ -38,7 +38,7 @@ Their captain walked out in front.
 
 She was nine feet tall and she walked with a stick. It was a broken lance. Her horns had been sawn off, neatly, close to the skull, and there was gray in the mane between them. One eye was gone. The other was the color of a coal when you blow on it. Words were crawling up Kenji’s arm.
 
-> **HARROW.** *Captain of the Fourth Watch, Third Circle.*  
+> **HARROW.** *Captain of the Fourth Watch, of the Third.*  
 > **Rank:** Sworn (the Third)
 
 She stopped at thirty paces. She looked along the wall, and took in the buses, and the hockey sticks, and the tuba. Something moved in the stern, ruined face. It might have been pain.

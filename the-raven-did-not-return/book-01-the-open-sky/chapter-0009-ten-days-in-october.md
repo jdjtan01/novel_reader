@@ -142,7 +142,7 @@ It came out cold. It was the other voice, the one from underneath. He saw it lan
 
 He forked up some fish. He looked out over the dark city with his cheeks full.
 
-Damian had walked up to the hound of the Third Circle with one hand in his pocket. He sat very still now, with a plate of tinned fish going cold on his knees, and his heart was hammering against his ribs. He knew how to stand when somebody was trying to hurt him. He had no idea at all how to stand for this.
+Damian had walked up to the hound of Hell with one hand in his pocket. He sat very still now, with a plate of tinned fish going cold on his knees, and his heart was hammering against his ribs. He knew how to stand when somebody was trying to hurt him. He had no idea at all how to stand for this.
 
 *He was nice, and he was bored.*
 

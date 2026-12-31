@@ -24,6 +24,12 @@ He was walking alongside. He’d dropped back on purpose. His friends had gone o
 
 He’d never told that to anybody. The others knew. It wasn’t spoken of. It came out of him as easily as water.
 
+“What’s at the bottom?” said the boy. “Really? He put that there was a giant, with three faces, and you climbed down the fur.”
+
+“He asked me if he might leave it out,” said the sorry one. “I said that he should put in whatever he liked. He was so frightened that nobody would believe him.” He’d got his eyes upon the river. “There’s a wall. You go by the one who’s holding on, and there is a wall behind him, of ice. It’s quite thin. I put my hand on it, to steady myself.
+
+“There was somebody on the other side. I could hear them. They were trying so hard not to breathe.”
+
 *It’s how he looks at you,* he thought. *He turns his head, and he waits. He really wants to know. We put that on the list. It’s item forty. “He must be one to whom people will tell things.” I wrote it myself. I thought that it’d be* useful.
 
 “That’s rotten,” said the boy. He’d said it quite violently. “He should’ve checked. You always look round. Didn’t he go *back* for you?”

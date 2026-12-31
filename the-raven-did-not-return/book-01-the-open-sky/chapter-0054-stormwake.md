@@ -98,7 +98,7 @@ It was a ship. It was up in the *sky*. It had just come out of the sunrise, half
 
 “*AHOY, THE HOUSE!*” bawled a great voice. “*WHICH OF YOU CLIPPED OUR MISTRAL?*”
 
-> **CAPTAIN LEVANTER,** *of the* Bella Donna. *Second Circle.* **Rank:** Sworn. **Veins:** six.
+> **CAPTAIN LEVANTER,** *of the* Bella Donna. *Of the Second.* **Rank:** Sworn. **Veins:** six.
 >
 > *With a crew of sixty. They are here about the cinema. Oh, for heaven’s* sake. *We’ve only just got out from under the table.*
 

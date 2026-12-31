@@ -8,10 +8,12 @@ The thing had made a nest at midspan. It had dragged half a dozen trams together
 
 Words came up on the inside of his wrist. They came slowly, as if somebody were reluctant to be the one to say it.
 
-> **GULLET.** *Warden of the Third Circle.*  
+> **GULLET.** *Warden of the Third.*  
 > **Rank:** Sworn (the Third)
 >
 > *You are Kindled, with no veins open. The gap is two full ranks. For your guidance: in all our records, a gap of two has been overcome on eleven occasions. Nine of those persons had an army.*
+
+*Third* what*?* thought Damian. Nobody had written that part down.
 >
 > *There is no shame in a boat.*
 
@@ -109,7 +111,7 @@ Damian looked at the tub. “I don’t really know,” he said. It was the first
 
 He put it down on the road, and he backed away.
 
-The heads went down to it all together, and for once they didn’t fight. It couldn’t have been more than a mouthful. The hound of the Third Circle ate Toby Ashgrove’s fried rice. Then it stopped with its three chins on the tarmac, and it stayed there. Its flanks went in, and they went out. The whole ugly, enormous, starving length of it went slack.
+The heads went down to it all together, and for once they didn’t fight. It couldn’t have been more than a mouthful. The hound ate Toby Ashgrove’s fried rice. Then it stopped with its three chins on the tarmac, and it stayed there. Its flanks went in, and they went out. The whole ugly, enormous, starving length of it went slack.
 
 “Oh,” said the middle head. It sounded like a child. “*Oh.* It’s stopped.”
 

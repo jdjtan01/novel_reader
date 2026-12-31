@@ -96,7 +96,7 @@ They were coming down. There were forty of them. They were white, and they were 
 
 And there was another, in the middle. It came down slowly, over the center spot. It was larger than the rest. It hadn’t got any hands. It didn’t need them. It had no face, only an opening, tall and dark, and arched like a door. There were pipes going up from its shoulders, hundreds and hundreds of them, silver and gold. That was where the singing was coming from.
 
-> **THE CANTOR.** *A Virtue, of the Fifth Sphere.*  
+> **THE CANTOR.** *A Virtue, of the Fifth Sphere. Nobody’s ever* seen *a Fifth.*  
 > **Rank:** Hallowed (the Fifth).
 >
 > *Please. Please, if anybody can still read this,* run

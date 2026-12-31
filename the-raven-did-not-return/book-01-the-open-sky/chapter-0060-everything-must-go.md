@@ -76,7 +76,9 @@ He came down the middle staircase like a duchess.
 
 He was enormously fat. He wore a white suit. He’d got a ring on each of his fingers, and more of them threaded on his horns. He had a round, pink, smiling, spotless face, like a baby’s, and there wasn’t one hair on it. His little feet hardly seemed to touch the stairs. He had a chain, and it was solid gold. He’d got it looped over his arm, as you’d carry a train.
 
-> **BARTER.** *Hoarder of the Fourth Circle.* **Rank:** Crowned (the Fourth). **Veins:** three.
+> **BARTER.** *Hoarder of the Fourth.* **Rank:** Crowned (the Fourth). **Veins:** three.
+
+*Fourth,* thought Damian. *It goes* up*, then. How far does it go?*
 
 “Welcome, welcome, *welcome!*” cried Barter. “Such a pleasure. Such a *distinguished* party. Will you be paying as one, or separately?”
 

@@ -23,6 +23,8 @@ There were three of them. They’d come out of the wound edge first, like coins 
 > **THRONES,** said the Writ. *Three. Of the Seventh Sphere.*  
 > *That’s Empyrean. That’s… you’re Crowned, Captain. You’re the highest that there is, and you’re three short. They only sent* one *to Averill. They’ve come to be sure.*
 >
+> *There’s nothing in any of our books about the Seventh. It’s a page with a burn mark on it.*
+>
 > *Nothing has ever come here before. It keeps them away. Where is it? Why isn’t it* looking?
 
 She had heard about the thing that tidied. They’d told her, over the soup. *It can’t take what’s being looked at.* And there were eighty thousand people, all of them staring at one ring of sand. There were nine terraces of empty streets behind them. *It’s busy,* she thought. *It’s having the time of its life.*
