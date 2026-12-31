@@ -42,7 +42,7 @@ He’d been a sailor for fifty-one years. He knew canvas. You can haul on a shee
 
 He spat out the sock.
 
-“*LET GO!*” bellowed Captain Levanter, for he couldn’t help it, there wasn’t any sign that was big enough. “*SHE’S GOING! ALL HANDS! LET* GO*!*”
+“*LET GO!*” bellowed Captain Levanter, for he couldn’t help it, there wasn’t any sign that was big enough. “*SHE’S GOING! ALL HANDS! LET* GO!”
 
 It went straight up. He felt it leave his mouth. It leaned, and it slid, and was gone. Every face on that plain had turned to look at him, white as plates.
 

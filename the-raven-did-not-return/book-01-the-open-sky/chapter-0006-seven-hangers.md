@@ -15,7 +15,7 @@ Words came up on the inside of his wrist. They came slowly, as if somebody were 
 >
 > *There is no shame in a boat.*
 
-*Third* what*?* thought Damian. Nobody had written that part down.
+*Third* what? thought Damian. Nobody had written that part down.
 
 He’d thought of a boat. An hour ago he had watched one from the embankment, a police launch with its lights on, going hard for the west side. Something had come up under it, and then there wasn’t a launch. The rail tunnel was full of water. The Northgate Bridge was lying down.
 

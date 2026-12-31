@@ -54,7 +54,7 @@ There was ice in it.
 
 “You’ve got something you want to say,” said Damian. They’d come to the end of the path. There was a low wall there, and a gap. The grass was all lying flat, in the one direction. “You nearly did, the other night. I’ve been trying to leave you room.”
 
-*Now,* he thought. *It must be now.* He could feel the corner of it pressing on his ribs. He’d only got to put his hand inside. *It’s you. It was always going to be you. It is a job, and it’s for ever. It isn’t a rank, it’s a* place*. We made a ladder, and we put a hole at the top of it, and we have been so* fond *of you. Go home. Go home, and never climb another step. You’ve got a brother.*
+*Now,* he thought. *It must be now.* He could feel the corner of it pressing on his ribs. He’d only got to put his hand inside. *It’s you. It was always going to be you. It is a job, and it’s for ever. It isn’t a rank, it’s a* place. *We made a ladder, and we put a hole at the top of it, and we have been so* fond *of you. Go home. Go home, and never climb another step. You’ve got a brother.*
 
 He’d opened his mouth.
 

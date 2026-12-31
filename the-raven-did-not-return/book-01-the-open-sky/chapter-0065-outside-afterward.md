@@ -176,7 +176,7 @@ No one answered him. They were all thinking the same. It hadn’t been a First. 
 
 Damian had put his thumb on his wrist. *You might have* mentioned *it,* he thought.
 
-> *You never asked,* said the Writ. It was rather defensive. *You said “Hell.” We assumed that you were being* rude*.*
+> *You never asked,* said the Writ. It was rather defensive. *You said “Hell.” We assumed that you were being* rude.
 >
 > *We can do the First for you in some detail. We live there. We’re quite sound as far as the Fifth. After that it is hearsay. One of us did go to the bottom, once. He won’t discuss it.*
 

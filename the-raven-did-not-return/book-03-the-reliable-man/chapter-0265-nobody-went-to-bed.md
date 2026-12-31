@@ -20,7 +20,7 @@ It was one o’clock in the morning. There was a moon like a dinner plate. It wa
 
 She’d thrown some good ones. This was different. Nobody’d thrown it. It’d just sort of gone off. There were a quarter of a million people, and there were angels, and there were demons with aprons on, and there wasn’t one of them who was dead. *There wasn’t one.* They’d counted it four times. Callum had stood up on the fountain, and he had got to the end, and he’d looked about for a bit with his lips moving. He’d said, “Nobody’s… no, hang on. Nobody’s *missing*.” And it was true. He’d sat down in the water.
 
-She’d had them all swear. She’d got up on a tram. “*Right!*” she’d said. “*There’s four thousand of you saw that! And he’s the most wanted man in the world, and if Magnus Vale finds out who’s under that hat, they’ll come for his* brother*! So nobody’s seen* anything*! What did you see?*”
+She’d had them all swear. She’d got up on a tram. “*Right!*” she’d said. “*There’s four thousand of you saw that! And he’s the most wanted man in the world, and if Magnus Vale finds out who’s under that hat, they’ll come for his* brother! *So nobody’s seen* anything! *What did you see?*”
 
 “*WEATHER!*” four thousand people had yelled back.
 
@@ -78,7 +78,7 @@ It wasn’t a quick one, either. You could’ve boiled an egg. There was a bit o
 
 Evie had slid down the side of the chimney until she was sitting on the tiles. She had her knees up. She was crying off about nine quids’ worth of gold.
 
-*There,* she thought. *That’s* it*. I’m done. I can die now.*
+*There,* she thought. *That’s* it. *I’m done. I can die now.*
 
 “*OI!*” somebody was shouting, down in the street. “*Shush! SHUSH! Colin’s going to do the GOAT!*”
 

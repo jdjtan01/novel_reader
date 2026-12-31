@@ -12,7 +12,7 @@ She’d come by the lower stair. She had been climbing for a day and a night. Sh
 
 There was nobody in the room who’d got anything to say.
 
-> **MARSHAL REND,** wrote the Writ. *Of the Seventh Circle.* Empyrean*.*  
+> **MARSHAL REND,** wrote the Writ. *Of the Seventh Circle.* Empyrean.  
 > *He isn’t cruel. People will tell you that he’s cruel. He’s only been in pain for so long that he thinks it’s the same thing as being right.*
 
 ---

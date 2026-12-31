@@ -44,7 +44,7 @@ The phone had swung out from his shirt. It was going to and fro.
 
 It was four o’clock. There were three hours. There wasn’t anybody else on that bit of the wall.
 
-*Now,* thought Damian. *It has to be now. I can’t do any of it without. It’s not* after*. There might not be one.*
+*Now,* thought Damian. *It has to be now. I can’t do any of it without. It’s not* after. *There might not be one.*
 
 “Cal,” he said. He’d put down the cup. “It’s about your—”
 
@@ -60,4 +60,4 @@ He was pointing straight up.
 
 *It’s STOPPED, Dame. It’s right over the top of us.*
 
-*It’s bending* DOWN*.*
+*It’s bending* DOWN.

@@ -44,7 +44,7 @@ It wasn’t screaming.
 
 It was singing. It was ever so quiet. It was a song about a frog. It went around, and around. *There was a frog, lived in a well.* He was singing it so hard. He was holding on to it with both hands, like you’d hold on to the side of a boat. And under that it was just the one thing.
 
-*I’m still here, Pose. I’m still here. I’m still here. It hurts. I’m still here. I don’t mind. Don’t look at me. Oh, Wren, don’t look at me like that. I’m so tired. I can stay. I’ll stay till she’s bigger. I can do it. There was a* frog*—*
+*I’m still here, Pose. I’m still here. I’m still here. It hurts. I’m still here. I don’t mind. Don’t look at me. Oh, Wren, don’t look at me like that. I’m so tired. I can stay. I’ll stay till she’s bigger. I can do it. There was a* frog—
 
 He’d looked at Theo. He was smiling. He had very kind gray eyes. He’d seen the ear. He’d seen Theo’s face.
 

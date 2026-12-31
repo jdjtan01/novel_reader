@@ -64,7 +64,7 @@ The bottom half of it was, at any rate. About as high as the second floor the br
 
 It was sinking. It was only that it was sinking *upward*. There was a dark line all around the foundations, where the soil had been. It was a yard clear of the ground, and there were bits of drainpipe hanging down.
 
-> *A seep,* said the Writ. *It is from the other side, this time. It is only the outside of it. It’s the* First*. We’ve never been in. We are not allowed.*
+> *A seep,* said the Writ. *It is from the other side, this time. It is only the outside of it. It’s the* First. *We’ve never been in. We are not allowed.*
 >
 > *It is where they take people’s worries. We’re told that it is extremely nice.*
 >

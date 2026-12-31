@@ -8,7 +8,7 @@ He’d gone over on his back. He couldn’t breathe. It wasn’t a memory. He’
 
 She was at the sink. She had her sleeves pushed up, and her back to him, and she was singing. She did all of the parts. She’d sing the *trumpets*. She smelled of hand cream and antiseptic. She drove a little green car with a hole in the floor. She’d let him put his foot through it, on the straight. She used to come in late, from her rounds, with her shoes in her hand. He’d be awake. He’d always be awake. *What are you doing up?* she would say. She’d sit down on the end of his bed. She’d tell him who’d had a baby, and who’d been brave.
 
-She’d knelt on the lino in the hall. She’d had his foot in her lap. *Over, and under, and you make a rabbit. And this one’s shy, so we’ll tuck him* in*.*
+She’d knelt on the lino in the hall. She’d had his foot in her lap. *Over, and under, and you make a rabbit. And this one’s shy, so we’ll tuck him* in.
 
 There was the sign. It was two fingers, and you turned your hand over. That was *Theo’s*. He’d made it up when he was six. He’d always been so proud of that. And there she was at the gate, with her bag on her arm, doing it. She did it every single morning. *I come back,* said his mother. *I always come back, don’t I? You watch.* There’d been a baby in a pram, by the step, watching her with his great brown eyes.
 

@@ -34,11 +34,11 @@ It was something. It wasn’t much. The fat man had sniffed.
 
 He didn’t go after it. He let it lie there on the mud between the two of them. He’d found that if you looked at the green for long enough it’d got other colors in.
 
-*She had her coat on,* the boy said. It was a good while later. It was a bit muffled. *She had the string bag. You don’t take the string bag for a* baby*. I noticed that. I notice* everything*. I thought, “She’s taken the string bag,” and I thought, “That’s funny,” and I was cold, I hadn’t got my slippers on. I thought, “I’ll ask her tomorrow.”*
+*She had her coat on,* the boy said. It was a good while later. It was a bit muffled. *She had the string bag. You don’t take the string bag for a* baby. *I noticed that. I notice* everything. *I thought, “She’s taken the string bag,” and I thought, “That’s funny,” and I was cold, I hadn’t got my slippers on. I thought, “I’ll ask her tomorrow.”*
 
 “Yes,” said Damian.
 
-*I could’ve come down. It’s fourteen stairs. I could have sat on her* foot*.*
+*I could’ve come down. It’s fourteen stairs. I could have sat on her* foot.
 
 “You could.”
 
@@ -68,11 +68,11 @@ He’d gone in, and had a look. He took his time about it. He went down past all
 
 The boy’s chin had gone. He was glaring straight up. There was something running back into his ears, and it was a good deal hotter than the river.
 
-*I’m not cross with me,* he said. It’d come out in a rush. *I was* never *cross with me! I’m cross with* HER*!*
+*I’m not cross with me,* he said. It’d come out in a rush. *I was* never *cross with me! I’m cross with* HER!
 
 It rang. There was a stir, all along that long black bed. They’d turned their heads.
 
-*She SAID! She said, “I always come back, don’t I?” And she looked right* at *me! And she had a* PLAN*, she knew that I’d forget her, she did it on PURPOSE, she never ASKED! She thought that she knew what was best, and she went off all by herself in the middle of the night to* FIX *it, she never woke anybody UP, I’d have HELPED! I was GOOD at things! Why didn’t she* ASK *me?*
+*She SAID! She said, “I always come back, don’t I?” And she looked right* at *me! And she had a* PLAN, *she knew that I’d forget her, she did it on PURPOSE, she never ASKED! She thought that she knew what was best, and she went off all by herself in the middle of the night to* FIX *it, she never woke anybody UP, I’d have HELPED! I was GOOD at things! Why didn’t she* ASK *me?*
 
 It went on, and on, away down the river. *Ask me. Ask me.*
 

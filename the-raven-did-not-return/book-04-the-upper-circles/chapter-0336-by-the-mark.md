@@ -62,6 +62,6 @@ There was some singing. It was coming from the left. It was an old woman’s voi
 
 Damian was next to him. He’d gone dead white. He wasn’t looking to the left. He was still looking at that window. There was somebody had moved, behind the curtain.
 
-“***There’s nobody in me,***” sang Low Tide. It was closer. You could see it. It’d blotted out the moon. “***You took them all away. You held me open, and you let them walk* out***. ***I’ve been looking for you. I’m so* light***. ***I’m so* empty***.***
+“***There’s nobody in me,***” sang Low Tide. It was closer. You could see it. It’d blotted out the moon. “***You took them all away. You held me open, and you let them walk* out. *I’ve been looking for you. I’m so* light. *I’m so* empty.**
 
 “***Come down, my dear. Come and* fill *me.***”

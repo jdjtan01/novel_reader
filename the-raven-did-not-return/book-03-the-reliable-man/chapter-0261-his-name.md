@@ -30,7 +30,7 @@ He wanted to. Lord, how he’d wanted to. He was like a man outside of a lit win
 
 “It’s four thousand years too *late*,” said Marshal Rend.
 
-It broke out of him. She’d never heard him raise his voice before. It’d been in there the whole time, underneath, and it was a dreadful, cracked, childish thing. “*Where WERE you? I SHOUTED! I shouted till I had no voice! I’d have given you* anything*! I had my* skin *off! I let go because there was* NOBODY THERE*, and I’ve had to be right, I’ve had to have been* right*, because if there was somebody—if I could’ve just—if there was somebody on the STAIRS the whole time, and I’d only had to wait for five more* MINUTES*—*”
+It broke out of him. She’d never heard him raise his voice before. It’d been in there the whole time, underneath, and it was a dreadful, cracked, childish thing. “*Where WERE you? I SHOUTED! I shouted till I had no voice! I’d have given you* anything! *I had my* skin *off! I let go because there was* NOBODY THERE, *and I’ve had to be right, I’ve had to have been* right, *because if there was somebody—if I could’ve just—if there was somebody on the STAIRS the whole time, and I’d only had to wait for five more* MINUTES—”
 
 He couldn’t finish. He had his forehead down against the iron.
 

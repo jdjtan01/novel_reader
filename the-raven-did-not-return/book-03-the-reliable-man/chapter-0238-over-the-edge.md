@@ -46,7 +46,7 @@ Harrow had come. She wasn’t supposed to be on her feet. She was leaning on som
 
 He got up. He was soaked. He was trying to think. He could put a flash down there. He’d have it as bright as noon, and every hook in Hell would come down on the top of it. He could go himself. He could find *one*. He thought of a man, once, who’d looked at a hundred and sixty people and picked out the ones that he could reach.
 
-*It’s the light,* he thought. *It’s always so* big*. It comes down like a hammer. It wants to be somewhere, and it’s there, and it’s gone. I’ve only ever asked it to be quick.*
+*It’s the light,* he thought. *It’s always so* big. *It comes down like a hammer. It wants to be somewhere, and it’s there, and it’s gone. I’ve only ever asked it to be quick.*
 
 There’d been a cake. It was made of mud. It was in a jar, on the shelf over the sink in the van. It’d been burning for two months.
 
@@ -54,4 +54,4 @@ He’d gone and looked at that, some nights. It was only a bit of blue. It didn�
 
 “I’ve got an idea,” said Damian to his arm. “It’s a stupid one. How would you like to go for a walk?”
 
-*A* walk*?* said the lightning.
+*A* walk? said the lightning.

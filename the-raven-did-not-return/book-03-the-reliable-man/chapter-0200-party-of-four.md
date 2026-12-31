@@ -73,6 +73,6 @@ He’d come around the table. He was bigger than Callum, and he had a mustard-co
 
 > *You haven’t signed it,* wrote the Writ, on the inside of Damian’s wrist. *You’re quite right. Don’t.*
 >
-> *But it isn’t the pen that does it. We’ve just seen. It’s whether you’re on his* list*. You’ve been in that book since the first night, my dear boy. You’ve been in it for six years.*
+> *But it isn’t the pen that does it. We’ve just seen. It’s whether you’re on his* list. *You’ve been in that book since the first night, my dear boy. You’ve been in it for six years.*
 >
-> *We’re not sure that he knows how to let you* out*.*
+> *We’re not sure that he knows how to let you* out.

@@ -16,15 +16,15 @@ She’d known a few hard men. She’d been one, more or less. She thought that i
 
 It was a good long while. You could hear it dripping. She’d pulled at the edge of her shawl. She was as old as salt, that thing. They used to tell the children that she’d come if they were bad.
 
-“***There was a* girl***,***” said the river.
+“***There was a* girl,**” said the river.
 
 It hadn’t been said like a song. It was cracked, and it was puzzled.
 
-“***There was nobody before her. I was only wet. They’d come and drink. I’d got* fish***. ***She used to put her feet in. She’d tell me things. And she’d leaned over, for a* flower*, and she’d… I didn’t* do *it. I was only there. She went in, and I’d got hold of her. I’d never* held *anybody. I thought, ‘Oh! She’s come to* stay*.’***” There was a sort of a shudder, that ran right down through that huge dark shape. “***And they all came down to the bank, and they were screaming. They’d thrown stones at me. They said, ‘It’s the river. It’s the wicked river.’ She’d stopped* talking***. ***She’d gone all quiet, and I couldn’t make her* warm***. ***I thought, ‘I’ll get her some friends.’***”
+“***There was nobody before her. I was only wet. They’d come and drink. I’d got* fish. *She used to put her feet in. She’d tell me things. And she’d leaned over, for a* flower, *and she’d… I didn’t* do *it. I was only there. She went in, and I’d got hold of her. I’d never* held *anybody. I thought, ‘Oh! She’s come to* stay.’**” There was a sort of a shudder, that ran right down through that huge dark shape. “***And they all came down to the bank, and they were screaming. They’d thrown stones at me. They said, ‘It’s the river. It’s the wicked river.’ She’d stopped* talking. *She’d gone all quiet, and I couldn’t make her* warm. *I thought, ‘I’ll get her some friends.’***”
 
 Tamsin had taken her pipe out of her mouth. It’d been out for some time.
 
-“***They never liked it,***” said Low Tide. “***I kept them so nicely. I’d stand them in* rows***. ***And you let them out. They* ran***. ***They never looked round. I’ve nobody. I’ve not got* one***.***”
+“***They never liked it,***” said Low Tide. “***I kept them so nicely. I’d stand them in* rows. *And you let them out. They* ran. *They never looked round. I’ve nobody. I’ve not got* one.**”
 
 The big lad’s face was wet. They were all of them the same.
 
@@ -34,7 +34,7 @@ The big lad’s face was wet. They were all of them the same.
 
 The tide had gone quite still.
 
-“***I don’t know,***” she said. “***I never* asked***.***”
+“***I don’t know,***” she said. “***I never* asked.**”
 
 You could’ve cried. She was an old sinner, was Tamsin Orrel, and she had something in her eye.
 
@@ -44,7 +44,7 @@ It’d turned its head. It’d looked at that window.
 
 And there’d been a bang. It was a door. It was the hut. Somebody had come out onto the end of the jetty, with a lamp in her hand, and her sleeves rolled up. She was a good mile off. She’d cupped the other to her mouth. She had a voice that had been heard over three wards and a boiler.
 
-“***BY THE MARK, ONE FOOT SIX!***” yelled Imogen Ravencrest. “***IT’S ONLY* PADDLING*, YOU DAFT OLD BAT! STAND* UP*!***”
+“***BY THE MARK, ONE FOOT SIX!***” yelled Imogen Ravencrest. “***IT’S ONLY* PADDLING, *YOU DAFT OLD BAT! STAND* UP!**”
 
 ---
 

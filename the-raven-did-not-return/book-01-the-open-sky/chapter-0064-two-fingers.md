@@ -152,7 +152,7 @@ It began, very slowly, to come down.
 
 It landed a bit crooked. It would always have a lean to it.
 
-He had sat down on the front steps. It was dusk, and it was snowing. There was a crowd in the yard that you couldn’t have got a knife into. There was a tall policeman, on his knees, holding a girl with a plaster cast. There were people kissing nurses. There was a lady with her stockings in ribbons, and no shoes on. She’d got a small boy wrapped up in her cardigan. She was rocking him backward and forward. She was shouting at him. “*A fortnight!*” she kept saying. “*A* fortnight*! I never came! I never even* came*!*”
+He had sat down on the front steps. It was dusk, and it was snowing. There was a crowd in the yard that you couldn’t have got a knife into. There was a tall policeman, on his knees, holding a girl with a plaster cast. There were people kissing nurses. There was a lady with her stockings in ribbons, and no shoes on. She’d got a small boy wrapped up in her cardigan. She was rocking him backward and forward. She was shouting at him. “*A fortnight!*” she kept saying. “*A* fortnight! *I never came! I never even* came!”
 
 “It’s all right,” said Jamie. “I’m all right, Mum.” He thought. “I’m not, though.”
 
@@ -162,7 +162,7 @@ Toby was going around with the soup.
 
 The Matron was standing in the doorway. The red brick had come back, up as far as the clock, and there was only a bit of white left. It was fading. She was fading with it. She had a piece of paper in her hand. It was a child’s drawing, in crayon. It was of somebody very tall, with a pointed hat. It had a face. It had been given an enormous red smile.
 
-*I shall have to go back up,* she said. *I’ve got to tell them. They don’t* know. *There’s nine* floors*. I’m only from the ground one. They’ve never… no one’s ever* listened. She’d turned toward Adrian. *They’ll say that I’ve caught something.*
+*I shall have to go back up,* she said. *I’ve got to tell them. They don’t* know. *There’s nine* floors. *I’m only from the ground one. They’ve never… no one’s ever* listened. She’d turned toward Adrian. *They’ll say that I’ve caught something.*
 
 Damian had looked up. *Nine?* he thought.
 

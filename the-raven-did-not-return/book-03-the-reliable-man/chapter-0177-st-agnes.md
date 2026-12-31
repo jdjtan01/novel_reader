@@ -64,7 +64,7 @@ He sat down in the pew next to it. He was going to have to think about how you s
 
 It’d paused. It looked down at the pans. One of them had gone up, by about a hair.
 
-“*They’re* equal*,*” said the Evenhanded.
+“*They’re* equal,” said the Evenhanded.
 
 There was a noise outside. It was a dull sort of thud. It was followed by another. The colored glass had started to shake. There were shadows, going past the windows, very tall. There was a white light in the porch.
 

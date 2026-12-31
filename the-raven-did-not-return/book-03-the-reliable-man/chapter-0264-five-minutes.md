@@ -88,7 +88,7 @@ Kenji had sat down on the ground, quite suddenly, with his legs straight out in 
 
 “I sent you *diagrams*,” said Seraphine. She’d gone scarlet to the collarbones. “I called you *SIR!* For nine *HOURS!* You were *WEARING MY SOCKS!*”
 
-Evie hadn’t got any words. She was only screaming. It was one long note. She had both hands in her hair. It’d been going on for most of a minute, and she’d had to stop to breathe in, and then she just carried on where she’d left off. “*I INTERVIEWED YOU! I ruled you* OUT*! I said that you hadn’t got the* SHOULDERS*!*”
+Evie hadn’t got any words. She was only screaming. It was one long note. She had both hands in her hair. It’d been going on for most of a minute, and she’d had to stop to breathe in, and then she just carried on where she’d left off. “*I INTERVIEWED YOU! I ruled you* OUT! *I said that you hadn’t got the* SHOULDERS!”
 
 “You wrote me a *poem*,” said Rafael. He had both of his hands on his heart. “No. *Wait.* *I* wrote *you* a—oh, no. Oh, *Bunso*. Oh, forget it! *FORGET THE SECOND VERSE!*”
 

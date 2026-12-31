@@ -62,7 +62,7 @@ He’d done his knock. He’d used the wall of the goat pen.
 
 “Shall we have the wireless?” said Toby. “Raf’ll be doing his good nights.”
 
-It was an old one, with a dial. Damian had mended it in the spring. He turned the knob. There was a lot of hiss. There was a snatch of a dance band, from somewhere. “*—and good night to the Second Watch! And good night, Bunso, wherever you are, not that I* know*, you’re in* OSLO—” It faded. They’d come too far around the hill. He tried a bit lower down. It whistled. It crackled.
+It was an old one, with a dial. Damian had mended it in the spring. He turned the knob. There was a lot of hiss. There was a snatch of a dance band, from somewhere. “*—and good night to the Second Watch! And good night, Bunso, wherever you are, not that I* know, *you’re in* OSLO—” It faded. They’d come too far around the hill. He tried a bit lower down. It whistled. It crackled.
 
 There was a bell.
 

@@ -16,7 +16,7 @@ Damian looked at the front of the building. His right arm was strapped across hi
 >
 > *The wind in there will carry you toward what you want most. Try not to want anything.*
 
-*The hound was a Third,* he thought. *This is a Second. Are they* regiments*?* He asked. It told him to mind the carpet.
+*The hound was a Third,* he thought. *This is a Second. Are they* regiments? He asked. It told him to mind the carpet.
 
 “Kenji,” said Damian. “Seraphine. How many Veins?”
 

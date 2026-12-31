@@ -68,7 +68,7 @@ The lamp had swung. There was a new flight. It’d come down out of the ceiling,
 
 It was a child’s. It was right up at the top. It must have been a very long way. It was coming down all those stairs, bouncing a bit, like a ball.
 
-“*I’ve lost count,*” it said. “*Can you do it for me? It isn’t hard. You just go* up*.*”
+“*I’ve lost count,*” it said. “*Can you do it for me? It isn’t hard. You just go* up.”
 
 ---
 
@@ -80,7 +80,7 @@ It was the hall that was the trouble. There hadn’t been one. It was about fort
 
 Your mind did it by itself. That was the devil of it. He’d got the best head for figures of anybody that he had ever met. He could feel it sitting up like a dog. *Fourteen on the left. There’s nineteen on the… that’s thirty-three, and they double, so it’s—* He’d bitten his tongue. He could taste blood. *Second gear,* he thought. *Second gear. She gets lonely. You’ve got to pat the stick.*
 
-Toby had his fingers in his ears. He’d got his eyes screwed up. “*Knees up, Mother Brown,*” he was gasping. “*Knees up, Mother* BROWN*—*”
+Toby had his fingers in his ears. He’d got his eyes screwed up. “*Knees up, Mother Brown,*” he was gasping. “*Knees up, Mother* BROWN—”
 
 “*Oh, I know that one!*” said the voice. It was delighted. It was closer. “*How many knees?*”
 

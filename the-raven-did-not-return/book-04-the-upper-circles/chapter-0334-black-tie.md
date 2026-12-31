@@ -17,7 +17,7 @@ They had got the thing up on Barnaby’s mantelpiece, with a bowl over it. It wa
 
 “It doesn’t say who the *groom* is, either,” said Cassius. He was sitting on the draining board in a borrowed jumper. He’d grown a small beard, since he retired. “In France, one would *mention*.”
 
-There’d been a silence. They’d all heard about that. It’d come through on the box. *He hasn’t* said*. But he’s been* thinking *about it.* Lola had crossed herself, and hit the bowl with a spoon.
+There’d been a silence. They’d all heard about that. It’d come through on the box. *He hasn’t* said. *But he’s been* thinking *about it.* Lola had crossed herself, and hit the bowl with a spoon.
 
 “Well, you’ve got to *answer*,” said a voice from the door. “That’s only manners.”
 

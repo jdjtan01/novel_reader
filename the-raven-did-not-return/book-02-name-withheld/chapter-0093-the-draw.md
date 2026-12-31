@@ -14,7 +14,7 @@ They came out one at a time.
 
 “*From Tromsø! Number two in the world! She doesn’t want any fuss!* INGRID SOLHEIM!” She walked to her mark with the boathook on her shoulder, and stood there. She wasn’t looking at anything. A sort of hush went along with her.
 
-“*From Ibadan! It says here that they’re* one person*, and I’m not going to argue!*” The Sisters blew kisses.
+“*From Ibadan! It says here that they’re* one person, *and I’m not going to argue!*” The Sisters blew kisses.
 
 “*From Busan! He’s brought his own chair!* COLONEL YUN!”
 
@@ -24,7 +24,7 @@ There was Sigrid Stormgaard, beaming, with her great frosted shield. There was E
 
 “Oh, God,” said Toby. He was the color of putty. Eighty thousand people were banging spoons.
 
-“*And* me*!*” added Rafael modestly. “*And…*”
+“*And* me!” added Rafael modestly. “*And…*”
 
 He’d let it hang. The whole place had gone silent. There was a black archway at the east end, and it was empty.
 

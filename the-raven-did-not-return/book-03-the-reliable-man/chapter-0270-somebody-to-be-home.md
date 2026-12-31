@@ -36,7 +36,7 @@ It wasn’t like the usual ones. It was all in that small, brown, old-fashioned 
 >
 > *We have been wondering whether you might care to come to* TEA.
 >
-> *It is a bit of a step. There are stairs. You would want to turn left after the gate. We do have a table, although one of its legs isn’t what it was, and there would be* CAKE*. One of us has been practicing.*
+> *It is a bit of a step. There are stairs. You would want to turn left after the gate. We do have a table, although one of its legs isn’t what it was, and there would be* CAKE. *One of us has been practicing.*
 >
 > *There is something that we ought to have told you some time ago. We would rather say it to your face.*
 >
@@ -100,7 +100,7 @@ It took him a good long time. He swung his legs. He had a scab on his knee.
 
 He’d stopped. He was looking at his hands.
 
-*(6),* signed Theo. *Every time that somebody in our family goes out, there’s never anybody left who’s* HOME*. Not really. There’s just someone sitting up. I don’t want to sit up. I want to go to BED, and have the light on, and I’ll know that you’re coming.* He had his chin up. It was wobbling. *I’m good at that. I’m the only one who ever was. I did it when I was FIVE.*
+*(6),* signed Theo. *Every time that somebody in our family goes out, there’s never anybody left who’s* HOME. *Not really. There’s just someone sitting up. I don’t want to sit up. I want to go to BED, and have the light on, and I’ll know that you’re coming.* He had his chin up. It was wobbling. *I’m good at that. I’m the only one who ever was. I did it when I was FIVE.*
 
 There wasn’t one thing that he could have said.
 

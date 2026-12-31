@@ -70,4 +70,4 @@ He turned around. He could see right down the hill, over all of the roofs. There
 
 Somewhere on Mill Street a child had started to cry. It’d got a cough in it.
 
-“*I told you so,*” said the thing in the chair, with infinite regret. It had stood up. It was holding out the pin. “*You* would *go and have a feeling. Quickly, now, dear boy. There isn’t much time. Stand* still*.*”
+“*I told you so,*” said the thing in the chair, with infinite regret. It had stood up. It was holding out the pin. “*You* would *go and have a feeling. Quickly, now, dear boy. There isn’t much time. Stand* still.”

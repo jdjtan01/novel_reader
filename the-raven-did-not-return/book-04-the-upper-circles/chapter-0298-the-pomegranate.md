@@ -74,7 +74,7 @@ Milo looked down. His fist was shut. He’d have sworn to it before all of the g
 
 There was a moment when you could have heard a leaf fall.
 
-It came up from right down in his belt. He’d not done it for two and a half thousand years. He threw back his great gray head, and he *bellowed*. He was laughing so hard that he had to hold on to the stone. “***HE’S GOT IT!***” roared Milo, of Croton, to the whole of the Third Circle of Hell. “***HE’S HAD IT ALL THE TIME! HE WAS LISTENING TO ME TALK ABOUT MY* TREE*!***”
+It came up from right down in his belt. He’d not done it for two and a half thousand years. He threw back his great gray head, and he *bellowed*. He was laughing so hard that he had to hold on to the stone. “***HE’S GOT IT!***” roared Milo, of Croton, to the whole of the Third Circle of Hell. “***HE’S HAD IT ALL THE TIME! HE WAS LISTENING TO ME TALK ABOUT MY* TREE!**”
 
 And nine hundred thousand of them went up like the sea.
 

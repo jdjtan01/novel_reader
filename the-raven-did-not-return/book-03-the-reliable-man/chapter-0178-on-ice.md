@@ -90,6 +90,6 @@ And the woman had looked up. She was drenched. She’d got her son clamped benea
 
 “Well, come *on*, then,” she said crossly. “Don’t stand there. You’ll catch your death.”
 
-“*There’s* more *of it,*” said the Evenhanded. It’d sat down on the step. It was dumbfounded. “*I took some* out*. There’s more than there was before. That isn’t how it* works*.*”
+“*There’s* more *of it,*” said the Evenhanded. It’d sat down on the step. It was dumbfounded. “*I took some* out. *There’s more than there was before. That isn’t how it* works.”
 
 “I know,” said Damian. “I’ve never been able to get it to add up, either.”

@@ -64,7 +64,7 @@ Damian had his fist in his mouth. It’d come up out of nowhere, and it wasn’t
 
 “*There’s this goat,*” he said, when he could. “*And there’s a man on a shed.*”
 
-He told it. He did it like Colin. He’d put in the rain. He could hear that he was being listened to. It was very careful, that listening. It was like somebody standing outside of a lit window, with his hands in his pockets. *He’s got no ladder,* said Damian. *And his bum’s out.* He’d left the gap. “*And she says, ‘Never mind the* ladder*, Arthur. You’ve not got any* trousers *on.’*”
+He told it. He did it like Colin. He’d put in the rain. He could hear that he was being listened to. It was very careful, that listening. It was like somebody standing outside of a lit window, with his hands in his pockets. *He’s got no ladder,* said Damian. *And his bum’s out.* He’d left the gap. “*And she says, ‘Never mind the* ladder, *Arthur. You’ve not got any* trousers *on.’*”
 
 It hissed. It crackled.
 

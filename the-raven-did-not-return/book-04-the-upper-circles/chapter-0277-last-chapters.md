@@ -108,4 +108,4 @@ It had been filled in with brown ink, in a quick, slanted hand. It’d been cros
 
 She could only make out the last of it.
 
-> *…so sorry. I had to know. I couldn’t bear to put it* back*.*
+> *…so sorry. I had to know. I couldn’t bear to put it* back.

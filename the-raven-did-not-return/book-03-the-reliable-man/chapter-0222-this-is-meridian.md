@@ -71,7 +71,7 @@
 
 *It’s a clear night. There’s Vega, right overhead. If you go down from there and a bit to the left then there’s a gap. I keep looking at it. I’m sure that there used to be something in it.*
 
-*He’s been asleep for eight days. He’s got his mouth open. There’s somebody sitting up with him, and he hasn’t gone to bed either. He says that he isn’t tired. He’s got a thing that he wants to say, and he’s waiting for him to wake up, and he’s hoping that he won’t. I can always tell. He goes quiet at the* edges*.*
+*He’s been asleep for eight days. He’s got his mouth open. There’s somebody sitting up with him, and he hasn’t gone to bed either. He says that he isn’t tired. He’s got a thing that he wants to say, and he’s waiting for him to wake up, and he’s hoping that he won’t. I can always tell. He goes quiet at the* edges.
 
 *(Pause.)*
 

@@ -36,7 +36,7 @@ There was an appalled silence.
 
 “Well, he looks so *tired*,” said the woman with the flowers. She’d got her hands twisted up in her lap. “You don’t like to add to it.”
 
-He’d got his mouth open. There was something going around in his head, like a penny in a bowl. *He won’t tell them that it’s killing him, because they’d worry. They won’t tell him that it’s killing them. They’re all stood there with their arms around each other, being* fine*.*
+He’d got his mouth open. There was something going around in his head, like a penny in a bowl. *He won’t tell them that it’s killing him, because they’d worry. They won’t tell him that it’s killing them. They’re all stood there with their arms around each other, being* fine.
 
 *I did it with a spoon,* he thought. *I’d come home, and I’d say that work was all right. And Theo used to say that he’d slept.*
 

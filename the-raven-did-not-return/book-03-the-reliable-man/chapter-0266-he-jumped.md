@@ -48,7 +48,7 @@ It came to him quite slow. He’d never been quick.
 
 *It heard a little lad say somebody was coming home. And it went away to have a think about it. And then it saw somebody’d put a* light *on.*
 
-“*DOWN!*” screamed Damian. “*EVERYBODY GET DOWN! DON’T LOOK! DON’T LOOK* UP*!*”
+“*DOWN!*” screamed Damian. “*EVERYBODY GET DOWN! DON’T LOOK! DON’T LOOK* UP!”
 
 ---
 

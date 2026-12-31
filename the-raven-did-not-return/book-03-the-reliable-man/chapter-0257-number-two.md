@@ -54,7 +54,7 @@ It was a little kid. It sounded about as big as a teapot. It was a bit hoarse, a
 
 “*It’th Theo. I’m hot. Can I have a drink? It’th on the wrong thide.*”
 
-*I had a* LISP*,* thought Theo.
+*I had a* LISP, thought Theo.
 
 He was enchanted. Nobody had *said*.
 
@@ -92,4 +92,4 @@ Then it had got up. He felt it go, an inch, and a mile. The pull went slack. The
 
 It was walking again. It was going away.
 
-*It’s GONE,* signed Theo. He had both hands in the air. He’d fallen off the ladder. *IT’S GONE! IT’S GONE! YOU CAN* SHOUT*!*
+*It’s GONE,* signed Theo. He had both hands in the air. He’d fallen off the ladder. *IT’S GONE! IT’S GONE! YOU CAN* SHOUT!

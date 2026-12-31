@@ -70,7 +70,7 @@ They got the gate shut. It’d taken Toby and nine others. You could hear them o
 
 They’d started up the hymn.
 
-“*All’s well,*” they were singing. “*All’s well. He’ll come back. He’s only* tired*.*”
+“*All’s well,*” they were singing. “*All’s well. He’ll come back. He’s only* tired.”
 
 ---
 

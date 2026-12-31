@@ -54,7 +54,7 @@ He’d grabbed him by the wrist, and jumped.
 
 It was a very long way. Damian heard somebody scream, and it was him. There was blue going by, and white. There was somebody next to him with his arms and legs going like a windmill. He’d got his head thrown back. He was yelling, at the top of his lungs, so that they’d have heard it at the other end of the world.
 
-“*COME ON! IT’S* LOVE*—*”
+“*COME ON! IT’S* LOVE—”
 
 *SPLASH.*
 

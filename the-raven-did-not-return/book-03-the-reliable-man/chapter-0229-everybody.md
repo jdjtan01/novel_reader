@@ -59,7 +59,7 @@ It’d gone all quiet, on the wall. She tied up. She came up the steps. She stop
 
 They went and sat down on the end of the pier. They didn’t say anything for an HOUR. It was the best conversation I ever saw.
 
-**6:00** Madame Castellane, and Honoré, and two hundred laundry maids. She looked at Clock Street. She shut her eyes. “*Bring me,*” she said, “*my* apron*.*”
+**6:00** Madame Castellane, and Honoré, and two hundred laundry maids. She looked at Clock Street. She shut her eyes. “*Bring me,*” she said, “*my* apron.”
 
 **8:00** Nana.
 

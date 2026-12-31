@@ -26,7 +26,7 @@ He could see him. He was about ten feet off. He’d got one hand on the bell, an
 
 *He came back,* thought Callum.
 
-He turned that over. He had all the time in the world. *He knew that he’d done it, too. He could have just sent a letter. He drove a* van*. He came all that way, and stood there. He’d got his chin up, and he let me hit him.*
+He turned that over. He had all the time in the world. *He knew that he’d done it, too. He could have just sent a letter. He drove a* van. *He came all that way, and stood there. He’d got his chin up, and he let me hit him.*
 
 *I got him right on the nose.*
 
@@ -42,11 +42,11 @@ It’d *twitched*.
 
 He couldn’t have told you why. It had only come up. It was the vicar’s wife. She’d been a big lady, with a sort of a nest on her head. They were twelve. There’d been a trifle, and it had been a very good throw. It’d gone in without a sound. She’d never felt it. She’d stood there with her eyes shut, and her hands together, and the custard coming slowly down on either side of her face like a pair of curtains. She’d said, *For what we are about to receive.*
 
-“*Stop that,*” said the voice. The glass had creaked. “*You’re* moving*. You mustn’t move. You’ll* chip*!*”
+“*Stop that,*” said the voice. The glass had creaked. “*You’re* moving. *You mustn’t move. You’ll* chip!”
 
 He’d got his lips pressed together. He could feel it coming. It was coming up from his *boots*. He hadn’t got any way to stop it, he couldn’t move his arms. It hurt. It hurt like *anything*. It was like having pins and needles in your whole life.
 
-*She’d said* AMEN*,* he thought. *And it went* plop.
+*She’d said* AMEN, he thought. *And it went* plop.
 
 ---
 
@@ -68,7 +68,7 @@ He saw it get him. He’d have known it anywhere. That thin, frantic, bloody fac
 
 There were chimneys coming down. There was an angel in the room.
 
-It was wringing its gloves. It had backed right up against the wall. It’d got plaster on its apron. It was looking from the one of them to the other with the most absolute horror. “*You’re* ruined,” it whispered. “*Look at you! You’re cracked right* across*! I’ll never be able to… what am I going to say on* Sunday?” It had gathered itself up. It’d gone out by the arch, with its wings on crooked, like somebody leaving a party at which there has been an *incident*.
+It was wringing its gloves. It had backed right up against the wall. It’d got plaster on its apron. It was looking from the one of them to the other with the most absolute horror. “*You’re* ruined,” it whispered. “*Look at you! You’re cracked right* across! *I’ll never be able to… what am I going to say on* Sunday?” It had gathered itself up. It’d gone out by the arch, with its wings on crooked, like somebody leaving a party at which there has been an *incident*.
 
 He tried to wave. He’d looked down.
 

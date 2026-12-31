@@ -10,7 +10,7 @@
 > *Facts.*  
 > *1. The Main Arch is at one mile, less nineteen yards. It was fourteen. I’ve attached a graph. I don’t like the end of it.*  
 > *2. The new manacles have a ball bearing in them. Garrick wept.*  
-> *3. I read your notes on Frostwork. It’s* extraordinary*. You’re storing strain. Do you realize what that MEANS? You could put a whole bridge on ice. You could put a* person*. (Don’t.) Send me measurements. How long does it keep?*  
+> *3. I read your notes on Frostwork. It’s* extraordinary. *You’re storing strain. Do you realize what that MEANS? You could put a whole bridge on ice. You could put a* person. *(Don’t.) Send me measurements. How long does it keep?*  
 > *4. I still get cross. I had one on Tuesday, at about four. It was over the scarf. I went and shouted into the coal hole and it passed off.*  
 > *5. I’ve had a letter from the hill. It was only a leaf. It had been pushed under the door with the paper on it. It said “Day 31. You are allergic to kiwi fruit.” It was in his writing. I’ve had it framed.*  
 > *Kenji says to say that he’s fine and that he looked around eleven times today. He’s got a cough. I’ve put him to bed. He keeps on getting up to bow to the doctor.*  
@@ -44,7 +44,7 @@
 > *My darling,*  
 > *I’m keeping well. I’ve got Ledge 6 and most of 7.*  
 > *I had that sword of yours out of my mind until I found the matches. Now I can’t sleep. Your grandfather took it off a hook in that vault as if it was his own coat. I said, what is it? He said, “It’s the one that’s left.” I thought that he meant left behind.*  
-> *There was a row of seven hooks. I’ve just remembered. There were labels on them. They were* names*, my lad. They weren’t the names of the swords.*  
+> *There was a row of seven hooks. I’ve just remembered. There were labels on them. They were* names, *my lad. They weren’t the names of the swords.*  
 > *I couldn’t read them, he’d got the lamp.*  
 > *Eat something.*  
 > *Nana*  
@@ -55,7 +55,7 @@
 > **M. STONEBRIDGE (Capt.) to T. ASHGROVE**
 >
 > *Dear Toby,*  
-> *Everything’s fine here. Lola does the egg at seven. She stands there with it. She’s not told anyone, but she’s started doing* two*. I asked her who the other one was for and she said (Raf told me) “She’s a growing girl.”*  
+> *Everything’s fine here. Lola does the egg at seven. She stands there with it. She’s not told anyone, but she’s started doing* two. *I asked her who the other one was for and she said (Raf told me) “She’s a growing girl.”*  
 > *Is second gear all right? You’ve got to TALK to her, Toby.*  
 > *I did fourteen thousand dinners yesterday. I had a sit-down after, and I thought about how when we were in halls you used to do me a plate, when I’d got in late, and you’d put another plate on the top. I never said. I noticed though.*  
 > *Marcus*  
@@ -67,7 +67,7 @@
 >
 > *BUNSO!!! BUNSOS!!!*  
 > *WHERE ARE YOU. (don’t tell me.) ARE YOU EATING. (tell me.)*  
-> *I’ve been listening to that city. Meridian. I leave it on at night when I’m doing the tides. I don’t like it, you guys. I can’t tell you why! It’s so* nice*! Everybody’s safe! There’s this one guy, he does the midnight. He sounds like when you ring somebody up and they say “I’m okay,” and you’re already putting on your shoes.*  
+> *I’ve been listening to that city. Meridian. I leave it on at night when I’m doing the tides. I don’t like it, you guys. I can’t tell you why! It’s so* nice! *Everybody’s safe! There’s this one guy, he does the midnight. He sounds like when you ring somebody up and they say “I’m okay,” and you’re already putting on your shoes.*  
 > *So I talked to him. I got him on the channel. I said “Hey, who are you?” He said “I’m the gate.” I said “What do you do for fun?” There was this really long gap. He said, “Is there something the matter with your radio?”*  
 > *I told him the one about the priest and the crab. He didn’t laugh. He said “Thank you. That was very well constructed.”*  
 > *PUT ON YOUR SHOES.*  
@@ -87,7 +87,7 @@
 > **R. KUROGANE to The Mender (c/o the van)**
 >
 > *There is a queue. I’ve told them that you’re away. They said that they would wait.*  
-> *A small girl brought a doll. I told her that I couldn’t mend it, as I only know how to cut. She said, “Can’t you* sew*?” I said no. She said, “I’ll show you.”*  
+> *A small girl brought a doll. I told her that I couldn’t mend it, as I only know how to cut. She said, “Can’t you* sew?” *I said no. She said, “I’ll show you.”*  
 > *It took us four hours. It’s the ugliest doll that I’ve ever seen. She has slept with it every night since.*  
 > *I’d like to know if that counts.*
 

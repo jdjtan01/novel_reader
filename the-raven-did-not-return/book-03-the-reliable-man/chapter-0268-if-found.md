@@ -8,7 +8,7 @@ There was a shadow on it. It’d come in at the top of the street, across all of
 
 The great curve had stopped. It’d been bending over that small dark patch in front of Colin. The lines in it all tightened up.
 
-It rolled over. He saw it, on the cobbles. It’d turned upside down in the air, and tumbled, and caught itself. It was *playing*. It’d flown right up to that enormous thing, and gone by so close that it must’ve brushed it with a feather. *Over here,* it said, as clear as print. *Over here, you great lump. What d’you want with that lot? There’s nothing in there. Look at* me*.*
+It rolled over. He saw it, on the cobbles. It’d turned upside down in the air, and tumbled, and caught itself. It was *playing*. It’d flown right up to that enormous thing, and gone by so close that it must’ve brushed it with a feather. *Over here,* it said, as clear as print. *Over here, you great lump. What d’you want with that lot? There’s nothing in there. Look at* me.
 
 The gold had begun to slide.
 
@@ -62,7 +62,7 @@ He had the lining of the coat in his teeth. He’d torn off a patch. He’d one 
 
 *D’you fancy a walk?* he asked it.
 
-*A* walk*?* said the lightning. It was petrified. *Out* there*?* There was a small silence. *With the* bird*?*
+*A* walk? said the lightning. It was petrified. *Out* there? There was a small silence. *With the* bird?
 
 *Somebody ought to go with him.*
 
@@ -95,7 +95,7 @@ It gave him a nip. It shook itself out. And it’d gone off the end of his finge
 
 ---
 
-You could see it for miles. They’d tell him about that. They’d all been looking at the ground, and they’d seen it there. It was a black bird, with one blue feather. It’d gone up that golden light like a match up a wall. It’d looped. It’d flown rings around it. It had got a *second wind*. “*KRONK!*” it was yelling. “*KRONK, KRONK! Come ON, then! Is that the best that you can DO? I’ve seen better eyes on a* POTATO*!*”
+You could see it for miles. They’d tell him about that. They’d all been looking at the ground, and they’d seen it there. It was a black bird, with one blue feather. It’d gone up that golden light like a match up a wall. It’d looped. It’d flown rings around it. It had got a *second wind*. “*KRONK!*” it was yelling. “*KRONK, KRONK! Come ON, then! Is that the best that you can DO? I’ve seen better eyes on a* POTATO!”
 
 It went north, and it went on going. The gold slid after it, over the pit and the hills. It got thin. It’d turned into a sort of a line, like when there’s a door shutting at the end of a passage.
 

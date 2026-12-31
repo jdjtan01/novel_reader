@@ -26,7 +26,7 @@ The white had stopped at her second button.
 
 It was like something catching fire.
 
-“*Winter, Abigail!*” It was from an armchair. She’d thrown her stick away. “*Present! And I’ve got that boy by the braces!*” “*Pell! Maud Pell! He carried my shopping!*” “*Fournier! That’s Fournier* junior*! I’m here!*” It was running along the walls. It’d jumped the street. They were sticking their arms up through that thick white hush as if it had been snow, and it was coming *off* them. They were shouting out their own names. They’d been listening to somebody else do it every night since October. They’d been good, and they’d lain still. Nobody had ever told them that you could answer.
+“*Winter, Abigail!*” It was from an armchair. She’d thrown her stick away. “*Present! And I’ve got that boy by the braces!*” “*Pell! Maud Pell! He carried my shopping!*” “*Fournier! That’s Fournier* junior! *I’m here!*” It was running along the walls. It’d jumped the street. They were sticking their arms up through that thick white hush as if it had been snow, and it was coming *off* them. They were shouting out their own names. They’d been listening to somebody else do it every night since October. They’d been good, and they’d lain still. Nobody had ever told them that you could answer.
 
 “*HERE!*”
 
@@ -77,7 +77,7 @@ It was dreadfully quiet. It looked at that mark for what felt like a week. It ra
 
 ***OH,*** said the Director. ***IS THAT WHAT IT’S*** **LIKE?**
 
-“*It isn’t finished!*” There was somebody running across the square. It was slim, and pale, and it had lost one of its gloves. It’d got plaster in its hair. It was holding a long silver pin in both of its hands. “*I can still do it! I can put it* back*! It was* perfect*! You all* saw*! It was the only perfect thing that there’s ever* been*, and you’ve got your dirty* hands *on it*—”
+“*It isn’t finished!*” There was somebody running across the square. It was slim, and pale, and it had lost one of its gloves. It’d got plaster in its hair. It was holding a long silver pin in both of its hands. “*I can still do it! I can put it* back! *It was* perfect! *You all* saw! *It was the only perfect thing that there’s ever* been, *and you’ve got your dirty* hands *on it*—”
 
 It went for the deck chair. Nobody was near enough. He couldn’t get up. He’d just looked at it, coming at him, with the point out. He looked sorry.
 

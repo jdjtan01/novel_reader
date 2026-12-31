@@ -44,13 +44,13 @@ The nearest of the heads had swung around. It’d come down, and down, until the
 
 She’d not said it to anybody. She’d told the boy with the pot, once, in the middle of the night, with her nose in his hand.
 
-“***He had some rice,***” said Dearth. “***It was in a tin tub. A boy made it. He’d only got enough for himself. It was still hot. And it* stopped*, Mama. It all stopped. He said, ‘Oh.’ He sounded like when we were little.***” She had to swallow. “***And there was a stew. That was Ravin. There were two thousand people who’d put something in. There was a man who gave him his dead brother’s name. He licked the bowl. They weren’t hungry. They went to sleep, and they weren’t* hungry***.***”
+“***He had some rice,***” said Dearth. “***It was in a tin tub. A boy made it. He’d only got enough for himself. It was still hot. And it* stopped, *Mama. It all stopped. He said, ‘Oh.’ He sounded like when we were little.***” She had to swallow. “***And there was a stew. That was Ravin. There were two thousand people who’d put something in. There was a man who gave him his dead brother’s name. He licked the bowl. They weren’t hungry. They went to sleep, and they weren’t* hungry.**”
 
 The great blind face hadn’t moved.
 
 “***I DON’T KNOW WHAT THAT IS,***” said her mother.
 
-“***I know that you don’t,***” said Dearth. “***I didn’t, either. I’ve been in a kitchen. I’ve been there for a year. It still comes back. Every morning, it’s there again. But somebody gets up. He comes down in his socks, and he says, ‘You all right, girl? D’you want an egg?’ He does it every* day*.***” She’d put up her nose, as high as it would go. She could just touch. It was dry. It was as cracked as a riverbed. “***It isn’t the egg, Mama. I thought it was the egg.***”
+“***I know that you don’t,***” said Dearth. “***I didn’t, either. I’ve been in a kitchen. I’ve been there for a year. It still comes back. Every morning, it’s there again. But somebody gets up. He comes down in his socks, and he says, ‘You all right, girl? D’you want an egg?’ He does it every* day.**” She’d put up her nose, as high as it would go. She could just touch. It was dry. It was as cracked as a riverbed. “***It isn’t the egg, Mama. I thought it was the egg.***”
 
 There was something going on in all of those pale eyes. It was like wind on a pond.
 

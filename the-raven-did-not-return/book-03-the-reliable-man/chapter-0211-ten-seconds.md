@@ -48,7 +48,7 @@ He breathed out. He put it all on ice, everything that he could reach. It was on
 
 *Eight.*
 
-“*It’s so* untidy,” said the Curator. There was real pain in it. It had got Callum by the lapel. “*Look what they’re* doing*. They’ll be* bruised*. Hush, now. Hush. It’ll all be put back.*”
+“*It’s so* untidy,” said the Curator. There was real pain in it. It had got Callum by the lapel. “*Look what they’re* doing. *They’ll be* bruised. *Hush, now. Hush. It’ll all be put back.*”
 
 It’d found the place. It was a dark spot on a gray coat, a bit to the left. It drew back its hand.
 

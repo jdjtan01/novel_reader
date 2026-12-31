@@ -20,7 +20,7 @@ There were nine of them in there, on a rug the size of a tea towel. There was ba
 
 It was a dry, cracked, courteous little voice. It sounded as if it had come a very long way, and wiped its boots.
 
-“*I don’t like to intrude,*” it said. “*I’ve been putting it off for nine years. I heard that you had company. I only wondered… is that* shortbread*?*”
+“*I don’t like to intrude,*” it said. “*I’ve been putting it off for nine years. I heard that you had company. I only wondered… is that* shortbread?”
 
 You could have knocked her down with a feather.
 
@@ -56,7 +56,7 @@ Lucy’s hand had shot out, and got him by the belt.
 
 It’d come so fast that the hinge had rattled.
 
-“*No! Good heavens! Is that what they… oh, my dear boy. I never* asked *for that. I wouldn’t wish it on a dog.*” You could hear him trying to get his breath. “*There’ve been some who came. They were very kind. They’d come through that door with a sword, and they would say, ‘I’ve come to relieve you, sir.’ They were so* young*. I told them. I said that I’d got it, thank you, I was quite all right. I told them to go* home*. They wouldn’t. They’d got it into their heads. They’d put their hands to it, next to mine. It would be about an hour.*”
+“*No! Good heavens! Is that what they… oh, my dear boy. I never* asked *for that. I wouldn’t wish it on a dog.*” You could hear him trying to get his breath. “*There’ve been some who came. They were very kind. They’d come through that door with a sword, and they would say, ‘I’ve come to relieve you, sir.’ They were so* young. *I told them. I said that I’d got it, thank you, I was quite all right. I told them to go* home. *They wouldn’t. They’d got it into their heads. They’d put their hands to it, next to mine. It would be about an hour.*”
 
 It had gone so still, in that hut.
 
@@ -66,7 +66,7 @@ It had gone so still, in that hut.
 
 Damian hadn’t moved. He had his eyes shut. She saw it get to him. She saw him start to count.
 
-“*Will you do something for me?*” the Holder said. He had very faint. “*Would you go on leaning on that? I’ve been so glad of it. I’d not have liked to say. But when it’s shut, I can’t see that there’s anywhere for anyone to come* in*. It’s the only time that I’m not afraid.*”
+“*Will you do something for me?*” the Holder said. He had gone very faint. “*Would you go on leaning on that? I’ve been so glad of it. I’d not have liked to say. But when it’s shut, I can’t see that there’s anywhere for anyone to come* in. *It’s the only time that I’m not afraid.*”
 
 Imogen had put her shoulder to it. She had tears dripping off her chin. “You try and *stop* me,” she said.
 
@@ -74,4 +74,4 @@ There’d been a sort of a sigh. It’d begun to hum again. She’d never listen
 
 “*There’s just the one thing,*” said the door. It was ever so shy. “*If it’s not a trouble. There was a lady on the ledge. She’d been asking about my size.*
 
-“*I believe,*” said the thing at the bottom of Hell, “*that I’d be a* large*.*”
+“*I believe,*” said the thing at the bottom of Hell, “*that I’d be a* large.”

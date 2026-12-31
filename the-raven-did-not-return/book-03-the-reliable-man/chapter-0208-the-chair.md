@@ -24,11 +24,11 @@ There was one. It was only that it was *white*. There wasn’t a last thing on i
 
 You had to look out of the corner of your eye. It was sitting there with its knees together. It was slim, and pale, and not very tall. It’d got one pair of wings, and they were folded down like a coat. It was in a linen apron with a great many pockets, and there were cotton gloves, and a small soft brush. It had the most delightful face. You’d have shown it your stamps.
 
-> *Oh no,* wrote the Writ, very small. *That’s one of* ours*. That’s to say, it’s from next door. It used to come to tea.*
+> *Oh no,* wrote the Writ, very small. *That’s one of* ours. *That’s to say, it’s from next door. It used to come to tea.*
 >
-> **THE CURATOR.** *A Power, of the Fifth Sphere.* Hallowed*.*
+> **THE CURATOR.** *A Power, of the Fifth Sphere.* Hallowed.
 
-“*I happened to be passing, in December,*” it said. It’d got a light, dry, bookish sort of voice. It had come out quite flat. She’d heard about that. *It’s that small reasonable one, that comes in under his own.* “*I’m in Conservation. One goes about, you know, looking at damage. It’s so disheartening. They will go in with their needles. It’s all very well to close a thing up, but what have you got left? You’ve only got a* seam*. And then I came over that hill.*” It’d clasped its gloves together. It was looking out through the arch, at the white streets, and the still trees. Its eyes were wet. “*And here was somebody who’d* understood*. There isn’t a chip on it. There’s nothing missing. He’d done the entire collection by himself. I sat down in this chair, and I wept.*”
+“*I happened to be passing, in December,*” it said. It’d got a light, dry, bookish sort of voice. It had come out quite flat. She’d heard about that. *It’s that small reasonable one, that comes in under his own.* “*I’m in Conservation. One goes about, you know, looking at damage. It’s so disheartening. They will go in with their needles. It’s all very well to close a thing up, but what have you got left? You’ve only got a* seam. *And then I came over that hill.*” It’d clasped its gloves together. It was looking out through the arch, at the white streets, and the still trees. Its eyes were wet. “*And here was somebody who’d* understood. *There isn’t a chip on it. There’s nothing missing. He’d done the entire collection by himself. I sat down in this chair, and I wept.*”
 
 “It isn’t a collection,” said Lucy. “It’s people.”
 
@@ -38,11 +38,11 @@ She’d got her back against the doorpost. She was thinking very fast. There was
 
 “You’ve been talking to him,” she said. “At night.”
 
-“*I’ve encouraged him. He gets so tired, poor boy. He has these* moments*. He thinks that he can hear laughing.*” It had started to brush at the arm of the chair, in small quick strokes. “*I tell him that he’s very nearly there. It only wanted the four of you. You were the last gap in the case. He’s got everybody that he ever minded about in the one place. There are no drafts, and there’s an even light. He need never lose another thing.*” It smiled at her. It was so warm. “*We’re all so proud of him. There’s a great deal of interest, upstairs. We’ve been trying to heal it for such a time, and it’s always been* loud*. We’d never thought that you could simply ask it to stop. They’re coming down on Sunday to have a look.*”
+“*I’ve encouraged him. He gets so tired, poor boy. He has these* moments. *He thinks that he can hear laughing.*” It had started to brush at the arm of the chair, in small quick strokes. “*I tell him that he’s very nearly there. It only wanted the four of you. You were the last gap in the case. He’s got everybody that he ever minded about in the one place. There are no drafts, and there’s an even light. He need never lose another thing.*” It smiled at her. It was so warm. “*We’re all so proud of him. There’s a great deal of interest, upstairs. We’ve been trying to heal it for such a time, and it’s always been* loud. *We’d never thought that you could simply ask it to stop. They’re coming down on Sunday to have a look.*”
 
 “Who’s coming?”
 
-“*Everybody,*” said the Curator. “*It’s going to be the model. We’ll do it like this. When it closes, it needn’t* hurt*. It’ll be one long afternoon. They’ll all be in bed. And there’ll be this one good, patient, wonderful boy, holding it all exactly as it is.*”
+“*Everybody,*” said the Curator. “*It’s going to be the model. We’ll do it like this. When it closes, it needn’t* hurt. *It’ll be one long afternoon. They’ll all be in bed. And there’ll be this one good, patient, wonderful boy, holding it all exactly as it is.*”
 
 It was as if she’d put her foot on a stair, and it was ice.
 
@@ -50,11 +50,11 @@ She could see it. She’d seen it on the back of forty thousand cards. *There’
 
 “He’ll break,” said Lucy. “He’s a man. He’s got nine days. Damian’s done the sum.”
 
-“*Oh, yes,*” it said. “*He would. But he’s to be* mounted*, you see.*”
+“*Oh, yes,*” it said. “*He would. But he’s to be* mounted, *you see.*”
 
 It’d put its hand into one of its pockets. It had taken out a pin. It was very long, and very fine. It was silver. It’d got a tiny label on it, on a loop of thread.
 
-“*It goes in just here,*” said the Curator tenderly. It had touched the front of its own apron, a bit to the left. “*He won’t have to hold on to it any more. It’ll hold* him*.*”
+“*It goes in just here,*” said the Curator tenderly. It had touched the front of its own apron, a bit to the left. “*He won’t have to hold on to it any more. It’ll hold* him.”
 
 She screamed.
 

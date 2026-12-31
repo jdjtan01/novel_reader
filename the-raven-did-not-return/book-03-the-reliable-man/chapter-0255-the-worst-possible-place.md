@@ -38,7 +38,7 @@ He couldn’t sign. He had one hand in the sky, and the other had Callum in it. 
 
 *Mend it,* said Callum with his eyebrows. He’d jerked his chin at the gap. He gave him a fierce, white, encouraging nod. It was very plain. *Go on. You’re here. I’ve got it. You do the thing.*
 
-He tried. God, how he tried. He sent it down through the arm to that wet cold flapping edge. *How did it break?* he asked it. And there was the field, and that thing on the far side of it, with its ears pricked. *Can we?* it said. *Is it* true*?*
+He tried. God, how he tried. He sent it down through the arm to that wet cold flapping edge. *How did it break?* he asked it. And there was the field, and that thing on the far side of it, with its ears pricked. *Can we?* it said. *Is it* true?
 
 A little gray thread came out. It curled up, and dropped off.
 

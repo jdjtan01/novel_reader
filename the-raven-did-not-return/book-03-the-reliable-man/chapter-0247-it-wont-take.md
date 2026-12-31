@@ -44,7 +44,7 @@ He was on his knees, on the other side. He was looking straight at him. He was s
 
 *It’s the price,* thought Damian. He’d gone cold, right down to the soles of his feet. *It’s how it broke, and it’s got to be true. I made that rule. I told a man who had lost everything that there was nothing on it. I took the price, and I gave him a dud coin.*
 
-*I’ve not mended anything since. I haven’t mended a* cup*. I never noticed. I thought it was the war.*
+*I’ve not mended anything since. I haven’t mended a* cup. *I never noticed. I thought it was the war.*
 
 “I can’t do it,” he said.
 

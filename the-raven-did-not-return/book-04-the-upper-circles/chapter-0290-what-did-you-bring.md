@@ -46,7 +46,7 @@ She meant it. It was the worst of it. She was so sincere. She’d turned her hea
 
 It’d already started. It was being *packed*.
 
-He was so frightened that he’d gone cold. It’s a thing that it did to him. It made everything very sharp and slow. He could see each separate drop of rain. *You can’t say no. If you’ve heard it, you’re invited. If you’re invited, then you’ve brought something. It’s got to be a thing that you’d miss.* He was going around the outside of it. He was feeling for the edge. *There’s always a rule. There’s always something that they haven’t thought about, it’s a* wedding*, how do people do weddings? You get a card. It’s on the mantelpiece. It says…*
+He was so frightened that he’d gone cold. It’s a thing that it did to him. It made everything very sharp and slow. He could see each separate drop of rain. *You can’t say no. If you’ve heard it, you’re invited. If you’re invited, then you’ve brought something. It’s got to be a thing that you’d miss.* He was going around the outside of it. He was feeling for the edge. *There’s always a rule. There’s always something that they haven’t thought about, it’s a* wedding, *how do people do weddings? You get a card. It’s on the mantelpiece. It says…*
 
 “I’m so sorry,” said Damian. He’d stepped out from the wall. “Could I just check? I’ve mislaid the invitation. How was it made out?”
 
@@ -134,7 +134,7 @@ There wasn’t any sound.
 
 They were looking at him. There was rain dripping off the end of Kenji’s nose.
 
-“He had a lisp,” said Lucy. She’d started to cry. She’d put her arms around his neck, and held on. “You told me. You did it for me on the boat. You said, ‘*He couldn’t say his* esses*.*’”
+“He had a lisp,” said Lucy. She’d started to cry. She’d put her arms around his neck, and held on. “You told me. You did it for me on the boat. You said, ‘*He couldn’t say his* esses.’”
 
 “Did I?” said Damian politely. “That’s sweet.”
 

@@ -34,7 +34,7 @@ She’d come apart.
 
 It was *beautiful*. It was a year ago that he had hung there on that wall with his teeth gritted, and held up forty cuts. It’d taken all that he’d had. That was four hundred. It’d been done in the time that you’d take to sneeze. She’d gone up like a flock of starlings. There was water coming down for miles. There was a green moon, and there was nothing whatever in front of it.
 
-“*He’s DONE it!*” shrieked Evie. “*He did it by* himself*! He did it in about* four seconds*!*”
+“*He’s DONE it!*” shrieked Evie. “*He did it by* himself! *He did it in about* four seconds!”
 
 They were cheering, up in the rafters. There was somebody who had begun to ring a bell. Kenji let out his breath. He was laughing. He’d thought, *Oh, I wish the old man had seen that.*
 
@@ -50,11 +50,11 @@ It fell upward.
 
 ---
 
-“***You’re so* strong***,***” said Low Tide admiringly.
+“***You’re so* strong,**” said Low Tide admiringly.
 
 She was standing there just as she’d been. She was a little bigger.
 
-“***You were such a thin little thing. I thought so, at the time. I said, ‘He’ll never keep* that *up.’***” She’d bent down. She had a face, almost, inside the shawl. It was only two hollows. “***You can’t cut me, my lamb. There isn’t anything* to *me. You saw to that. I haven’t got a* bottom***.***”
+“***You were such a thin little thing. I thought so, at the time. I said, ‘He’ll never keep* that *up.’***” She’d bent down. She had a face, almost, inside the shawl. It was only two hollows. “***You can’t cut me, my lamb. There isn’t anything* to *me. You saw to that. I haven’t got a* bottom.**”
 
 He’d gone again. It was five seconds. She’d come down in ribbons, and she got up out of the ground like smoke. He’d frozen her. He’d set her in a block as big as a cathedral, and drawn the whole of the winter through it, and she had melted off the end of it, sighing. He hit her with everything. He hit her with a *sun*. Kenji had to put his arm across his eyes.
 
@@ -66,7 +66,7 @@ He’d left off *blinking*.
 
 *He isn’t tired,* thought Kenji. It’d dropped through him like a stone. *That’s the trouble. It isn’t hard. He’s all by himself, out there, and he could go on doing that until the stars go out. And she knows it.*
 
-“***That’s it,***” Low Tide was crooning. She had her arms spread. “***That’s right. Don’t you stop. Pour it all in. You’ve got such a lot of* room***. ***It’s quiet, isn’t it, when you’re* good *at it?***”
+“***That’s it,***” Low Tide was crooning. She had her arms spread. “***That’s right. Don’t you stop. Pour it all in. You’ve got such a lot of* room. *It’s quiet, isn’t it, when you’re* good *at it?***”
 
 There was frost on the mud. It was coming out from around his boots.
 

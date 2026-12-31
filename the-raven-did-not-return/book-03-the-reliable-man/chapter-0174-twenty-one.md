@@ -80,7 +80,7 @@ He was back. He’d leaned over and pinched a strawberry off the cake. He’d go
 
 Nobody said anything for a bit. The oak tree had lost most of its leaves on the one side.
 
-Damian held the coconut up to his ear. It was a long way off. It was very faint, and it was out of tune. There were an awful lot of them. There were pirates. There was a dog. There was somebody coming in much too early on the turn. “*—to YOU! Happy BIRTHDAY, dear* OSLO*—*”
+Damian held the coconut up to his ear. It was a long way off. It was very faint, and it was out of tune. There were an awful lot of them. There were pirates. There was a dog. There was somebody coming in much too early on the turn. “*—to YOU! Happy BIRTHDAY, dear* OSLO—”
 
 He sat down on the grass. He’d got frosting on his thumb.
 

@@ -16,7 +16,7 @@ He felt it in his teeth. There was no thread. It’d simply taken hold of the tw
 
 *Thud,* went the ground. It was quick, and thin, and frightened.
 
-“*It’s closing!*” That was Seraphine. “*It’s nine feet a* second*! We’ve got until about six o’clock!*”
+“*It’s closing!*” That was Seraphine. “*It’s nine feet a* second! *We’ve got until about six o’clock!*”
 
 They’d thrown everything at it. Rafael was on his knees. Ingrid had hooked a wrist, and been lifted off her feet with half of Tromsø. Damian had been up there three times. It was Empyrean. He’d hang up a cut, and there’d be forty people take it, and they’d *hold*, and the thing would brush it off like a crumb. He’d fallen off the last time from about a thousand feet. Cassius had caught him.
 

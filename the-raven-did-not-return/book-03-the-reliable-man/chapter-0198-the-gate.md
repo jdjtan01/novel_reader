@@ -34,7 +34,7 @@ And he’d felt it take. There was something that ran out of the middle of his c
 
 > **CALLUM MERCER,** it had said. He’d only read it the once. **Path:** *Gift.* **ABILITY:** ***Headcount.*** *As long as you’re awake, and you’re holding on, then nobody that you have counted can be lost.*
 >
-> *Dear boy, have you thought about what that would* cost*?*
+> *Dear boy, have you thought about what that would* cost?
 
 He’d wiped it off. He was busy. He’d turned over the guest list, to the clean side. He’d got a pen in his top pocket. He started at the top.
 
@@ -50,7 +50,7 @@ He’d gone and stood by the ladder store for quite a while.
 
 And there had been that girl today, with the silver hair. She’d asked him what was on the first page. No one ever had. She’d been *crying*. He couldn’t think what he’d done.
 
-*It’s only that you’re tired,* said something. It wasn’t him. It was that small, flat, reasonable voice that came in under his own. It’d been there since the winter. It was the bell, he thought, or it was the book. *It doesn’t matter. You’ve got them all in. There’s just the four outside. They’ll be along. Then it will be* finished*. Nobody will ever have to go anywhere again.*
+*It’s only that you’re tired,* said something. It wasn’t him. It was that small, flat, reasonable voice that came in under his own. It’d been there since the winter. It was the bell, he thought, or it was the book. *It doesn’t matter. You’ve got them all in. There’s just the four outside. They’ll be along. Then it will be* finished. *Nobody will ever have to go anywhere again.*
 
 *Yes,* he said to it.
 

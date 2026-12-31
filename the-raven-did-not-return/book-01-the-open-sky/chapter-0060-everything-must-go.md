@@ -78,7 +78,7 @@ He was enormously fat. He wore a white suit. He’d got a ring on each of his fi
 
 > **BARTER.** *Hoarder of the Fourth.* **Rank:** Crowned (the Fourth). **Veins:** three.
 
-*Fourth,* thought Damian. *It goes* up*, then. How far does it go?*
+*Fourth,* thought Damian. *It goes* up, *then. How far does it go?*
 
 “Welcome, welcome, *welcome!*” cried Barter. “Such a pleasure. Such a *distinguished* party. Will you be paying as one, or separately?”
 

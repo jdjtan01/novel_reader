@@ -88,6 +88,6 @@ They came apart about as slowly as anything ever has. There was a yard of the sk
 
 It’d gone up. They’d all gone with it, white upon white, very quietly, like snow falling the wrong way. The last that he saw of it, there was somebody small and gray walking next to it, with a chart. It had got it by the elbow.
 
-He sat down on the washing line. His legs wouldn’t do anything. He had a grin all over his face. *One,* he thought. *That’s* one*. I did it with* scissors.
+He sat down on the washing line. His legs wouldn’t do anything. He had a grin all over his face. *One,* he thought. *That’s* one. *I did it with* scissors.
 
 And there was a noise from the north. It was a dry, slow, dragging noise, like somebody hauling a very heavy trunk up a very long flight of stairs, all by himself.

@@ -26,7 +26,7 @@ It’d thrown him a bit. “Do you?”
 
 “I want to see Mum.”
 
-*So you’ve come to say it’s not my fault, and then I’ll go, “Oh, thank you,” and you get your boat. You’re just doing me. You’ve got me on a list.* The gray eyes were very steady, and there wasn’t any light in them at all. *You do everybody. You go, “How did it break?” and you’ve got your head on one side, and they cry. I’ve* watched *you. You did a demon. You did an* accountant*. I’ve been here for eleven years. You never even looked.*
+*So you’ve come to say it’s not my fault, and then I’ll go, “Oh, thank you,” and you get your boat. You’re just doing me. You’ve got me on a list.* The gray eyes were very steady, and there wasn’t any light in them at all. *You do everybody. You go, “How did it break?” and you’ve got your head on one side, and they cry. I’ve* watched *you. You did a demon. You did an* accountant. *I’ve been here for eleven years. You never even looked.*
 
 Damian had opened his mouth.
 
@@ -34,7 +34,7 @@ He had nothing in it. It was the strangest thing. He’d reached for whatever it
 
 “I didn’t know that you were here,” he said.
 
-*I was* knocking*,* said the boy.
+*I was* knocking, said the boy.
 
 And he’d turned over, on his side, with his face to the dark.
 

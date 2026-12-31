@@ -42,7 +42,7 @@ It was his name. That’s all it was. She’d not said it, she hadn’t got the 
 
 He’d put his hand up over his mouth.
 
-“*It’s your mum,*” the box was saying. It had a dreadful wobble. “*I don’t know if you can… is this the right button? They’ve told me you’ve got* ears*, on a string. I’m so sorry, I don’t know how you like to… I’ve never been so frightened in my life. I went to see a wolf once, and I wasn’t as frightened as* this.”
+“*It’s your mum,*” the box was saying. It had a dreadful wobble. “*I don’t know if you can… is this the right button? They’ve told me you’ve got* ears, *on a string. I’m so sorry, I don’t know how you like to… I’ve never been so frightened in my life. I went to see a wolf once, and I wasn’t as frightened as* this.”
 
 He’d looked at the list. It was no use at all. It had a big wet splotch on number four.
 
@@ -60,7 +60,7 @@ It was so quiet. The coals had shifted.
 
 There was a noise. He’d got to hold the box away.
 
-“*Oh, my clever boy,*” said his mother. She was laughing. She was crying like a tap. “*Oh, you poor little lad. Isn’t it* loud*?*”
+“*Oh, my clever boy,*” said his mother. She was laughing. She was crying like a tap. “*Oh, you poor little lad. Isn’t it* loud?”
 
 He couldn’t say anything at all.
 

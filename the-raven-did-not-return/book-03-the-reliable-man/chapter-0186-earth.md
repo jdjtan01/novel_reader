@@ -48,7 +48,7 @@ It lasted for about eleven minutes.
 
 They’d seen it from three counties. They thought that it was the end of the world. It wasn’t one bolt, or a dozen. It was a *river*. It came down out of the black in one long, roaring, blue-white rope, as thick as a tower, and there was somebody standing at the bottom. It was going through him. He had his head back. You could see straight through him, like a lamp. All around the hill the ground was singing. It’d go in, and it would come up somewhere else. There was a dead orchard, half a mile off, that had been burned at Christmas. It’d come out in leaf.
 
-He couldn’t have held it. If he’d tried to hold it for so much as a second, then there’d have been a hole there, and a pair of boots. *I’m not doing anything,* he kept on thinking. He was laughing. The tears were boiling off his cheeks. *I’m not doing anything at all. I’m just* some bloke*.*
+He couldn’t have held it. If he’d tried to hold it for so much as a second, then there’d have been a hole there, and a pair of boots. *I’m not doing anything,* he kept on thinking. He was laughing. The tears were boiling off his cheeks. *I’m not doing anything at all. I’m just* some bloke.
 
 There was one bad moment. It was near the end. It was the biggest one. It’d been saving itself up. It had come down crooked, because the man on the horse had panicked, and hauled on it. It was going for the van.
 

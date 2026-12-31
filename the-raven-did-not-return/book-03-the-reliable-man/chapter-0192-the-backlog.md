@@ -6,7 +6,7 @@ It had been a queue. You could still see it. It’d got elbows. It was made out 
 
 ***WHEN IS IT OUR TURN?*** it said.
 
-> **THE BACKLOG,** scrawled the Writ. *We’ve never seen one before. It hasn’t got a Rank. It’s only* pressure*. It’s what you get if you stop up the end of things.*
+> **THE BACKLOG,** scrawled the Writ. *We’ve never seen one before. It hasn’t got a Rank. It’s only* pressure. *It’s what you get if you stop up the end of things.*
 >
 > *It isn’t evil. It’s just* late.
 

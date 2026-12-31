@@ -104,7 +104,7 @@ There wasn’t a ripple.
 
 “*Oh,*” said the kind one.
 
-It’d started at the bench. It’d gone out through the door, and along the galleries. There was somebody on the bridge who’d got to the end of his slice of bread. He was looking at it, all buttered, right up to the crust. He’d begun to weep. There was a yell from the lawn. It was an old lady, with a jigsaw. “*It’s a GULL!*” she was shrieking. “*It’s a SEAGULL! It was a bit of a* WING*!*”
+It’d started at the bench. It’d gone out through the door, and along the galleries. There was somebody on the bridge who’d got to the end of his slice of bread. He was looking at it, all buttered, right up to the crust. He’d begun to weep. There was a yell from the lawn. It was an old lady, with a jigsaw. “*It’s a GULL!*” she was shrieking. “*It’s a SEAGULL! It was a bit of a* WING!”
 
 It only lasted for a minute. It was just as long as it took for the water to lie flat. But in that one minute there wasn’t a soul in Limbo who didn’t get to the end of something.
 

@@ -58,7 +58,7 @@ They’d all said goodbye to her. Evie had done her a bow. Seraphine shook her p
 
 “I know. I’ve told them about it.”
 
-“***I was the hungriest thing in the world,***” said the dog. “***I sat outside of your door for a week. I know what it smells like when there’s nothing in a place.***” She was looking up at him with those enormous pale eyes. “***You let me in. I asked if I could come in, and everybody else had said no. If there’s something in there that wants feeding, then you’ve to* say*. You’re not to sit on the hill and look at the lights.***”
+“***I was the hungriest thing in the world,***” said the dog. “***I sat outside of your door for a week. I know what it smells like when there’s nothing in a place.***” She was looking up at him with those enormous pale eyes. “***You let me in. I asked if I could come in, and everybody else had said no. If there’s something in there that wants feeding, then you’ve to* say. *You’re not to sit on the hill and look at the lights.***”
 
 He’d put his forehead down on the top of her head.
 

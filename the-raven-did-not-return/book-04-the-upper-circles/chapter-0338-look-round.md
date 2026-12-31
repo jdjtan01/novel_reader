@@ -28,11 +28,11 @@ He’d stuck the swords in the mud, on either side. He’d crossed his legs. He 
 
 There was nothing. She’d stopped, to look at him. The two hollows had come down quite close.
 
-“***What are you* doing***, my lamb?***” said Low Tide.
+“***What are you* doing, my lamb?**” said Low Tide.
 
 “I’m waiting for somebody.”
 
-“***There’s nobody* coming***.***” It was almost kind. “***There never is.***”
+“***There’s nobody* coming.**” It was almost kind. “***There never is.***”
 
 His teeth had started to go. He was wet through. He was scared, he was so scared, there was a light in a window, and he’d his back to it, and he wasn’t *doing* anything. All of him was yelling. *Get UP! You can stop her! You’re the only one who’s fast enough!* It was that boy, with his rockets on. He’d got hold of a handful of his ribs. *I know,* Damian told him. *I know. It’s horrible. Hang on to me. He said that he’s never late.*
 

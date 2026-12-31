@@ -10,7 +10,7 @@ Seraphine had the wireless in pieces by nine o’clock. She’d run a wire up on
 
 It was so good to hear him. He’d sat on the floor, with his back to the bunk and the box on his knee. They’d all crowded around. They got all of the news. There was toast. There’d been a door. Rafael had proposed to a widow, and been turned down, and proposed to her mother. There were some boots. Nobody said anything about those for a second or two.
 
-“*There’s somebody here who wants a word,*” said Callum. He’d dropped his voice. He sounded pleased. “*He’s been practicing. He did it for me, and I had to go outside. It’s not the phone. It’s* him*. He’s been listening to the messages, with his ear in. He says that he never knew how the mouth went. He’s been doing it in the mirror. Hang on.*”
+“*There’s somebody here who wants a word,*” said Callum. He’d dropped his voice. He sounded pleased. “*He’s been practicing. He did it for me, and I had to go outside. It’s not the phone. It’s* him. *He’s been listening to the messages, with his ear in. He says that he never knew how the mouth went. He’s been doing it in the mirror. Hang on.*”
 
 There was some breathing.
 

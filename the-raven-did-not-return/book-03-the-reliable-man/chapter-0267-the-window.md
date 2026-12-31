@@ -20,7 +20,7 @@ They were moving. It was like what you’d get on a wall, when there’s a hole 
 
 There was a second thing in that patch, now. It was a curve. It had slid in from the side.
 
-*It’s looking through him,* thought Luciel. *He isn’t dead. He isn’t* there*. He’s a* window*.*
+*It’s looking through him,* thought Luciel. *He isn’t dead. He isn’t* there. *He’s a* window.
 
 She got her teeth into her own wrist.
 
@@ -62,9 +62,9 @@ It hadn’t changed.
 
 It hadn’t so much as flickered. There was the whole world with that eye on it, and there was her own silly, wet, freckled face.
 
-*That isn’t tonight,* thought Luciel. She’d gone quite cold and clear. *I’ve got a* line *there, by my mouth. I’m older than that. If he’s going to see that, then he isn’t going to see this. If he gets out of here, then something* happens*. There’s something that comes next.*
+*That isn’t tonight,* thought Luciel. She’d gone quite cold and clear. *I’ve got a* line *there, by my mouth. I’m older than that. If he’s going to see that, then he isn’t going to see this. If he gets out of here, then something* happens. *There’s something that comes next.*
 
-*I don’t know what it is. But it comes* now*.*
+*I don’t know what it is. But it comes* now.
 
 It was so stupid. She’d have kissed it.
 

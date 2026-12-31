@@ -28,7 +28,7 @@ She had told the girl. She had sat her down on a coil of rope. *Don’t you ever
 
 It’d cracked like a whip. You would have heard it in Libya.
 
-“***THAT IS NOT WHERE YOU* LIVE*!***”
+“***THAT IS NOT WHERE YOU* LIVE!**”
 
 ---
 
@@ -50,7 +50,7 @@ The girl had seen it, too. She was quick. She’d thrown back her head. “*ALL 
 
 There was a big lad on the bow. “*IT’S ANYWHERE THERE’S A COOKER!*” he bellowed.
 
-“*Nineteen Harbor Row!*” “*Kyoto! There’s a persimmon tree!*” “*It’s a* workshop*, it’s got a* skylight*!*” “*Bari! Bari! There’s a blue door!*” It had been a barge full of singers. “*Napoli!*” they’d wailed. “*Malmö!*” “*The third house after the bridge!*” It was going up, and up. It was from the Vikings, and it was from the ferries. They had their arms over their heads. They were crying, and they were pointing. “*THERE! It’s over THERE!*” They were pointing in nine hundred thousand different directions.
+“*Nineteen Harbor Row!*” “*Kyoto! There’s a persimmon tree!*” “*It’s a* workshop, *it’s got a* skylight!” “*Bari! Bari! There’s a blue door!*” It had been a barge full of singers. “*Napoli!*” they’d wailed. “*Malmö!*” “*The third house after the bridge!*” It was going up, and up. It was from the Vikings, and it was from the ferries. They had their arms over their heads. They were crying, and they were pointing. “*THERE! It’s over THERE!*” They were pointing in nine hundred thousand different directions.
 
 They none of them pointed the same way. There wasn’t a single one that was north.
 

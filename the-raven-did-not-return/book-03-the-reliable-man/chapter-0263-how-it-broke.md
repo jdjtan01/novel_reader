@@ -22,7 +22,7 @@ There was the white face. It was looking down at him, with the lamp behind it, a
 
 “You *came*,” said Toby.
 
-It’d gone through that whole army like a breath. He heard it. “*It’s him.*” “*It’s* HIM*.*” There were people getting up off their knees. There was a sort of a scream. That was Marcus.
+It’d gone through that whole army like a breath. He heard it. “*It’s him.*” “*It’s* HIM.” There were people getting up off their knees. There was a sort of a scream. That was Marcus.
 
 The Mender had got his telephone. He was holding it. He’d lifted it halfway up to that painted mouth.
 

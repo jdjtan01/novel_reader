@@ -48,11 +48,11 @@ She was on her feet. She’d no idea when she’d got up. She was standing on th
 
 It’d fetched stones down. It had gone up through the green dark like a thrown spear.
 
-“***I HELD IT! I HELD IT FOR THEE! I LOVED THEE, AND THOU NEVER ASKED ME IF I WAS TIRED! I HAD TO BE TOLD IT BY A GIRL IN A TIN HAT! WE WERE THY* CHOIR*! THOU KNEWEST MY* NAME*! WHAT SORT OF A— WHAT SORT OF A* FATHER—***”
+“***I HELD IT! I HELD IT FOR THEE! I LOVED THEE, AND THOU NEVER ASKED ME IF I WAS TIRED! I HAD TO BE TOLD IT BY A GIRL IN A TIN HAT! WE WERE THY* CHOIR! *THOU KNEWEST MY* NAME! *WHAT SORT OF A— WHAT SORT OF A* FATHER—**”
 
 It’d cracked. She had no more breath.
 
-“***I DON’T FORGIVE THEE!***” she howled. “***DOST THOU HEAR? I’LL NOT! NOT TILL THOU SAYST IT TO MY* FACE!***”
+“***I DON’T FORGIVE THEE!***” she howled. “***DOST THOU HEAR? I’LL NOT! NOT TILL THOU SAYST IT TO MY* FACE!**”
 
 It went rolling away, along the roof of Hell, and it was a long time dying down.
 

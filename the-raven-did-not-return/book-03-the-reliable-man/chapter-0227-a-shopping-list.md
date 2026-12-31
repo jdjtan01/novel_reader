@@ -66,4 +66,4 @@ Callum was behind him. He was sitting on the top step, with his arms around his 
 
 There was one more. It’d got the smallest voice of all. It was a clerk. She’d got a cold.
 
-“*This is the Landing,*” she said. “*It’s Miss Finch. We can’t come, I’m afraid. We’ve got to do the ten o’clock.*” There was a pause. “*But I read it out to her just now, what you said. I said, ‘He’s asked for* help*.’ And I had my hand on the wall, and it gave the most extraordinary* thump*.*”
+“*This is the Landing,*” she said. “*It’s Miss Finch. We can’t come, I’m afraid. We’ve got to do the ten o’clock.*” There was a pause. “*But I read it out to her just now, what you said. I said, ‘He’s asked for* help.’ *And I had my hand on the wall, and it gave the most extraordinary* thump.”

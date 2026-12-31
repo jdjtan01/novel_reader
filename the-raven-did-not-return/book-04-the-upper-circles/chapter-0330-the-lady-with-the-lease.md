@@ -8,7 +8,7 @@ It wasn’t cold. It was like getting into a bath that somebody else has been cr
 
 There was a light. It’d come around the end of the stair, without any noise. It was a long flat barge, all lanterns. There was a woman standing up in it, with a pole. She’d have been about sixty. She had one white streak in a lot of iron-colored hair, a man’s waistcoat, and bare brown arms. There was a pipe in the corner of her mouth. She had a crown. It was hung on a nail, on the back of the tiller, with a dishcloth over it.
 
-> ***TAMSIN ORREL,*** said his arm. It was up out of the water. It was dripping. ***QUEEN OF THE STYX. GIFT.*** *She is* Epochal, *Mr. Ravencrest. There have only been* eight *of those. She walked in here to collect a debt. We don’t know what she did. She was given the* river*.*
+> ***TAMSIN ORREL,*** said his arm. It was up out of the water. It was dripping. ***QUEEN OF THE STYX. GIFT.*** *She is* Epochal, *Mr. Ravencrest. There have only been* eight *of those. She walked in here to collect a debt. We don’t know what she did. She was given the* river.
 >
 > *Take your hat off.*
 
@@ -34,7 +34,7 @@ He’d sat there on the wet stone, and his whole face was running.
 
 She’d got to stop, and clear her throat.
 
-“She *dropped* it,” said the Queen of the Styx. “It went everywhere. She was just standing there, with her hands up like that, as if she’d got hold of something. And then I never heard anybody make such a noise in my life. She was laughing. She’d got down on her hands and knees. She was yelling it out, all over the river, there wasn’t a soul in the Fifth that didn’t hear her. ‘*THEY’RE CROSS WITH ME!*’ she was yelling. ‘*OH, TAM! THEY’RE BOTH OF THEM SO* CROSS*!*’”
+“She *dropped* it,” said the Queen of the Styx. “It went everywhere. She was just standing there, with her hands up like that, as if she’d got hold of something. And then I never heard anybody make such a noise in my life. She was laughing. She’d got down on her hands and knees. She was yelling it out, all over the river, there wasn’t a soul in the Fifth that didn’t hear her. ‘*THEY’RE CROSS WITH ME!*’ she was yelling. ‘*OH, TAM! THEY’RE BOTH OF THEM SO* CROSS!’”
 
 Lucy’d got hold of him around the neck. They were none of them any use. Toby had gone and put his head against the wall.
 

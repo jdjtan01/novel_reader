@@ -80,7 +80,7 @@ And that thin gray angel had shut its eyes, and it had opened its mouth, and put
 
 You never heard anything like it. It went up like a lark. It wasn’t the hymn. It wasn’t a lullaby. They were only each of them the half of it. It was what it had been, before it was cut.
 
-They were stopping. It was all across that sky. There’d be one with a needle, and it would falter. It’d be looking about, as if somebody had called it by a name that it used to have. “*I know this,*” it would say. “*I was on the end. I was next to a… there was a little fat one. He used to do the* bells*.*” They were looking *down*. They’d never done it before. You could see it going over them like wind over a field. They were looking at all of those black, upturned, singing faces.
+They were stopping. It was all across that sky. There’d be one with a needle, and it would falter. It’d be looking about, as if somebody had called it by a name that it used to have. “*I know this,*” it would say. “*I was on the end. I was next to a… there was a little fat one. He used to do the* bells.” They were looking *down*. They’d never done it before. You could see it going over them like wind over a field. They were looking at all of those black, upturned, singing faces.
 
 “*Is that OLWEN?*” somebody was shrieking from the top of a Binder. “*OLWEN! It’s ME! Budge UP!*”
 

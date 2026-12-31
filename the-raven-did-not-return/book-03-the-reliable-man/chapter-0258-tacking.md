@@ -12,7 +12,7 @@ He could *hear*.
 
 It was all around him. It’d come bounding across the field, and it had knocked him over and licked his face. The tower was telling him about 1959. The rope was. There was a nail in the trapdoor that had been put in crooked by a man called Stan, who’d just heard that he was a father. *Hello,* he thought. He was laughing, with his nose running. *Hello, hello. Oh, I missed you. How did you break?*
 
-*You great lemon,* said his arm. It was all lit up. *I’ve been standing here for* weeks*.*
+*You great lemon,* said his arm. It was all lit up. *I’ve been standing here for* weeks.
 
 And there was the edge. It was in his hand, wet, and cold, and in the most awful pain. It’d been listened to by nobody at all. He shut his eyes, and he asked it.
 
@@ -26,7 +26,7 @@ He’d never be able to say what it was. It was too big. He only got the one cor
 
 There was a pale face, in the square, among all of the others. He had a cotton reel. He cupped his hands around his mouth.
 
-“*IT DOESN’T HAVE TO BE* GOOD*!*” bawled Reiji Kurogane. “*IT’S ONLY SO THAT IT STAYS ON TILL YOU’VE HAD A CUDDLE!*”
+“*IT DOESN’T HAVE TO BE* GOOD!” bawled Reiji Kurogane. “*IT’S ONLY SO THAT IT STAYS ON TILL YOU’VE HAD A CUDDLE!*”
 
 ---
 

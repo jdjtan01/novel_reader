@@ -22,7 +22,7 @@ Then it got there.
 
 It came up from his feet. He’d only had it once before, on a wall, when he’d been told he was allowed to stop. He’d thought that was as angry as you could be. This one was white. It hadn’t got any noise in it at all. His whole hand had clenched, and it was clenched around Damian’s wrist.
 
-*You had it. You had it, you* knew*, you sat there with it in your* hand. *I asked you. I’d never asked anyone. I got the worst thing that I’ve got out of my shirt, and I put it on the counter. I thought about what he’d be saying for six* years. *I thought he was screaming for me. I’ve heard him screaming, every night, and you KNEW that he wasn’t, and you LET me—*
+*You had it. You had it, you* knew, *you sat there with it in your* hand. *I asked you. I’d never asked anyone. I got the worst thing that I’ve got out of my shirt, and I put it on the counter. I thought about what he’d be saying for six* years. *I thought he was screaming for me. I’ve heard him screaming, every night, and you KNEW that he wasn’t, and you LET me—*
 
 He felt Damian feel it. He felt his heart miss. He had his eyes shut, he could feel the wet on them. His grip had gone slack. It’d just sort of opened. He wasn’t letting go. It was only that he’d stopped expecting to be held.
 

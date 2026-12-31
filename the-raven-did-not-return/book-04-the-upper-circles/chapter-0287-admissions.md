@@ -4,7 +4,7 @@
 
 He had been sitting on the bench for four months, and somebody had come to say that they were ready for him.
 
-It was a very young angel. It’d be about as high as his elbow. It was carrying a clipboard that was much too big, and it had dropped it twice. “*Vale, A.?*” it said. “*I’m ever so sorry for the wait. We’ve been rushed off our feet. There was a* hearing*.*”
+It was a very young angel. It’d be about as high as his elbow. It was carrying a clipboard that was much too big, and it had dropped it twice. “*Vale, A.?*” it said. “*I’m ever so sorry for the wait. We’ve been rushed off our feet. There was a* hearing.”
 
 “That’s quite all right,” said Adrian. He’d smiled. He was good at it. He’d done nothing else since June.
 
