@@ -86,4 +86,4 @@ Every bulb on the switchboard had come on. They were all going at once. It was l
 >
 > *Chairs: 211,406.*  
 > *Beanbags: 1.*  
-> *Mr. M. Vale has asked if he might be put down to* stack.
+> *Mr. M. Vale has asked if he might be put down to stack.*
