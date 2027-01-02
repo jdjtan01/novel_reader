@@ -26,7 +26,7 @@ It was only a little thing. She had put it on the flagstone, in front of him. Sh
 
 Damian was looking at it.
 
-“That’s mine,” he said. “I don’t remember it. I know how much I got for it, though. It was two people.” He put out the gray hand. He didn’t pick it up. He had his head on one side. “It’s been looked after,” he said. “Somebody’s been *winding* it.”
+“That’s not mine,” he said. “I had one like it. I got two people for it, once. I don’t remember what it *was*.” He put out the gray hand. He didn’t pick it up. He had his head on one side. “It’s been looked after,” he said. “Somebody’s been *winding* it.”
 
 “D’you want us to go out?” said Lucy.
 
@@ -76,7 +76,7 @@ Callum wasn’t looking at them. He had got his eyes on his mate.
 
 Damian hadn’t moved. He was on his knees. He had that thing in both of his hands, and he’d got it held up against his ear. His eyes were shut. He had tears going down the sides of his nose, and they were dripping off his chin. He’d gone so *still*.
 
-He’d never heard it. That was what it was. He had sold it. He’d had the words, and he’d had it all in silence, like a telly with the sound off. He must have thought that he was never going to hear it again in his life.
+He had lost it twice. That was what it was. He’d sold it, and he’d gone about for weeks with it all in silence, like a telly with the sound off. And he’d got it back, he’d been given it, as a present. He had promised that he would look after it. And somebody had come in the night, and he’d never even known that it was gone.
 
 “He wants a drink of *water*,” said Damian.
 

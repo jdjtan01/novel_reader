@@ -62,17 +62,17 @@ There was a silence.
 
 It was Lucy who’d put up her head. She was staring at the lamp.
 
-“All of the living,” she said slowly, “and all of the dead. That’s what *she* said. She’s got a list as well. She’d got everybody. She had it *twice*.” She had hold of Damian’s sleeve. “You gave her something. You told me. It was for Colin and Dev. It was at Meridian, you couldn’t pay, and she asked you for something that you’d miss. You gave it to her. It’s not *yours* any more. It’s not been anywhere that it could be *tidied*.”
+“All of the living,” she said slowly, “and all of the dead. That’s what *she* said. She’s got a list as well. She’d got everybody. She had it *twice*.” She had hold of Damian’s sleeve. “You gave her something. You told me. It was for Colin and Dev. It was at Meridian, you couldn’t pay, and she asked you for something that you’d miss. You got it back, in the autumn. It’ll have gone, it was yours, it’ll have been tidied up with all of the rest. But she’d *had* it. She had it on her shelf for a month. And you know what she’s like about things that she doesn’t understand.”
 
 “What was it?” said Damian. “I don’t remember. I only know that it was sad.”
 
 “I don’t know either. It’s gone *funny*. But I was there when you told me. I wrote it in my diary. I put…” She had got it out. She was scrabbling through the pages. She held it up to the light.
 
-> *He gave her the sound of    ‘s voice.*
+> *He gave her the sound of    ’s voice. I think that she’s kept a copy.*
 
 Nobody breathed.
 
-“She’s *got* it,” said Lucy. “It’s on a *shelf*. It’s in the one place in the whole of everywhere that the thing can’t *go*.”
+“That one isn’t *yours*,” said Lucy. “It never was. It’s hers. So it isn’t a thing that anybody’s *lost*. It’s in the one place in the whole of everywhere that nobody would have thought of tidying.”
 
 There was a cough. It was from the stairs. It was Sabine. She’d come down in her dressing gown. She was standing extremely straight. She had a teacup in her hand, and there was a daisy in it.
 

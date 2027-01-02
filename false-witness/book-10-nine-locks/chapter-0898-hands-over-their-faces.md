@@ -22,7 +22,7 @@ It didn’t move. It might have shivered.
 
 They’d had to go round to the other side, and climb up on the sledge, and then Kit had got on Gideon’s good shoulder. He was level with a wrist. It had a manacle on, and that’d be as big as a cartwheel. There was an inscription in the rust.
 
-“*I don’t know his name*,” said the giant. “*It was a feller with a paper. It’s gone by since before there was boats. He come along the edge. He says, ‘There’ll be a noise. You’re not to take any notice. It isn’t any of your business.’ And then it started.*” There was something wet coming out between its fingers, and freezing on the way down. “*He’s just there. He’s just down* there*. I could* reach*. You don’t know what it’s like, little ‘un. I’ve got the longest arms in the world. I’ve been standing here hearing that, every night, since I was a lad; and it’s* none *of my* business*.*”
+“*I don’t know his name*,” said the giant. “*It was a feller with a paper. It’s gone by since before there was boats. He come along the edge. He says, ‘There’ll be a noise. You’re not to take any notice. It isn’t any of your business.’ And then it started.*” There was something wet coming out between its fingers, and freezing on the way down. “*He’s just there. He’s just down* there*. I could* reach*. You don’t know what it’s like, little ’un. I’ve got the longest arms in the world. I’ve been standing here hearing that, every night, since I was a lad; and it’s* none *of my* business*.*”
 
 They were all doing it. You could hear the chains. All round that hole there were those enormous shoulders going up and down.
 
@@ -84,7 +84,7 @@ And there’d been a bump, as soft as anything. The fingers had opened.
 
 He had jumped down. It was smooth, and it was black, and it went off in front of them, flat, to the end of the world.
 
-“*All right, little ‘un?*” came the voice, from a mile up.
+“*All right, little ’un?*” came the voice, from a mile up.
 
 “All right!” yelled Kit.
 

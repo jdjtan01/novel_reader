@@ -78,7 +78,7 @@ He’d signed for it, he told her, when he’d got it out of her; or he had neve
 
 “She says that she’d got seven brothers, and she only wants the one. She says it’s nice to just have... She keeps saying *like*. ‘They do as I like.’ ‘I like just having the one.’” She’d stopped. “Gran used to say it. When I’d come in, in a temper. She’d say, ‘You can choose your *friends*, Ines.’”
 
-“***’But you can’t choose your family,’***” said Ludo.
+“***‘But you can’t choose your family,’***” said Ludo.
 
 They neither of them spoke.
 

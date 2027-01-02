@@ -48,19 +48,19 @@ She had got to her feet. She went to the window. There was a pattern of ferns on
 
 ---
 
-“You were given something,” said Sabine. “It was at Meridian. It was the price of two people. He gave you a voice.”
+“You were given something,” said Sabine. “It was at Meridian. It was the price of two people. He gave you a voice. I know that you haven’t got it. It was sold on, and it was paid for, and he had it back.” She put down her spoon. “I wondered whether you might have made a copy.”
 
-“Oh,” said the bride. “*That*.”
+“Oh,” said the bride.
 
-She didn’t ask which one. She turned her back.
+She didn’t ask how anybody knew. She turned her back.
 
-“I’ve got a great many things,” she said, after a time. “I’ve got a room of them. They’re all what people missed the most. I never used to go in there. I didn’t see what they were *for*.” She was pulling at the fingers of her glove. “I take that one out. I know that I shouldn’t. It’s just so small. I have it on the night table, with the little man. I wind it up, and it goes. I don’t understand what it’s about. I think that somebody wants a drink of water.”
+“I’ve got a great many things,” she said, after a time. “I’ve got a room of them. They’re all what people missed the most. I never used to go in there. I didn’t see what they were *for*.” She was pulling at the fingers of her glove. “But I used to take that one out. It was just so small. And when it had to go, I had another one done first. I know that I shouldn’t. It’s only a copy, it isn’t half so good. I have it on the night table, with the little man. I wind it up, and it goes. I don’t understand what it’s about. I think that somebody wants a drink of water.”
 
 Sabine couldn’t have said anything for a thousand pounds.
 
-“I suppose that he’ll need it back,” said the bride.
+“I suppose that he’ll need it,” said the bride.
 
-“He didn’t ask me to ask. He only said that he’d sold it, and it was a fair price.” She made herself go on. “It was. You’d be quite within your rights.”
+“He didn’t ask me to ask. It isn’t his. It’s the only one there is that *isn’t* his. I believe that’s why it’s still here.” She made herself go on. “You’d be quite within your rights to say no.”
 
 It was a good while. There was a carriage clock. There was a smell of snow.
 
