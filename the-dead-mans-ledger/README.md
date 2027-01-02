@@ -660,7 +660,7 @@ In a world where magic is borrowed and the poor repay it, a boy who is dead on p
 609. [Before Noon](book-16-the-tenant/chapter-0609-before-noon.md)
 610. [In Good Order](book-16-the-tenant/chapter-0610-in-good-order.md)
 
-**Book Seventeen: Nine Miles to Kesh** (in progress)
+**Book Seventeen: Nine Miles to Kesh** (complete)
 
 611. [Wet Paint](book-17-nine-miles-to-kesh/chapter-0611-wet-paint.md)
 612. [What She Had On](book-17-nine-miles-to-kesh/chapter-0612-what-she-had-on.md)
@@ -672,3 +672,13 @@ In a world where magic is borrowed and the poor repay it, a boy who is dead on p
 618. [The Last Coat (Interlude: Aurelian Kesh)](book-17-nine-miles-to-kesh/chapter-0618-the-last-coat.md)
 619. [Shutting Up the House (Interlude: Isaure, aged fourteen)](book-17-nine-miles-to-kesh/chapter-0619-shutting-up-the-house.md)
 620. [An Uninterrupted View](book-17-nine-miles-to-kesh/chapter-0620-an-uninterrupted-view.md)
+621. [In Ink](book-17-nine-miles-to-kesh/chapter-0621-in-ink.md)
+622. [Standing in the Light](book-17-nine-miles-to-kesh/chapter-0622-standing-in-the-light.md)
+623. [In Service (Interlude: Mrs. Calico)](book-17-nine-miles-to-kesh/chapter-0623-in-service.md)
+624. [A Blot on the Landscape](book-17-nine-miles-to-kesh/chapter-0624-a-blot-on-the-landscape.md)
+625. [The Linen Room (Interlude: Evander)](book-17-nine-miles-to-kesh/chapter-0625-the-linen-room.md)
+626. [The Best Seat in the House](book-17-nine-miles-to-kesh/chapter-0626-the-best-seat-in-the-house.md)
+627. [Looking Round](book-17-nine-miles-to-kesh/chapter-0627-looking-round.md)
+628. [Airing Day (Interlude: Nothing)](book-17-nine-miles-to-kesh/chapter-0628-airing-day.md)
+629. [Do It from the Boot](book-17-nine-miles-to-kesh/chapter-0629-do-it-from-the-boot.md)
+630. [The Monogram](book-17-nine-miles-to-kesh/chapter-0630-the-monogram.md)

@@ -76,7 +76,7 @@ He was so pleased. His whole face was shining. There was a bit of blue in it, ro
 
 “We can’t stop,” said Art. He was very civil. “We’re expected.”
 
-“Of course you are. Of course. It’s just that it’s *on* the table.” He had round in front of them. He hadn’t pushed. He was only standing where you’d be going. “You needn’t stay. There’s no one here who’s got to *stay*. You’ll just have something hot.”
+“Of course you are. Of course. It’s just that it’s *on* the table.” He’d got round in front of them. He hadn’t pushed. He was only standing where you’d be going. “You needn’t stay. There’s no one here who’s got to *stay*. You’ll just have something hot.”
 
 “No.”
 

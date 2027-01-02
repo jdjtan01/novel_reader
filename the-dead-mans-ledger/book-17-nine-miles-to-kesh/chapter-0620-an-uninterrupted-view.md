@@ -68,7 +68,7 @@ I heard the breath go out of Isaure.
 
 “Zaza?” said Aurelian. His voice had cracked. “Who is, sweetheart? Who are you waiting for?”
 
-He didn’t know. I saw that he didn’t. I looked at the pair of them, father and daughter, with the same face; they were both of them hunting about for something, and they’d no idea what it was. There was just a place, in each of them. It had been taken away so long ago, and so neatly. You’d never have found the edge.
+He didn’t know. I saw that he didn’t. I looked at the pair of them, father and daughter, with the same face. Isaure had been told that there was somebody. She’d got his name; she had it as you’d have the name of a foreign river, and there wasn’t a face on the end of it. Her father hadn’t even got that. There was just a place, in each of them. It had been taken away so long ago, and so neatly. You’d never have found the edge.
 
 I knew. I’d met him. I’d held his coat. He had taught himself to do that plait on a bit of rope.
 
