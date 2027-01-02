@@ -66,7 +66,7 @@ She had the picture right in front of her. He was the one underneath the hat.
 
 There was a silence on the line. It went on and on.
 
-“*I am not a man who reassures people,*” said Magnus Vale. “*I haven’t the gift. But I have tried for two years to get the better of Damian Ravencrest. I’ve had every advantage. I had his file, and his friend, and the whole of the army. I have never once left him alone in a room without coming back to find that he’d mended something.*” He cleared his throat. “*I shouldn’t think that he’s* dead, **Miss Nightingale. I expect he’s found a kettle.*”
+“*I am not a man who reassures people,*” said Magnus Vale. “*I haven’t the gift. But I have tried for two years to get the better of Damian Ravencrest. I’ve had every advantage. I had his file, and his friend, and the whole of the army. I have never once left him alone in a room without coming back to find that he’d mended something.*” He cleared his throat. “*I shouldn’t think that he’s* dead, *Miss Nightingale. I expect he’s found a kettle.*”
 
 It’d come out of her nose. It was a laugh. It was *horrible*.
 
