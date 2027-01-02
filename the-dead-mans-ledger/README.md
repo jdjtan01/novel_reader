@@ -682,3 +682,16 @@ In a world where magic is borrowed and the poor repay it, a boy who is dead on p
 628. [Airing Day (Interlude: Nothing)](book-17-nine-miles-to-kesh/chapter-0628-airing-day.md)
 629. [Do It from the Boot](book-17-nine-miles-to-kesh/chapter-0629-do-it-from-the-boot.md)
 630. [The Monogram](book-17-nine-miles-to-kesh/chapter-0630-the-monogram.md)
+
+**Book Eighteen: One for Sorrow** (in progress)
+
+631. [Somewhere Dry](book-18-one-for-sorrow/chapter-0631-somewhere-dry.md)
+632. [The Other Mr. Fenn](book-18-one-for-sorrow/chapter-0632-the-other-mr-fenn.md)
+633. [Item, One Brother (Interlude: Inigo Fenn)](book-18-one-for-sorrow/chapter-0633-item-one-brother.md)
+634. [Snags](book-18-one-for-sorrow/chapter-0634-snags.md)
+635. [Fenn and Lyte](book-18-one-for-sorrow/chapter-0635-fenn-and-lyte.md)
+636. [Hold On, Old Man](book-18-one-for-sorrow/chapter-0636-hold-on-old-man.md)
+637. [Do Us a Lid (Interlude: Theodore Lyte)](book-18-one-for-sorrow/chapter-0637-do-us-a-lid.md)
+638. [Good Morning, Captain](book-18-one-for-sorrow/chapter-0638-good-morning-captain.md)
+639. [Two for Joy (Interlude: Pettibone)](book-18-one-for-sorrow/chapter-0639-two-for-joy.md)
+640. [Make It Meet](book-18-one-for-sorrow/chapter-0640-make-it-meet.md)
