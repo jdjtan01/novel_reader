@@ -74,7 +74,7 @@ He stopped, about ten feet off.
 
 Kenji couldn’t breathe. He’d seen that man walk out across an empty riverbed, and not come back. He had carried his sword for a year, under a bed, and it was cracked from end to end. He’d poured out the tea.
 
-He was a good deal younger. It’d be by about four hundred and forty years. But he would have known that hat *anywhere*.
+The last time, you could see the rain through him. You couldn’t see through him now. He looked as solid as a gatepost, and he’d had his breakfast. But Kenji would have known that hat *anywhere*.
 
 “You’re late,” said Oshiro Jin. He looked them over. He sighed. “I expected you on *Tuesday*.”
 
